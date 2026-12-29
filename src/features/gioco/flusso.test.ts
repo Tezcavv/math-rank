@@ -14,7 +14,7 @@ const candidati = argomenti.flatMap((argomento) =>
 const catalogo: Catalogo = {
   candidati,
   candidatiSerie: candidati,
-  eloArgomenti: new Map(argomenti.map((id, i) => [id, 1050 + i * 80])),
+  argomenti: argomenti.map((id, i) => ({ id, ingresso: 10 + (i % 2), finale: i === 5 })),
 };
 const contesto = (seme = 1, adesso = 0) => ({ catalogo, casuale: casualeDaSeme(seme), adesso });
 
@@ -86,13 +86,19 @@ describe('serie di promozione', () => {
     expect(apriDomanda(progressi, contesto(99)).domanda!.esercizio).toBe(serie.domande[2]);
   });
 
+  test('usa solo argomenti del rank che si lascia, se bastano', () => {
+    const conGold = { ...catalogo, argomenti: catalogo.argomenti.map((a, i) => (i === 0 ? { ...a, ingresso: 15 } : a)) };
+    const aperta = apriDomanda({ ...nuova, stato: silverI }, { catalogo: conGold, casuale: casualeDaSeme(1), adesso: 0 });
+    expect(aperta.stato!.serie!.domande).toHaveLength(5);
+  });
+
   test('4 corrette promuovono, 3 no', () => {
     expect(gioca([true, true, true, true, false]).progressi.stato).toMatchObject({ elo: 1515, divisione: 15 });
     expect(gioca([true, true, true, false, false]).progressi.stato).toMatchObject({ elo: 1485, divisione: 14 });
   });
 
   test('funziona anche nei rank senza contenuti propri', () => {
-    const stato = { ...silverI, elo: 500, divisione: 4 };
+    const stato = { ...silverI, elo: 1000, divisione: 9 };
     expect(apriDomanda({ ...nuova, stato }, contesto()).stato!.serie!.domande).toHaveLength(5);
   });
 });

@@ -32,7 +32,7 @@ export type Preferenze = { audio: boolean; effetti: 'sistema' | 'completi' | 'ri
 
 /** Tutto ciò che si salva sul dispositivo. Se cambia forma, serve una migrazione in src/storage/formato.ts. */
 export type Progressi = {
-  versione: 1;
+  versione: 2;
   materie: Record<Materia, ProgressiMateria>;
   /** Da 0 a 100 per argomento; assente significa 0. */
   padronanza: Record<string, number>;
@@ -42,7 +42,7 @@ export type Progressi = {
 export function nuoviProgressi(): Progressi {
   const vuota = (): ProgressiMateria => ({ stato: null, test: null, domanda: null, registro: [] });
   return {
-    versione: 1,
+    versione: 2,
     materie: { numeri: vuota(), algebra: vuota() },
     padronanza: {},
     preferenze: { audio: true, effetti: 'sistema' },
@@ -54,9 +54,8 @@ export function conMateria(progressi: Progressi, materia: Materia, nuova: Progre
   return { ...progressi, materie: { ...progressi.materie, [materia]: nuova } };
 }
 
-/** Aggiorna la padronanza dopo un esercizio. "Non lo so" non la cambia. */
+/** Aggiorna la padronanza dopo un esercizio. "Non lo so" vale come un errore. */
 export function aggiornaPadronanza(progressi: Progressi, argomento: string, esito: Esito): Progressi {
-  if (esito === 'non-lo-so') return progressi;
   const { quotaCorretta, quotaErrata } = GIOCO.padronanza;
   const attuale = progressi.padronanza[argomento] ?? 0;
   const nuova =

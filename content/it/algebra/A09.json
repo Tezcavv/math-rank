@@ -6,5 +6,8 @@
   "positivo.sol": "Dividi per ${{a}}$, che è positivo: il verso resta uguale.\n\n${{valore}}$",
   "negativo.sol": "Dividi per ${{a}}$, che è **negativo**: il verso si inverte.\n\n${{valore}}$",
   "doppia": "Trova i valori di $x$ che rispettano entrambe le condizioni. $$ {{e}} $$",
-  "doppia.sol": "Lavora sui tre membri insieme. Togli ${{b}}$ da tutti: ${{p1}}$.\n\nDividi tutto per ${{a}}$: ${{valore}}$"
+  "doppia.sol": "Lavora sui tre membri insieme. Togli ${{b}}$ da tutti: ${{p1}}$.\n\nDividi tutto per ${{a}}$: ${{valore}}$",
+  "frazioni.sol": "Moltiplica tutto per ${{mcm}}$, il mcm dei denominatori. È positivo, quindi il verso non cambia: ${{p1}}$.\n\nTogli le parentesi. Il meno cambia **tutti** i segni della seconda: ${{p2}}$.\n\nPorta i numeri a destra e somma i termini simili: ${{p3}}$.",
+  "tariffe": "Una piscina propone due abbonamenti. Con **Azzurro** paghi ${{fisso1}}$ € di iscrizione e ${{p1}}$ € a ingresso. Con **Verde** paghi ${{fisso2}}$ € di iscrizione e ${{p2}}$ € a ingresso. Qual è il numero **minimo** di ingressi per cui Azzurro costa meno di Verde?",
+  "tariffe.sol": "Chiama $n$ il numero di ingressi. Azzurro costa meno quando ${{fisso1}} + {{p1}}n < {{fisso2}} + {{p2}}n$.\n\nLa differenza tra le iscrizioni è ${{conto}}$ €, quella tra gli ingressi è ${{p2}} - {{p1}} = {{d}}$ €. Quindi ${{d}}n > {{differenza}}$, cioè $n > {{q}}$.\n\nGli ingressi sono un numero intero e devono essere **più** di ${{q}}$: il minimo è ${{valore}}$"
 }

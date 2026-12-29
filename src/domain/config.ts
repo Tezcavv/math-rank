@@ -1,5 +1,7 @@
 /** Tutte le costanti di gioco. Cambiare soglie o divisioni richiede una migrazione dei dati salvati. */
 export const GIOCO = {
+  /** Bronze V, a 500 Elo. Gli indici da 0 a 4 erano di Iron, che non esiste più: gli altri non sono cambiati. */
+  divisioneMinima: 5,
   puntiPerDivisione: 100,
   divisioniPerRank: 5,
   margineRetrocessione: 50,
@@ -18,6 +20,8 @@ export const GIOCO = {
     /** Le domande sono centrate 150 punti sotto la soglia, con scarto massimo di 50. */
     distanzaDallaSoglia: 150,
     scartoLivello: 50,
+    /** L'ultima domanda combina più argomenti ed è più difficile: divisione I. */
+    distanzaFinaleDallaSoglia: 50,
   },
 
   test: {
@@ -43,6 +47,10 @@ export const GIOCO = {
     distanzaMassimaPerVariare: 250,
     finestraArgomenti: 10,
     massimoPerArgomento: 3,
+    /** Con meno argomenti ammessi si aggiungono i successivi, o le domande si ripeterebbero. */
+    argomentiMinimi: 5,
+    /** Quota di esercizi base su argomenti già visti, almeno di questa distanza sotto il giocatore. */
+    ripasso: { quota: 0.1, distanzaMinima: 250 },
   },
 
   /** Quota del percorso che manca (se corretta) o già fatto (se errata) guadagnata o persa a ogni risposta. */

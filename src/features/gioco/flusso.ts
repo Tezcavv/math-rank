@@ -1,8 +1,9 @@
+import { argomentiAmmessi, type ArgomentoLivello } from '../../domain/ammessi';
 import { scegli, type Casuale } from '../../domain/casuale';
 import { GIOCO } from '../../domain/config';
 import type { Esito } from '../../domain/elo';
 import type { ProgressiMateria, RispostaRegistrata } from '../../domain/progressi';
-import { applicaRisposta, inizioDivisione } from '../../domain/rank';
+import { applicaRisposta, divisioneDaElo, rankDi } from '../../domain/rank';
 import {
   scegliPerLivello,
   selettorePredefinito,
@@ -18,8 +19,8 @@ export type Catalogo = {
   candidati: readonly Candidato[];
   /** Solo quelli a risposta aperta. */
   candidatiSerie: readonly Candidato[];
-  /** Elo base di ogni argomento. */
-  eloArgomenti: ReadonlyMap<string, number>;
+  /** finale: adatto all'ultima domanda della serie. */
+  argomenti: readonly (ArgomentoLivello & { finale: boolean })[];
 };
 
 type Contesto = { catalogo: Catalogo; casuale: Casuale; adesso: number; selettore?: Selettore };
@@ -49,10 +50,15 @@ export function apriDomanda(progressi: ProgressiMateria, contesto: Contesto): Pr
     domanda: { esercizio: nuovoEsercizio(generatore, recenti, casuale).id, inizio: adesso },
   });
 
+  const candidatiAmmessi = (divisione: number) => {
+    const ammessi = new Set(argomentiAmmessi(divisione, catalogo.argomenti).map(({ id }) => id));
+    return catalogo.candidati.filter(({ argomento }) => ammessi.has(argomento));
+  };
+
   const { stato } = progressi;
   if (!stato) {
     const test = progressi.test ?? nuovoTest();
-    const scelto = scegliPerLivello(test.stima, catalogo.candidati, argomentiPassati, casuale);
+    const scelto = scegliPerLivello(test.stima, candidatiAmmessi(divisioneDaElo(test.stima)), argomentiPassati, casuale);
     return { ...conDomanda(scelto.generatore), test };
   }
   if (stato.serie) {
@@ -68,7 +74,7 @@ export function apriDomanda(progressi: ProgressiMateria, contesto: Contesto): Pr
   }
   const scelto = selettore({
     eloGiocatore: stato.elo,
-    candidati: catalogo.candidati,
+    candidati: candidatiAmmessi(stato.divisione),
     argomentiPassati,
     casuale,
   });
@@ -107,42 +113,29 @@ export function rispondi(progressi: ProgressiMateria, esito: Esito, adesso: numb
   return { ...nuovi, stato: completa ? concludiSerie(stato) : stato };
 }
 
-/** Oltre questa distanza dal livello della serie un argomento si usa solo se ne mancano altri. */
-const DISTANZA_ARGOMENTI = 100;
-
 function domandeSerie(
   divisione: number,
   progressi: ProgressiMateria,
-  { candidatiSerie, eloArgomenti }: Catalogo,
+  { candidatiSerie, argomenti }: Catalogo,
   recenti: readonly string[],
   casuale: Casuale,
 ): string[] {
-  const soglia = inizioDivisione(divisione + 1);
-  const centro = soglia - GIOCO.serie.distanzaDallaSoglia;
-  const distanza = (argomento: string) =>
-    Math.min(
-      ...candidatiSerie
-        .filter((candidato) => candidato.argomento === argomento)
-        .map((candidato) => Math.abs(candidato.elo - centro)),
-    );
+  const conEsercizi = argomenti.filter(({ id }) => candidatiSerie.some(({ argomento }) => argomento === id));
+  const delRank = conEsercizi.filter(({ ingresso }) => rankDi(ingresso) === rankDi(divisione));
+  // Nei rank ancora senza contenuti (Bronze) si usano gli argomenti più vicini.
+  const distanza = ({ ingresso }: ArgomentoLivello) => Math.abs(ingresso - divisione);
+  const scelti =
+    delRank.length >= GIOCO.serie.domande
+      ? delRank
+      : [...conEsercizi].sort((a, b) => distanza(a) - distanza(b)).slice(0, GIOCO.serie.domande);
 
-  // Argomenti del rank che si lascia, vicini al livello della serie. Nei rank ancora senza contenuti
-  // (Iron e Bronze) si usano i più vicini disponibili, cioè i più facili.
-  const conEsercizi = [...new Set(candidatiSerie.map((candidato) => candidato.argomento))];
-  const delRank = conEsercizi.filter((argomento) => eloArgomenti.get(argomento)! < soglia);
-  const ordinati = (delRank.length >= GIOCO.serie.domande ? delRank : conEsercizi).sort(
-    (a, b) => distanza(a) - distanza(b),
-  );
-  const vicini = ordinati.filter((argomento) => distanza(argomento) <= DISTANZA_ARGOMENTI);
-  const scelti = vicini.length >= GIOCO.serie.domande ? vicini : ordinati.slice(0, GIOCO.serie.domande);
-
-  const argomenti: ArgomentoSerie[] = scelti.map((id) => ({
+  const perSerie: ArgomentoSerie[] = scelti.map(({ id, finale }) => ({
     id,
-    elo: eloArgomenti.get(id)!,
+    finale,
     quotaCorrette: quotaCorrette(progressi.registro, id),
   }));
 
-  return componiSerie(divisione, argomenti, casuale).map((domanda) => {
+  return componiSerie(divisione, perSerie, casuale).map((domanda) => {
     const tipi = candidatiSerie.filter((candidato) => candidato.argomento === domanda.argomento);
     const minima = Math.min(...tipi.map((tipo) => Math.abs(tipo.elo - domanda.elo)));
     const adatti = tipi.filter((tipo) => Math.abs(tipo.elo - domanda.elo) === minima);

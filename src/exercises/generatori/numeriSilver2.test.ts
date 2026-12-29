@@ -1,3 +1,3 @@
 import { provaArgomento } from '../controlloGeneratori';
 
-for (const id of ['N07', 'N08', 'N09', 'N10', 'N11', 'N12']) provaArgomento(id);
+for (const id of ['N04', 'N05', 'N06']) provaArgomento(id);

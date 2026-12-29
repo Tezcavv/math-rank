@@ -61,7 +61,7 @@ describe('dati rifiutati', () => {
     ['senza versione', { ...completi, versione: undefined }],
     ['materia mancante', { ...completi, materie: { algebra } }],
     ['elo non numerico', conAlgebra({ stato: { ...algebra.stato, elo: '1500' } })],
-    ['elo negativo', conAlgebra({ stato: { ...algebra.stato, elo: -1 } })],
+    ['elo sotto il minimo', conAlgebra({ stato: { ...algebra.stato, elo: 499 } })],
     ['divisione inesistente', conAlgebra({ stato: { ...algebra.stato, divisione: 36 } })],
     ['esito sconosciuto', conAlgebra({ registro: [{ ...algebra.registro[0], esito: 'boh' }] })],
     ['più esiti che domande', conAlgebra({ stato: { ...algebra.stato, serie: { domande: [], esiti: [true] } } })],
@@ -75,7 +75,35 @@ describe('dati rifiutati', () => {
   });
 
   test('una versione più recente si distingue da un file rovinato', () => {
-    expect(motivo(() => leggiFormato({ ...completi, versione: 2 }))).toBe('futura');
+    expect(motivo(() => leggiFormato({ ...completi, versione: 3 }))).toBe('futura');
+  });
+});
+
+describe('dalla versione 1, con il rank Iron', () => {
+  const vecchi = (stato: object | null, test: object | null = null) => ({
+    ...completi,
+    versione: 1,
+    materie: { ...completi.materie, algebra: { ...completi.materie.algebra, stato, test } },
+  });
+  const iron = { elo: 320, divisione: 3, piccoDivisione: 4, problemiGiocati: 12, serie: null };
+
+  test('chi era in Iron passa a Bronze V, gli altri non cambiano', () => {
+    expect(leggiFormato(vecchi(iron)).materie.algebra.stato).toEqual({ ...iron, elo: 500, divisione: 5, piccoDivisione: 5 });
+    expect(leggiFormato(vecchi(completi.materie.algebra.stato))).toEqual(completi);
+    // Margine di retrocessione: Bronze V con meno di 500 Elo.
+    const margine = { ...iron, elo: 470, divisione: 5, piccoDivisione: 9 };
+    expect(leggiFormato(vecchi(margine)).materie.algebra.stato).toEqual({ ...margine, elo: 500 });
+  });
+
+  test('una serie Iron aperta si chiude; anche il test in corso rispetta il minimo', () => {
+    const serie = { ...iron, elo: 500, divisione: 4, serie: { domande: [], esiti: [] } };
+    expect(leggiFormato(vecchi(serie)).materie.algebra.stato).toMatchObject({ divisione: 5, serie: null });
+    expect(leggiFormato(vecchi(null, { stima: 90, esiti: [false] })).materie.algebra.test!.stima).toBe(500);
+  });
+
+  test('i dati rovinati restano riconoscibili', () => {
+    expect(motivo(() => leggiFormato(vecchi({ ...iron, elo: -5 })))).toBe('formato');
+    expect(motivo(() => leggiFormato({ versione: 1 }))).toBe('formato');
   });
 });
 

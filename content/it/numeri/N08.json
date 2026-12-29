@@ -11,5 +11,8 @@
   "rubinetti": "${{a}}$ rubinetti uguali riempiono una vasca in ${{b}}$ minuti. Quanti minuti servono con ${{c}}$ rubinetti?",
   "inversa.sol": "Se una quantità aumenta, l’altra diminuisce: sono inversamente proporzionali. Il prodotto resta uguale.\n\n${{a}} \\cdot {{b}} = {{prodotto}}$\n\nDividi: ${{prodotto}} : {{c}} = {{valore}}$.",
   "premio": "Due amici dividono una vincita di ${{tot}}$ € in parti proporzionali a ${{p}}$ e ${{q}}$. Quanti euro riceve chi prende la parte **maggiore**?",
-  "premio.sol": "Le parti uguali sono in tutto ${{p}} + {{q}} = {{n}}$. Ognuna vale ${{tot}} : {{n}} = {{u}}$ €.\n\nLa parte maggiore è ${{m}} \\cdot {{u}} = {{valore}}$."
+  "premio.sol": "Le parti uguali sono in tutto ${{p}} + {{q}} = {{n}}$. Ognuna vale ${{tot}} : {{n}} = {{u}}$ €.\n\nLa parte maggiore è ${{m}} \\cdot {{u}} = {{valore}}$.",
+  "macchine": "${{a}}$ macchine uguali producono ${{q}}$ pezzi in ${{b}}$ ore. Quanti pezzi producono ${{c}}$ macchine in ${{d}}$ ore?",
+  "sarti": "${{a}}$ sarti cuciono ${{q}}$ camicie in ${{b}}$ giorni. Quante camicie cuciono ${{c}}$ sarti in ${{d}}$ giorni, allo stesso ritmo?",
+  "composta.sol": "Cambiano due cose insieme. Trova prima quanto si produce con **uno** solo in **un** periodo.\n\nI turni di lavoro sono ${{a}} \\cdot {{b}} = {{turni}}$, quindi ognuno produce ${{q}} : {{turni}} = {{u}}$.\n\nNel secondo caso i turni sono ${{c}} \\cdot {{d}} = {{nuovi}}$: ${{nuovi}} \\cdot {{u}} = {{valore}}$"
 }

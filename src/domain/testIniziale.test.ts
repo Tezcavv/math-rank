@@ -35,8 +35,9 @@ test('tutte corrette: 15 domande e Gold I, il limite massimo', () => {
   });
 });
 
-test('tutte errate: non scende sotto 0', () => {
-  expect(gioca(() => false).stima).toBe(0);
+test('tutte errate: Bronze V, non sotto 500', () => {
+  expect(gioca(() => false).stima).toBe(500);
+  expect(statoDaTest(gioca(() => false)).divisione).toBe(5);
 });
 
 test('prosegue oltre la decima finché gli ultimi 4 esiti sono uguali', () => {

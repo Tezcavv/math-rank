@@ -1,8 +1,12 @@
 import type { Materia } from '../domain/progressi';
+import { indiceDivisione, type Rank } from '../domain/rank';
 import argomenti from '../../content/topics.json';
 import { t, type ChiaveTesto } from '../i18n';
 
 export type Argomento = (typeof argomenti)[number];
+
+/** Divisione da cui l'argomento può uscire in classificata. */
+export const ingressoDi = ({ rank, entra }: Argomento) => indiceDivisione(rank as Rank, entra);
 
 /** Le lezioni esistenti. Vite le trova da solo e le scarica solo quando servono. */
 export const LEZIONI = import.meta.glob<{ default: React.ComponentType }>('../../content/it/*/*.mdx');

@@ -10,5 +10,6 @@
   "uno": "Per un solo valore",
   "tranne": "Per tutti i valori tranne uno",
   "delta": "Il discriminante è ${{d}}$, negativo: il primo membro non vale mai zero. Il coefficiente di $x^2$ è positivo, quindi il primo membro è **sempre positivo**.",
-  "quadrato": "Il primo membro è un quadrato: ${{q}}$. Un quadrato è sempre maggiore di zero, tranne quando vale zero, cioè per $x = {{x}}$."
+  "quadrato": "Il primo membro è un quadrato: ${{q}}$. Un quadrato è sempre maggiore di zero, tranne quando vale zero, cioè per $x = {{x}}$.",
+  "sviluppa": "Sviluppa il quadrato: ${{p1}}$.\n\nNon dividere per $x$: porta tutto a sinistra e somma i termini simili. ${{p2}}$"
 }

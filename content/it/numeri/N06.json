@@ -8,5 +8,8 @@
   "quoziente.sol": "Moltiplica entrambi i numeri per ${{k}}$, così il divisore diventa intero. Il risultato non cambia.\n\n${{passaggi}}$",
   "periodico": "Trova la frazione generatrice, ridotta ai minimi termini. $$ {{e}} $$",
   "periodico.sol": "Al numeratore: tutto il numero senza virgola, meno la parte che precede il periodo. Al denominatore: un $9$ per ogni cifra del periodo.\n\n${{passaggi}}$",
-  "misto.sol": "Al numeratore: tutto il numero senza virgola, meno la parte che precede il periodo. Al denominatore: un $9$ per ogni cifra del periodo e uno $0$ per ogni cifra decimale prima del periodo.\n\n${{passaggi}}$"
+  "misto.sol": "Al numeratore: tutto il numero senza virgola, meno la parte che precede il periodo. Al denominatore: un $9$ per ogni cifra del periodo e uno $0$ per ogni cifra decimale prima del periodo.\n\n${{passaggi}}$",
+  "calcolaFrazione": "Calcola e scrivi il risultato come frazione ridotta ai minimi termini. $$ {{e}} $$",
+  "conPeriodico.sol": "Un numero periodico non si somma cifra per cifra: trasformalo in frazione.\n\n${{frazione}}$\n\nOra somma le due frazioni: ${{fine}}$",
+  "espressione.sol": "Trasforma tutto in frazioni: ${{prima}}$; ${{seconda}}$; ${{terza}}$.\n\nLa parentesi: ${{parentesi}}$.\n\nLa divisione: ${{fine}}$"
 }

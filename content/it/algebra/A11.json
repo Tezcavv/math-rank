@@ -10,5 +10,8 @@
   "infinite": "Infinite",
   "una.sol": "I coefficienti di $x$ e $y$ non sono in proporzione: ${{a}} \\cdot {{d}}$ è diverso da ${{b}} \\cdot {{c}}$. Il sistema ha una sola soluzione.",
   "nessuna.sol": "I primi membri sono in proporzione: la seconda equazione ha i coefficienti della prima moltiplicati per ${{k}}$. Però il termine noto dovrebbe essere ${{atteso}}$, non ${{f}}$. Le due richieste si contraddicono: nessuna soluzione.",
-  "infinite.sol": "La seconda equazione è la prima moltiplicata per ${{k}}$. Dice la stessa cosa, quindi le soluzioni sono infinite."
+  "infinite.sol": "La seconda equazione è la prima moltiplicata per ${{k}}$. Dice la stessa cosa, quindi le soluzioni sono infinite.",
+  "frazioni.sol": "Togli prima i denominatori: moltiplica la prima equazione per ${{mcm}}$. Diventa ${{p1}}$.\n\nOra usa la riduzione. Moltiplica questa equazione per ${{b}}$ e l’altra per ${{g}}$: ${{p2}}$ e ${{p3}}$.\n\nSottrai: la $y$ sparisce e resta ${{p4}}$, quindi $x = {{x}}$.\n\nMetti $x$ nella seconda equazione: ${{p5}}$, quindi $y = {{y}}$.",
+  "miscela": "Una bevanda contiene il ${{p}}\\%$ di succo e un’altra il ${{q}}\\%$. Mescolandole vuoi ottenere ${{v}}$ litri di bevanda al ${{r}}\\%$ di succo. Quanti litri della **prima** servono?",
+  "miscela.sol": "Chiama $x$ i litri della prima e $y$ quelli della seconda. In tutto sono ${{v}}$ litri: $y$ vale ${{v}} - x$.\n\nConta il succo, moltiplicando tutto per $100$: ${{p}}x + {{q}}({{v}} - x) = {{r}} \\cdot {{v}}$.\n\nTogli la parentesi: ${{p}}x + {{qv}} - {{q}}x = {{tot}}$.\n\nPorta i numeri a destra: ${{d}} = {{m}}$, quindi $x = {{valore}}$"
 }

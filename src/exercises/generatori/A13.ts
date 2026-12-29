@@ -1,6 +1,6 @@
 import testi from '../../../content/it/algebra/A13.json';
 import { intero, scegli } from '../../domain/casuale';
-import { conSegno, daA, generatore, mcdInteri, testiEsercizi } from '../aiuti';
+import { conSegno, daA, generatore, mcdInteri, poli, testiEsercizi } from '../aiuti';
 import { frazioneLatex, lineare } from '../latex';
 import { aNumero, razionale, type Razionale } from '../verifica/razionale';
 import { disequazione, INVERSO, VERSI, type Verso } from './A09';
@@ -27,7 +27,7 @@ function spiega(zeri: string, r1: Razionale, r2: Razionale, verso: Verso): strin
 const altra = (casuale: () => number, a: number) => scegli(casuale, daA(-8, 8).filter((v) => v !== 0 && v !== a && v !== -a));
 
 export const GENERATORI_A13 = [
-  generatore('A13-fattori', 1740, (casuale) => {
+  generatore('A13-fattori', 1650, (casuale) => {
     const a = conSegno(casuale, 1, 8);
     const b = altra(casuale, a);
     const verso = scegli(casuale, VERSI);
@@ -39,7 +39,7 @@ export const GENERATORI_A13 = [
       soluzione: spiega(`${prodotto} = 0`, r1, r2, verso),
     };
   }),
-  generatore('A13-trinomio', 1830, (casuale) => {
+  generatore('A13-trinomio', 1730, (casuale) => {
     const a = conSegno(casuale, 1, 8);
     const b = altra(casuale, a);
     const verso = scegli(casuale, VERSI);
@@ -51,7 +51,7 @@ export const GENERATORI_A13 = [
       soluzione: spiega(`${e} = (${lineare(1, -a)})(${lineare(1, -b)}) = 0`, r1, r2, verso),
     };
   }),
-  generatore('A13-segno-negativo', 1920, (casuale) => {
+  generatore('A13-segno-negativo', 1770, (casuale) => {
     const a = conSegno(casuale, 1, 7);
     const b = altra(casuale, a);
     const verso = scegli(casuale, VERSI);
@@ -64,7 +64,7 @@ export const GENERATORI_A13 = [
       soluzione: `${t('cambia', { e: `${e} ${cambiato} 0` })}\n\n${spiega(`(${lineare(1, -a)})(${lineare(1, -b)}) = 0`, r1, r2, cambiato)}`,
     };
   }),
-  generatore('A13-frazionaria', 1990, (casuale) => {
+  generatore('A13-frazionaria', 1850, (casuale) => {
     // (dx - n)(x - m)
     const d = intero(casuale, 2, 4);
     const n = scegli(casuale, daA(-7, 7).filter((v) => v !== 0 && mcdInteri(v, d) === 1));
@@ -80,7 +80,7 @@ export const GENERATORI_A13 = [
   }),
   generatore(
     'A13-casi-speciali',
-    1950,
+    1870,
     (casuale) => {
       const p = conSegno(casuale, 1, 7);
       const verso = scegli(casuale, VERSI);
@@ -101,4 +101,19 @@ export const GENERATORI_A13 = [
     },
     false,
   ),
+  generatore('A13-da-sviluppare', 1940, (casuale) => {
+    // (x + p)² < mx + n, che diventa (x - a)(x - b) < 0.
+    const [p, a] = [conSegno(casuale, 1, 6), conSegno(casuale, 1, 7)];
+    const b = scegli(casuale, daA(-8, 8).filter((v) => v !== 0 && Math.abs(v) !== Math.abs(a) && 2 * p + a + v !== 0));
+    const verso = scegli(casuale, VERSI);
+    const destra = lineare(2 * p + a + b, p * p - a * b);
+    const e = trinomio(1, -(a + b), a * b);
+    return {
+      testo: t('risolvi', { e: `(${lineare(1, p)})^2 ${verso} ${destra}` }),
+      risposta: disequazione(soluzione(verso, razionale(a), razionale(b)).valore),
+      soluzione: `${t('sviluppa', {
+        p1: `${poli([1, 'x^2'], [2 * p, 'x'], [p * p, ''])} ${verso} ${destra}`, p2: `${e} ${verso} 0`,
+      })}\n\n${spiega(`(${lineare(1, -a)})(${lineare(1, -b)}) = 0`, razionale(a), razionale(b), verso)}`,
+    };
+  }),
 ];

@@ -10,5 +10,7 @@
   "aumento.sol": "L’aumento è ${{n}} : 100 \\cdot {{p}} = {{q}}$ €.\n\nAggiungilo al prezzo: ${{n}} + {{q}} = {{valore}}$.",
   "prezzoIniziale": "Dopo uno sconto del ${{p}}\\%$ un paio di scarpe costa ${{f}}$ €. Quanti euro costava prima dello sconto?",
   "prezzoRincarato": "Dopo un aumento del ${{p}}\\%$ un biglietto costa ${{f}}$ €. Quanti euro costava prima dell’aumento?",
-  "iniziale.sol": "Il prezzo di partenza è il $100\\%$. Il nuovo prezzo è il ${{resto}}\\%$: $100 {{segno}} {{p}} = {{resto}}$.\n\nSe il ${{resto}}\\%$ vale ${{f}}$ €, dividi per ${{resto}}$ e moltiplica per $100$.\n\n${{f}} : {{resto}} \\cdot 100 = {{valore}}$"
+  "iniziale.sol": "Il prezzo di partenza è il $100\\%$. Il nuovo prezzo è il ${{resto}}\\%$: $100 {{segno}} {{p}} = {{resto}}$.\n\nSe il ${{resto}}\\%$ vale ${{f}}$ €, dividi per ${{resto}}$ e moltiplica per $100$.\n\n${{f}} : {{resto}} \\cdot 100 = {{valore}}$",
+  "variazioni": "Il prezzo di un tavolo aumenta del ${{p}}\\%$. Poi, sul nuovo prezzo, si applica uno sconto del ${{q}}\\%$. Ora il tavolo costa ${{f}}$ €. Quanti euro costava all’inizio?",
+  "variazioni.sol": "Immagina un prezzo iniziale di $100$ €. Dopo l’aumento diventa $100 + {{p}} = {{dopo}}$ €.\n\nLo sconto si calcola su ${{dopo}}$. Se ne paga il ${{tenuto}}\\%$: ${{dopo}} \\cdot {{tenuto}} : 100 = {{resto}}$ €.\n\nIl prezzo finale è quindi il ${{resto}}\\%$ di quello iniziale: ${{f}} : {{resto}} \\cdot 100 = {{valore}}$"
 }

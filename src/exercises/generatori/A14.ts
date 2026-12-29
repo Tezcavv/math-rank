@@ -8,7 +8,7 @@ import { fraz } from './N04';
 const t = testiEsercizi(testi);
 
 export const GENERATORI_A14 = [
-  generatore('A14-area', 1860, (casuale) => {
+  generatore('A14-area', 1910, (casuale) => {
     const [h, d] = [intero(casuale, 3, 14), intero(casuale, 1, 9)];
     const b = h + d;
     return {
@@ -31,7 +31,7 @@ export const GENERATORI_A14 = [
       }),
     };
   }),
-  generatore('A14-fratta', 2010, (casuale) => {
+  generatore('A14-fratta', 1960, (casuale) => {
     // x + p/x = s, cioè x² - sx + p = 0
     const x1 = conSegno(casuale, 1, 9);
     const x2 = scegli(casuale, daA(-9, 9).filter((v) => v !== 0 && v !== x1 && v !== -x1));
@@ -48,7 +48,7 @@ export const GENERATORI_A14 = [
       }),
     };
   }),
-  generatore('A14-lancio', 2080, (casuale) => {
+  generatore('A14-lancio', 1980, (casuale) => {
     // h = -5t² + 5(t1 + t2)t + h0; a t1 e t2 l'altezza è 5·t1·t2 + h0
     const t1 = intero(casuale, 1, 4);
     const t2 = t1 + intero(casuale, 1, 6);

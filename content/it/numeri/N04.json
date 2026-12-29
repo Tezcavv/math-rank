@@ -8,5 +8,13 @@
   "libro": "Un libro ha ${{n}}$ pagine. Ne hai letti i ${{f}}$. Quante pagine hai letto?",
   "frazioneDi.sol": "Dividi il totale in ${{b}}$ parti uguali e prendine ${{a}}$.\n\n${{n}} : {{b}} \\cdot {{a}} = {{parte}} \\cdot {{a}} = {{valore}}$",
   "confronta": "Quale di queste frazioni è la più grande? Scrivila. ${{f1}}$ ; ${{f2}}$ ; ${{f3}}$",
-  "confronta.sol": "Riscrivi le frazioni con lo stesso denominatore, ${{m}}$: ${{u1}}$; ${{u2}}$; ${{u3}}$.\n\nA parità di denominatore vince il numeratore maggiore. La più grande è ${{valore}}$."
+  "confronta.sol": "Riscrivi le frazioni con lo stesso denominatore, ${{m}}$: ${{u1}}$; ${{u2}}$; ${{u3}}$.\n\nA parità di denominatore vince il numeratore maggiore. La più grande è ${{valore}}$.",
+  "restoLibro": "Un libro ha ${{n}}$ pagine e ne hai già lette ${{f}}$ del totale. Quante pagine ti **mancano**?",
+  "restoSentiero": "Un sentiero è lungo ${{n}}$ metri e ne hai già percorso ${{f}}$. Quanti metri ti **mancano**?",
+  "resto.sol": "Il totale è ${{uno}}$. Se hai fatto ${{f}}$, mancano ${{b}} - {{a}} = {{c}}$ parti su ${{b}}$.\n\n${{n}} : {{b}} \\cdot {{c}} = {{parte}} \\cdot {{c}} = {{valore}}$",
+  "spesa": "Hai speso i ${{f}}$ dei tuoi risparmi, cioè ${{p}}$ €. Quanti euro avevi all’inizio?",
+  "corsa": "Hai percorso i ${{f}}$ di una gara, cioè ${{p}}$ km. Quanti chilometri è lunga tutta la gara?",
+  "inverso.sol": "Conosci una parte e cerchi il totale. ${{p}}$ corrisponde a ${{a}}$ parti uguali: una parte vale ${{p}} : {{a}} = {{parte}}$.\n\nIl totale è fatto di ${{b}}$ parti: ${{parte}} \\cdot {{b}} = {{valore}}$",
+  "iscritti": "I ${{f}}$ degli iscritti a una palestra sono adulti. I ${{g}}$ degli adulti vengono la sera: sono ${{n}}$ persone. Quanti sono in tutto gli iscritti?",
+  "iscritti.sol": "Parti dall’ultima informazione e torna indietro.\n\n${{n}}$ persone sono ${{c}}$ parti su ${{d}}$ degli adulti: gli adulti sono ${{n}} : {{c}} \\cdot {{d}} = {{u}} \\cdot {{d}} = {{gruppo}}$.\n\nGli adulti sono ${{a}}$ parti su ${{b}}$ degli iscritti: gli iscritti sono ${{gruppo}} : {{a}} \\cdot {{b}} = {{parte}} \\cdot {{b}} = {{valore}}$"
 }

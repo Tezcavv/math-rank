@@ -7,5 +7,7 @@
   "calcola": "Calcola. $$ {{e}} $$",
   "espressione.sol": "Prima potenze e radici, poi moltiplicazioni e divisioni, infine le somme.\n\n${{passaggi}}$",
   "giardino": "Un giardino quadrato ha un’area di ${{area}}$ m². Lo recinti lasciando un’apertura di ${{k}}$ m per il cancello. La rete costa ${{c}}$ € al metro, ma hai uno sconto del ${{p}}\\%$. Quanti euro spendi per la rete?",
-  "giardino.sol": "Il lato misura $\\sqrt{{{area}}} = {{r}}$ m.\n\nLa rete da comprare: $4 \\cdot {{r}} - {{k}} = {{m}}$ m.\n\nSenza sconto costa ${{m}} \\cdot {{c}} = {{tot}}$ €.\n\nLo sconto è ${{tot}} : 100 \\cdot {{p}} = {{s}}$ €. Spendi ${{tot}} - {{s}} = {{valore}}$."
+  "giardino.sol": "Il lato misura $\\sqrt{{{area}}} = {{r}}$ m.\n\nLa rete da comprare: $4 \\cdot {{r}} - {{k}} = {{m}}$ m.\n\nSenza sconto costa ${{m}} \\cdot {{c}} = {{tot}}$ €.\n\nLo sconto è ${{tot}} : 100 \\cdot {{p}} = {{s}}$ €. Spendi ${{tot}} - {{s}} = {{valore}}$.",
+  "serbatoio": "Un serbatoio è pieno per ${{f}}$ della sua capacità. Si usa il ${{p}}\\%$ dell’acqua presente e restano ${{r}}$ litri. Quanti litri contiene il serbatoio quando è pieno?",
+  "serbatoio.sol": "Parti dalla fine. Se si usa il ${{p}}\\%$, resta il $100 - {{p}} = {{tenuto}}$ per cento: prima c’erano ${{r}} : {{tenuto}} \\cdot 100 = {{prima}}$ litri.\n\nQuesti litri sono ${{a}}$ parti su ${{b}}$ della capacità: ${{prima}} : {{a}} \\cdot {{b}} = {{parte}} \\cdot {{b}} = {{valore}}$"
 }

@@ -6,5 +6,7 @@
   "espressione.sol": "Prima la parentesi: ${{parentesi}}$.\n\nPoi la moltiplicazione: ${{fine}}$.",
   "libro": "Lunedì leggi ${{f}}$ di un libro. Martedì leggi ${{g}}$ **di quello che resta**. Quale frazione del libro ti rimane da leggere?",
   "serbatoio": "Da una botte piena si toglie prima ${{f}}$ del contenuto, poi ${{g}}$ **di quello che resta**. Quale frazione del contenuto iniziale rimane?",
-  "problema.sol": "Dopo la prima parte resta ${{resto1}}$.\n\nDella parte rimasta ne resta ${{resto2}}$.\n\nMoltiplica: ${{fine}}$."
+  "problema.sol": "Dopo la prima parte resta ${{resto1}}$.\n\nDella parte rimasta ne resta ${{resto2}}$.\n\nMoltiplica: ${{fine}}$.",
+  "botte": "Da una botte piena si toglie prima ${{f}}$ del contenuto, poi ${{g}}$ **di quello che resta**. Alla fine rimangono ${{litri}}$ litri. Quanti litri c’erano all’inizio?",
+  "botte.sol": "Dopo la prima volta resta ${{resto1}}$ del totale.\n\nLa seconda volta se ne conserva ${{conservata}}$: rimane ${{resto2}}$ del totale.\n\nQuindi ${{r}}$ del totale vale ${{litri}}$ litri. Per trovare il totale si divide per la frazione: ${{fine}}$"
 }

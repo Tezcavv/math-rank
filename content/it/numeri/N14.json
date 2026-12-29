@@ -6,5 +6,7 @@
   "equazione": "Trova tutte le soluzioni. $$ {{e}} $$",
   "equazione.sol": "Un valore assoluto vale ${{c}}$ se quello che c’è dentro è ${{c}}$ oppure $-{{c}}$.\n\nPrimo caso: ${{dentro}} = {{c}}$, quindi $x = {{x1}}$.\n\nSecondo caso: ${{dentro}} = -{{c}}$, quindi $x = {{x2}}$.",
   "maggiore": "Quale di questi numeri è il più grande? Scrivilo. ${{n1}}$ ; ${{n2}}$ ; ${{n3}}$",
-  "maggiore.sol": "Sono tutti positivi: il più grande è quello con il quadrato più grande.\n\n${{q1}}$; ${{q2}}$; ${{q3}}$.\n\nIl più grande è ${{valore}}$."
+  "maggiore.sol": "Sono tutti positivi: il più grande è quello con il quadrato più grande.\n\n${{q1}}$; ${{q2}}$; ${{q3}}$.\n\nIl più grande è ${{valore}}$.",
+  "dueModuli.sol": "Due valori assoluti sono uguali se gli interni sono uguali oppure opposti.\n\nPrimo caso: ${{primo}} = {{secondo}}$, quindi $x = {{x1}}$.\n\nSecondo caso: ${{primo}} = {{opposto}}$, quindi $x = {{x2}}$",
+  "scartare.sol": "Il valore assoluto vale ${{dentro}}$ oppure il suo opposto ${{opposto}}$. Ogni soluzione trovata va però controllata: un valore assoluto non è mai negativo, quindi non può esserlo nemmeno ${{destra}}$.\n\nPonendo ${{cattivo}}$ uguale a ${{destra}}$ si trova ${{falsa}}$. Ma per questo valore il secondo membro vale ${{negativo}}$, che è negativo: va scartato.\n\nL’altro caso è ${{buono}} = {{destra}}$ e dà $x = {{x}}$. Qui entrambi i membri valgono ${{v}}$: la soluzione è solo ${{x}}$"
 }

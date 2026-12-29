@@ -4,5 +4,8 @@
   "cubica.sol": "Cerca il più grande cubo perfetto che divide ${{n}}$: è ${{q}} = {{k}}^3$.\n\n${{passaggi}}$",
   "calcola": "Calcola e semplifica. $$ {{e}} $$",
   "prodotto.sol": "Con lo stesso indice si moltiplicano i radicandi. Poi si porta fuori quello che si può.\n\n${{passaggi}}$",
-  "somma.sol": "Le radici diverse non si possono sommare. Prima semplificale: ${{p1}}$ e ${{p2}}$.\n\nOra il radicale è lo stesso: somma i coefficienti. ${{passaggi}}$"
+  "somma.sol": "Le radici diverse non si possono sommare. Prima semplificale: ${{p1}}$ e ${{p2}}$.\n\nOra il radicale è lo stesso: somma i coefficienti. ${{passaggi}}$",
+  "incognita": "Trova il valore di $x$. $$ {{e}} $$",
+  "incognita.sol": "Semplifica la radice che conosci: ${{semplice}}$.\n\nIsola la radice di $x$ e sottrai i radicali simili: ${{isola}}$.\n\nEleva al quadrato, coefficiente compreso: ${{fine}}$",
+  "espressione.sol": "Semplifica le radici nella parentesi: ora sono simili e si sommano. ${{parentesi}}$\n\nNella divisione le radici uguali si semplificano: ${{divisione}}$\n\nIl prodotto: ${{prodotto}}$\n\nUn intero e un radicale non si possono unire, quindi il risultato è ${{fine}}$"
 }

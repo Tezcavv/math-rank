@@ -10,5 +10,9 @@
   "sacchetti": "Con ${{a}}$ caramelle e ${{b}}$ cioccolatini vuoi preparare sacchetti tutti uguali, senza avanzi. Qual è il numero massimo di sacchetti?",
   "nastri": "Hai due nastri lunghi ${{a}}$ cm e ${{b}}$ cm. Vuoi tagliarli in pezzi tutti uguali, i più lunghi possibile, senza avanzi. Quanti centimetri è lungo ogni pezzo?",
   "problemaMcm": "Serve il più piccolo numero che sia multiplo di entrambi: il mcm.",
-  "problemaMcd": "Serve il più grande numero che divida entrambi: il MCD."
+  "problemaMcd": "Serve il più grande numero che divida entrambi: il MCD.",
+  "inverso": "Due numeri hanno MCD ${{mcd}}$ e mcm ${{mcm}}$. Uno dei due è ${{a}}$. Qual è l’altro?",
+  "inverso.sol": "Nel MCD ci sono i fattori con l’esponente più piccolo, nel mcm quelli con il più grande. Insieme contengono tutti i fattori dei due numeri: il prodotto tra MCD e mcm è uguale al prodotto dei due numeri.\n\n${{mcd}} \\cdot {{mcm}} = {{prodotto}}$\n\nDividi per il numero che conosci: ${{prodotto}} : {{a}} = {{b}}$",
+  "treAutobus": "Tre autobus partono insieme dal capolinea. Poi il primo parte ogni ${{a}}$ minuti, il secondo ogni ${{b}}$ e il terzo ogni ${{c}}$. Quando ripartono di nuovo **tutti e tre insieme**, quante volte è ripartito il primo, contando anche quest’ultima partenza?",
+  "treAutobus.sol": "Scomponi: ${{a}} = {{fa}}$, ${{b}} = {{fb}}$, ${{c}} = {{fc}}$.\n\nRipartono insieme dopo un numero di minuti pari al mcm: ${{conto}} = {{mcm}}$.\n\nIl primo parte ogni ${{a}}$ minuti: ${{mcm}} : {{a}} = {{valore}}$"
 }

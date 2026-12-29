@@ -7,5 +7,6 @@
   "potenze.sol": "Se il meno è dentro la parentesi, si eleva anche quello. Se è fuori, resta davanti.\n\n${{potenze}}$\n\n${{passaggi}}$",
   "frazioni.sol": "Prima la parentesi: ${{parentesi}}$.\n\nPoi moltiplica per la frazione capovolta, tenendo il segno: ${{fine}}$.",
   "temperatura": "All’alba ci sono ${{a}}$ °C. A mezzogiorno la temperatura è salita di ${{b}}$ gradi, poi di sera è scesa di ${{c}}$. Quanti gradi ci sono la sera?",
-  "temperatura.sol": "Salire vuol dire aggiungere, scendere vuol dire togliere.\n\n${{passaggi}}$"
+  "temperatura.sol": "Salire vuol dire aggiungere, scendere vuol dire togliere.\n\n${{passaggi}}$",
+  "espressione.sol": "Parti dalla parentesi quadra. Togliere un prodotto negativo vuol dire aggiungere: ${{interna}}$.\n\nPoi la divisione, con segni diversi: ${{divisione}}$.\n\nUn cubo conserva il segno: ${{potenza}}$.\n\nInfine: ${{fine}}$"
 }

@@ -51,7 +51,7 @@ test('la serie verso Platinum non è ancora giocabile', () => {
 test('composizione: 5 argomenti diversi, il debole quarto, il misto ultimo, livello corretto', () => {
   const argomenti = ['A01', 'A02', 'A03', 'A04', 'A05', 'A06'].map((id, i) => ({
     id,
-    elo: 1050 + i * 80,
+    finale: i === 5,
     quotaCorrette: id === 'A03' ? 0.2 : 0.8,
   }));
   for (let seme = 0; seme < 200; seme++) {
@@ -59,7 +59,9 @@ test('composizione: 5 argomenti diversi, il debole quarto, il misto ultimo, live
     expect(new Set(domande.map((d) => d.argomento)).size).toBe(5);
     expect(domande[3]).toMatchObject({ argomento: 'A03', ruolo: 'debole' });
     expect(domande[4]).toMatchObject({ argomento: 'A06', ruolo: 'finale' });
-    expect(domande.every((d) => d.elo >= 1300 && d.elo <= 1400)).toBe(true);
+    expect(domande.slice(0, 4).every((d) => d.elo >= 1300 && d.elo <= 1400)).toBe(true);
+    expect(domande[4]!.elo).toBeGreaterThanOrEqual(1400);
+    expect(domande[4]!.elo).toBeLessThanOrEqual(1500);
   }
   expect(() => componiSerie(14, argomenti.slice(0, 4), casualeDaSeme(1))).toThrow();
 });

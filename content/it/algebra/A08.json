@@ -4,5 +4,7 @@
   "differenza.sol": "È una differenza di quadrati: ${{p1}}$ e ${{p2}}$. Diventa somma per differenza.\n\n${{passaggi}}$",
   "quadrato.sol": "Il primo e l’ultimo termine sono quadrati: ${{p1}}$ e ${{p2}}$. Quello centrale è il doppio prodotto: ${{p3}}$. È il quadrato di un binomio.\n\n${{passaggi}}$",
   "trinomio.sol": "Cerca due numeri con somma ${{s}}$ e prodotto ${{p}}$: sono ${{a}}$ e ${{b}}$.\n\n${{passaggi}}$",
-  "totale.sol": "Prima raccogli ${{fattore}}$. Poi guarda se la parentesi si scompone ancora.\n\n${{passaggi}}$"
+  "totale.sol": "Prima raccogli ${{fattore}}$. Poi guarda se la parentesi si scompone ancora.\n\n${{passaggi}}$",
+  "coefficiente.sol": "Davanti a $x^2$ c’è ${{d}}$: cerca due numeri con somma ${{s}}$ e prodotto ${{d}} \\cdot {{c}} = {{p}}$. Sono ${{u}}$ e ${{v}}$.\n\nUsali per spezzare il termine centrale: ${{spezzato}}$.\n\nRaccogli a coppie, poi raccogli la parentesi comune: ${{passaggi}}$",
+  "quarto.sol": "Ci sono solo potenze pari: trattalo come un trinomio in $x^2$. Servono due numeri con somma ${{s}}$ e prodotto ${{p}}$: sono ${{q}}$ e ${{r}}$.\n\n${{primo}}$\n\nNon è finita: entrambe le parentesi sono differenze di quadrati.\n\n${{passaggi}}$"
 }

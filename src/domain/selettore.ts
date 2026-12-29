@@ -15,12 +15,30 @@ export type RichiestaSelettore = {
 /** Firma comune: per cambiare criterio di scelta basta passare un'altra funzione. */
 export type Selettore = (richiesta: RichiestaSelettore) => Candidato;
 
-export const selettorePredefinito: Selettore = ({
-  eloGiocatore,
-  candidati,
-  argomentiPassati,
-  casuale,
-}) => scegliPerLivello(eloGiocatore + distanzaCasuale(casuale), candidati, argomentiPassati, casuale);
+export const selettorePredefinito: Selettore = (richiesta) => {
+  const { eloGiocatore, candidati, argomentiPassati, casuale } = richiesta;
+  const ripasso = casuale() < GIOCO.selettore.ripasso.quota ? scegliRipasso(richiesta) : null;
+  return ripasso ?? scegliPerLivello(eloGiocatore + distanzaCasuale(casuale), candidati, argomentiPassati, casuale);
+};
+
+/** Un esercizio base dell'argomento che non si vede da più tempo; null se non c'è nulla da ripassare. */
+function scegliRipasso({ eloGiocatore, candidati, argomentiPassati, casuale }: RichiestaSelettore): Candidato | null {
+  const { finestraArgomenti, massimoPerArgomento, ripasso } = GIOCO.selettore;
+  const recenti = argomentiPassati.slice(-(finestraArgomenti - 1));
+  const facili = candidati.filter(
+    ({ argomento, elo }) =>
+      elo <= eloGiocatore - ripasso.distanzaMinima &&
+      argomentiPassati.includes(argomento) &&
+      argomento !== argomentiPassati.at(-1) &&
+      conta(recenti, argomento) < massimoPerArgomento,
+  );
+  if (facili.length === 0) return null;
+  const ultimaVolta = ({ argomento }: Candidato) => argomentiPassati.lastIndexOf(argomento);
+  const { argomento } = facili.reduce((a, b) => (ultimaVolta(b) < ultimaVolta(a) ? b : a));
+  const suoi = facili.filter((candidato) => candidato.argomento === argomento);
+  const minimo = Math.min(...suoi.map(({ elo }) => elo));
+  return scegli(casuale, suoi.filter(({ elo }) => elo < minimo + GIOCO.puntiPerDivisione));
+}
 
 /** Sceglie l'esercizio adatto al livello cercato, variando gli argomenti. Lo usa anche il test iniziale. */
 export function scegliPerLivello(

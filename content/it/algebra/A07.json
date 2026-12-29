@@ -3,5 +3,9 @@
   "prodotto.sol": "Ogni termine della prima parentesi moltiplica ogni termine della seconda. Poi somma i termini simili.\n\n${{passaggi}}$",
   "differenza.sol": "È una somma per differenza: quadrato del primo meno quadrato del secondo.\n\n${{passaggi}}$",
   "quadrato.sol": "Quadrato di un binomio: quadrato del primo, **doppio prodotto**, quadrato del secondo.\n\n${{passaggi}}$",
-  "espressione.sol": "Sviluppa i due pezzi: ${{p1}}$ e ${{p2}}$.\n\nPoi sottrai cambiando tutti i segni del secondo.\n\n${{passaggi}}$"
+  "espressione.sol": "Sviluppa i due pezzi: ${{p1}}$ e ${{p2}}$.\n\nPoi sottrai cambiando tutti i segni del secondo.\n\n${{passaggi}}$",
+  "sommaQuadrati": "Due numeri $a$ e $b$ hanno somma ${{s}}$ e prodotto ${{p}}$. Quanto vale $a^2 + b^2$? Non serve trovare i due numeri.",
+  "sommaQuadrati.sol": "Parti dal quadrato della somma: $(a + b)^2 = a^2 + 2ab + b^2$.\n\nTogli il doppio prodotto: $a^2 + b^2 = (a + b)^2 - 2ab$.\n\nMetti i valori che conosci: ${{passaggi}}$",
+  "reciproco": "Un numero $x$ è tale che ${{inverso}}$ vale ${{k}}$. Quanto vale ${{quadrato}}$? Non serve trovare $x$.",
+  "reciproco.sol": "Eleva al quadrato la somma che conosci. Nel doppio prodotto la $x$ si semplifica.\n\n${{identita}}$\n\nLa somma cercata è quindi il quadrato di ${{k}}$ meno ${{doppio}}$: ${{passaggi}}$"
 }

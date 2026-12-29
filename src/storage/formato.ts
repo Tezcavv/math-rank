@@ -6,10 +6,10 @@ import type {
   ProgressiMateria,
   RispostaRegistrata,
 } from '../domain/progressi';
-import { GRANDMASTER, type StatoMateria } from '../domain/rank';
+import { ELO_MINIMO, GRANDMASTER, type StatoMateria } from '../domain/rank';
 import type { StatoTest } from '../domain/testIniziale';
 
-const VERSIONE = 1;
+const VERSIONE = 2;
 
 /** Contenuto del file esportato. L'intestazione serve a riconoscere i file di quest'app. */
 const TIPO_FILE = 'studio-matematica-progressi';
@@ -29,7 +29,31 @@ type Grezzo = Record<string, unknown>;
  * Per ogni versione vecchia, la funzione che la porta alla successiva. Quando cambia la forma dei dati:
  * si aumenta VERSIONE e si aggiunge qui un passaggio, con un test che parte da dati veri vecchi.
  */
-const MIGRAZIONI: Record<number, (dati: Grezzo) => Grezzo> = {};
+const MIGRAZIONI: Record<number, (dati: Grezzo) => Grezzo> = {
+  // Il rank Iron (divisioni da 0 a 4, sotto 500 Elo) è stato tolto: chi era lì passa a Bronze V.
+  1: (dati) => {
+    const almeno = (gruppo: unknown, minimi: Record<string, number>): unknown => {
+      if (typeof gruppo !== 'object' || gruppo === null) return gruppo;
+      const nuovo = { ...(gruppo as Grezzo) };
+      for (const [nome, minimo] of Object.entries(minimi)) {
+        const valore = nuovo[nome];
+        // I valori non validi restano come sono: li segnala il controllo successivo.
+        if (typeof valore === 'number' && valore >= 0) nuovo[nome] = Math.max(minimo, valore);
+      }
+      return nuovo;
+    };
+    const materie = Object.entries(oggetto(dati['materie'], 'materie')).map(([nome, valore]) => {
+      const materia = oggetto(valore, nome);
+      const vecchio = materia['stato'] as Grezzo | null | undefined;
+      const eraIron = typeof vecchio?.['divisione'] === 'number' && vecchio['divisione'] < 5;
+      // Una serie per uscire da Iron non serve più: Bronze è già il primo rank.
+      const senzaSerie = eraIron ? { ...vecchio, serie: null } : vecchio;
+      const stato = almeno(senzaSerie, { elo: 500, divisione: 5, piccoDivisione: 5 });
+      return [nome, { ...materia, stato, test: almeno(materia['test'], { stima: 500 }) }];
+    });
+    return { ...dati, materie: Object.fromEntries(materie) };
+  },
+};
 
 export function migra(dati: Grezzo, migrazioni = MIGRAZIONI, versioneAttuale = VERSIONE): Grezzo {
   let attuale = dati;
@@ -94,9 +118,9 @@ function leggiMateria(dati: Grezzo): ProgressiMateria {
 
 function leggiStato(dati: Grezzo): StatoMateria {
   return {
-    elo: intero(dati['elo'], 'elo', 0),
-    divisione: intero(dati['divisione'], 'divisione', 0, GRANDMASTER),
-    piccoDivisione: intero(dati['piccoDivisione'], 'piccoDivisione', 0, GRANDMASTER),
+    elo: intero(dati['elo'], 'elo', ELO_MINIMO),
+    divisione: intero(dati['divisione'], 'divisione', GIOCO.divisioneMinima, GRANDMASTER),
+    piccoDivisione: intero(dati['piccoDivisione'], 'piccoDivisione', GIOCO.divisioneMinima, GRANDMASTER),
     problemiGiocati: intero(dati['problemiGiocati'], 'problemiGiocati', 0),
     serie: opzionale(dati['serie'], (serie) => {
       const domande = elenco(serie['domande'], 'domande').map((id) => testo(id, 'domanda'));
@@ -111,7 +135,7 @@ function leggiStato(dati: Grezzo): StatoMateria {
 
 function leggiTest(dati: Grezzo): StatoTest {
   return {
-    stima: intero(dati['stima'], 'stima', 0),
+    stima: intero(dati['stima'], 'stima', ELO_MINIMO),
     esiti: elenco(dati['esiti'], 'esiti').map((esito) => booleano(esito, 'esito')),
   };
 }

@@ -18,5 +18,7 @@
   "volteLungo": "lungo ${{a}}$ volte il primo",
   "rettangolo.sol": "L’altro lato è ${{lato}}$.\n\nIl perimetro è il doppio della somma dei lati: $2(x + {{lato}}) = {{valore}}$.",
   "eta": "Anna ha $n$ anni. Bruno ha ${{a}}$ volte l’età di Anna. Scrivi la somma delle loro età tra ${{b}}$ anni.",
-  "eta.sol": "Oggi la somma è $n + {{a}}n = {{s}}n$.\n\nTra ${{b}}$ anni **ognuno** avrà ${{b}}$ anni in più: in tutto $2 \\cdot {{b}} = {{d}}$.\n\nLa somma sarà ${{s}}n + {{d}}$."
+  "eta.sol": "Oggi la somma è $n + {{a}}n = {{s}}n$.\n\nTra ${{b}}$ anni **ognuno** avrà ${{b}}$ anni in più: in tutto $2 \\cdot {{b}} = {{d}}$.\n\nLa somma sarà ${{s}}n + {{d}}$.",
+  "resto": "Un quaderno costa $q$ €. Una penna costa ${{b}}$ € **in meno** di un quaderno. Compri ${{a}}$ quaderni e ${{c}}$ penne e paghi con ${{banconota}}$ €. Scrivi il resto in euro usando solo la lettera $q$.",
+  "resto.sol": "Una penna costa $q - {{b}}$. La spesa è ${{a}}q + {{c}}(q - {{b}}) = {{s}}q - {{cb}}$.\n\nIl resto è quello che avanza: togli **tutta** la spesa, quindi serve la parentesi.\n\n${{banconota}} - ({{s}}q - {{cb}}) = {{banconota}} - {{s}}q + {{cb}} = {{tot}} - {{s}}q$"
 }

@@ -2,7 +2,8 @@ import { intero, mescola, type Casuale } from './casuale';
 import { GIOCO } from './config';
 import { inizioDivisione, type StatoMateria } from './rank';
 
-export type ArgomentoSerie = { id: string; elo: number; quotaCorrette: number };
+/** finale: argomento di problemi che combinano gli altri, adatto all'ultima domanda. */
+export type ArgomentoSerie = { id: string; finale: boolean; quotaCorrette: number };
 export type DomandaSerie = { argomento: string; elo: number; ruolo: 'importante' | 'debole' | 'finale' };
 
 /** Falso se mancano i contenuti del rank successivo: al posto della serie si mostra un avviso. */
@@ -12,7 +13,7 @@ export function serieGiocabile(divisione: number): boolean {
 
 /**
  * Compone le 5 domande con gli argomenti del rank che si sta lasciando:
- * 3 argomenti diversi, il più debole e, per finire, quello di livello più alto (i problemi misti).
+ * 3 argomenti diversi, il più debole e, per finire, un problema che combina più argomenti ed è più difficile.
  */
 export function componiSerie(
   divisione: number,
@@ -22,15 +23,17 @@ export function componiSerie(
   if (argomenti.length < GIOCO.serie.domande) {
     throw new Error('Servono almeno 5 argomenti per comporre la serie');
   }
-  const centro = inizioDivisione(divisione + 1) - GIOCO.serie.distanzaDallaSoglia;
-  const scarto = GIOCO.serie.scartoLivello;
+  const { distanzaDallaSoglia, distanzaFinaleDallaSoglia, scartoLivello } = GIOCO.serie;
   const domanda = (argomento: ArgomentoSerie, ruolo: DomandaSerie['ruolo']): DomandaSerie => ({
     argomento: argomento.id,
-    elo: centro + intero(casuale, -scarto, scarto),
+    elo:
+      inizioDivisione(divisione + 1) -
+      (ruolo === 'finale' ? distanzaFinaleDallaSoglia : distanzaDallaSoglia) +
+      intero(casuale, -scartoLivello, scartoLivello),
     ruolo,
   });
 
-  const finale = argomenti.reduce((a, b) => (b.elo > a.elo ? b : a));
+  const finale = argomenti.find((argomento) => argomento.finale) ?? argomenti.at(-1)!;
   const altri = mescola(casuale, argomenti.filter((argomento) => argomento !== finale));
   const debole = altri.reduce((a, b) => (b.quotaCorrette < a.quotaCorrette ? b : a));
   const importanti = altri.filter((argomento) => argomento !== debole).slice(0, GIOCO.serie.domande - 2);

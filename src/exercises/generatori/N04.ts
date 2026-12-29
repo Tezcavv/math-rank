@@ -14,7 +14,7 @@ export function propria(casuale: Casuale, massimo: number, minimo = 2): [number,
 }
 
 export const GENERATORI_N04 = [
-  generatore('N04-semplifica', 920, (casuale) => {
+  generatore('N04-semplifica', 1030, (casuale) => {
     const [a, b] = propria(casuale, 12, 3);
     const m = intero(casuale, 2, 12);
     const [n, d] = [a * m, b * m];
@@ -24,7 +24,7 @@ export const GENERATORI_N04 = [
       soluzione: t('semplifica.sol', { a: n, b: d, m, passaggi: `${fraz(n, d)} = ${fraz(`${n} : ${m}`, `${d} : ${m}`)} = ${fraz(a, b)}` }),
     };
   }),
-  generatore('N04-termine-mancante', 980, (casuale) => {
+  generatore('N04-termine-mancante', 1070, (casuale) => {
     const [a, b] = propria(casuale, 12, 3);
     const k = intero(casuale, 2, 9);
     const sopra = casuale() < 0.5;
@@ -35,7 +35,7 @@ export const GENERATORI_N04 = [
       soluzione: t('manca.sol', { da, a: da * k, k, altro, valore: altro * k }),
     };
   }),
-  generatore('N04-frazione-di', 1050, (casuale) => {
+  generatore('N04-frazione-di', 1140, (casuale) => {
     // Numeratore almeno 2, così il testo resta corretto al plurale ("i 3/4").
     const b = intero(casuale, 3, 10);
     const a = scegli(casuale, daA(2, b - 1).filter((valore) => mcdInteri(valore, b) === 1));
@@ -50,7 +50,7 @@ export const GENERATORI_N04 = [
   // Indovinando si vince una volta su tre: non adatta alla serie.
   generatore(
     'N04-confronta',
-    1130,
+    1180,
     (casuale) => {
       const denominatori = scegli(casuale, [[2, 3, 4], [3, 4, 6], [2, 5, 10], [3, 5, 15], [4, 6, 8], [4, 5, 10], [6, 8, 12], [5, 6, 10]]);
       const m = denominatori.reduce(mcmInteri);
@@ -72,4 +72,39 @@ export const GENERATORI_N04 = [
     },
     false,
   ),
+  generatore('N04-resto', 1240, (casuale) => {
+    const [a, b] = propria(casuale, 10, 5);
+    const parte = intero(casuale, 4, 25);
+    const n = parte * b;
+    return {
+      testo: t(scegli(casuale, ['restoLibro', 'restoSentiero'] as const), { n, f: fraz(a, b) }),
+      risposta: risultato((b - a) * parte),
+      soluzione: t('resto.sol', { n, b, a, c: b - a, f: fraz(a, b), g: fraz(b - a, b), uno: fraz(b, b), parte, valore: (b - a) * parte }),
+    };
+  }),
+  generatore('N04-inverso', 1340, (casuale) => {
+    const b = intero(casuale, 3, 10);
+    const a = scegli(casuale, daA(2, b - 1).filter((valore) => mcdInteri(valore, b) === 1));
+    const parte = intero(casuale, 3, 25);
+    return {
+      testo: t(scegli(casuale, ['spesa', 'corsa'] as const), { p: a * parte, f: fraz(a, b) }),
+      risposta: risultato(b * parte),
+      soluzione: t('inverso.sol', { a, b, p: a * parte, parte, valore: b * parte }),
+    };
+  }),
+  generatore('N04-doppio-inverso', 1450, (casuale) => {
+    // I c/d degli a/b del totale sono n: si torna indietro due volte.
+    const b = intero(casuale, 3, 8);
+    const a = scegli(casuale, daA(2, b - 1).filter((valore) => mcdInteri(valore, b) === 1));
+    const d = intero(casuale, 3, 7);
+    const c = scegli(casuale, daA(2, d - 1).filter((valore) => mcdInteri(valore, d) === 1));
+    const u = (a / mcdInteri(a, d)) * intero(casuale, 1, 4);
+    const [n, gruppo] = [u * c, u * d];
+    const parte = gruppo / a;
+    return {
+      testo: t('iscritti', { f: fraz(a, b), g: fraz(c, d), n }),
+      risposta: risultato(parte * b),
+      soluzione: t('iscritti.sol', { a, b, c, d, n, u, gruppo, parte, valore: parte * b }),
+    };
+  }),
 ];

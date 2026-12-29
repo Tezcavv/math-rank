@@ -13,7 +13,7 @@ const coppia = (x: number, y: number): RispostaAttesa => ({
 const membro = (a: number, b: number) => poli([a, 'x'], [b, 'y']);
 
 export const GENERATORI_A11 = [
-  generatore('A11-sostituzione', 1620, (casuale) => {
+  generatore('A11-sostituzione', 1550, (casuale) => {
     const [x, y] = [conSegno(casuale, 1, 6), conSegno(casuale, 1, 8)];
     const a = conSegno(casuale, 1, 4);
     const b = y - a * x;
@@ -33,7 +33,7 @@ export const GENERATORI_A11 = [
       }),
     };
   }),
-  generatore('A11-riduzione', 1720, (casuale) => {
+  generatore('A11-riduzione', 1640, (casuale) => {
     const [x, y] = [conSegno(casuale, 1, 7), conSegno(casuale, 1, 7)];
     const [a, b] = [intero(casuale, 2, 6), intero(casuale, 2, 5)];
     const d = scegli(casuale, daA(2, 5).filter((v) => v !== b));
@@ -53,7 +53,7 @@ export const GENERATORI_A11 = [
       }),
     };
   }),
-  generatore('A11-problema', 1800, (casuale) => {
+  generatore('A11-problema', 1750, (casuale) => {
     // Prezzi in decimi di euro.
     const [caffe, cornetto] = [intero(casuale, 10, 16), intero(casuale, 11, 24)];
     const [a, b] = [intero(casuale, 2, 5), intero(casuale, 2, 5)];
@@ -70,7 +70,7 @@ export const GENERATORI_A11 = [
   }),
   generatore(
     'A11-quante-soluzioni',
-    1860,
+    1720,
     (casuale) => {
       const caso = intero(casuale, 0, 2);
       const [a, b, n] = [intero(casuale, 1, 6), conSegno(casuale, 1, 6), conSegno(casuale, 1, 9)];
@@ -86,4 +86,41 @@ export const GENERATORI_A11 = [
     },
     false,
   ),
+  generatore('A11-frazioni', 1840, (casuale) => {
+    // x/m + y/n = p e ax + by = q
+    const [m, n] = scegli(casuale, [[2, 3], [3, 2], [2, 5], [3, 4], [4, 3], [3, 5], [5, 2], [4, 6], [6, 4]] as const);
+    const mcm = mcmInteri(m, n);
+    const [f, g] = [mcm / m, mcm / n];
+    const [x, y] = [m * conSegno(casuale, 1, 3), n * conSegno(casuale, 1, 3)];
+    const b = intero(casuale, 2, 5);
+    const a = scegli(casuale, daA(1, 6).filter((v) => f * b - g * v !== 0));
+    const [p, q] = [x / m + y / n, a * x + b * y];
+    const k = f * b - g * a;
+    return {
+      testo: t('risolvi', { e1: `\\frac{x}{${m}} + \\frac{y}{${n}} = ${p}`, e2: `${membro(a, b)} = ${q}` }),
+      risposta: coppia(x, y),
+      soluzione: t('frazioni.sol', {
+        mcm, b, g, x, y,
+        p1: `${membro(f, g)} = ${mcm * p}`,
+        p2: `${membro(f * b, g * b)} = ${mcm * p * b}`,
+        p3: `${membro(a * g, g * b)} = ${q * g}`,
+        p4: `${termineX(k)} = ${k * x}`,
+        p5: `${a === 1 ? '' : `${a} \\cdot `}${par(x)} + ${b}y = ${q}`,
+      }),
+    };
+  }),
+  generatore('A11-miscela', 1940, (casuale) => {
+    // x litri al p% e y litri al q% danno v litri al r%.
+    const p = 5 * intero(casuale, 2, 8);
+    const w = intero(casuale, 3, 9);
+    const u = intero(casuale, 1, w - 1);
+    const k = intero(casuale, 2, 6);
+    const [q, v, x] = [p + 5 * w, w * k, u * k];
+    const r = q - 5 * u;
+    return {
+      testo: t('miscela', { p, q, r, v }),
+      risposta: risultato(x, { incognita: 'x' }),
+      soluzione: t('miscela.sol', { p, q, r, v, tot: r * v, qv: q * v, d: `${p - q}x`, m: r * v - q * v, valore: x }),
+    };
+  }),
 ];

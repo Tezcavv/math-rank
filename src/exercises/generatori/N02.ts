@@ -11,7 +11,7 @@ const comePotenza = (base: number, esponente: number) =>
 const ESPONENTE_MASSIMO: Record<number, number> = { 2: 8, 3: 5, 4: 4, 5: 4, 10: 6 };
 
 export const GENERATORI_N02 = [
-  generatore('N02-calcola', 920, (casuale) => {
+  generatore('N02-calcola', 1030, (casuale) => {
     const base = intero(casuale, 2, 15);
     const esponente = intero(casuale, 2, ESPONENTE_MASSIMO[base] ?? (base < 10 ? 3 : 2));
     const fattori = Array.from({ length: esponente }, () => base).join(' \\cdot ');
@@ -23,7 +23,7 @@ export const GENERATORI_N02 = [
     };
   }),
 
-  generatore('N02-stessa-base', 1020, (casuale) => {
+  generatore('N02-stessa-base', 1080, (casuale) => {
     const base = intero(casuale, 2, 12);
     const [m, n] = [intero(casuale, 2, 9), intero(casuale, 2, 6)];
     const caso = scegli(casuale, ['prodotto', 'quoziente', 'potenza'] as const);
@@ -39,7 +39,7 @@ export const GENERATORI_N02 = [
     };
   }),
 
-  generatore('N02-stesso-esponente', 1080, (casuale) => {
+  generatore('N02-stesso-esponente', 1150, (casuale) => {
     const [a, b] = [intero(casuale, 2, 9), intero(casuale, 2, 9)];
     const n = intero(casuale, 2, 9);
     const [e, conto, base] =
@@ -53,7 +53,7 @@ export const GENERATORI_N02 = [
     };
   }),
 
-  generatore('N02-espressione', 1160, (casuale) => {
+  generatore('N02-espressione', 1250, (casuale) => {
     // [(b^m)^n · b^p] : b^q
     const base = intero(casuale, 2, 10);
     const [m, n, p] = [intero(casuale, 2, 4), intero(casuale, 2, 4), intero(casuale, 2, 5)];
@@ -66,6 +66,44 @@ export const GENERATORI_N02 = [
       testo: t('unaPotenza', { base, e }),
       risposta: comePotenza(base, esponente),
       soluzione: t('espressione.sol', { passaggi: `${e} = ${secondo} = ${terzo} = ${base}^{${esponente}}` }),
+    };
+  }),
+  generatore('N02-base-nascosta', 1350, (casuale) => {
+    // 8^a · 4^b : 2^c, da riscrivere tutto in base 2.
+    const [base, esponenti] = scegli(casuale, [[2, [2, 3, 4, 5]], [2, [2, 3, 4, 5]], [3, [2, 3, 4]], [5, [2, 3]], [10, [2, 3]]] as const);
+    const i = scegli(casuale, esponenti);
+    const j = scegli(casuale, esponenti.filter((esponente) => esponente !== i));
+    const [a, b] = [intero(casuale, 2, 6), intero(casuale, 2, 6)];
+    const c = intero(casuale, 2, i * a + j * b - 2);
+    const [p, q] = [base ** i, base ** j];
+    const e = `${p}^{${a}} \\cdot ${q}^{${b}} : ${base}^{${c}}`;
+    const valore = i * a + j * b - c;
+    return {
+      testo: t('unaPotenza', { base, e }),
+      risposta: comePotenza(base, valore),
+      soluzione: t('baseNascosta.sol', {
+        base,
+        prima: `${p}^{${a}} = (${base}^{${i}})^{${a}} = ${base}^{${i * a}}`,
+        seconda: `${q}^{${b}} = (${base}^{${j}})^{${b}} = ${base}^{${j * b}}`,
+        fine: `${base}^{${i * a}} \\cdot ${base}^{${j * b}} : ${base}^{${c}} = ${base}^{${valore}}`,
+      }),
+    };
+  }),
+  generatore('N02-somma-uguale', 1450, (casuale) => {
+    // (3^n + 3^n + 3^n)^m : 3^c. Le copie sono tante quante la base, quindi l'esponente cresce di 1.
+    const base = scegli(casuale, [2, 3, 4]);
+    const [n, m] = [intero(casuale, 2, 9), intero(casuale, 2, 5)];
+    const c = intero(casuale, 2, (n + 1) * m - 2);
+    const somma = Array.from({ length: base }, () => `${base}^{${n}}`).join(' + ');
+    const valore = (n + 1) * m - c;
+    return {
+      testo: t('unaPotenza', { base, e: `(${somma})^{${m}} : ${base}^{${c}}` }),
+      risposta: comePotenza(base, valore),
+      soluzione: t('sommaUguale.sol', {
+        base,
+        somma: `${somma} = ${base} \\cdot ${base}^{${n}} = ${base}^{${n + 1}}`,
+        fine: `(${base}^{${n + 1}})^{${m}} : ${base}^{${c}} = ${base}^{${(n + 1) * m}} : ${base}^{${c}} = ${base}^{${valore}}`,
+      }),
     };
   }),
 ];

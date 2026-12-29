@@ -223,3 +223,13 @@ test.describe('senza service worker', () => {
     await expect(page.getByRole('link', { name: 'Argomenti' }).first()).toBeVisible();
   });
 });
+
+test('un vecchio salvataggio con il rank Iron riparte da Bronze V', async ({ page }) => {
+  await importa(page, progressiCon(320, 3));
+  await page.goto('./#/gioca/numeri');
+  await expect(page.getByText('Bronze V', { exact: true }).first()).toBeVisible();
+  await rispondi(page, 'numeri', false);
+  await expect(page.getByText(/LP$/).first()).toBeVisible();
+  const progressi = await leggiProgressi(page);
+  expect(progressi).toMatchObject({ versione: 2, materie: { numeri: { stato: { elo: 500, divisione: 5 } } } });
+});

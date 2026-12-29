@@ -28,7 +28,7 @@ function risolviLineare(a: number, b: number, c: number, d: number, soluzione: s
 const base: Generatore = {
   id: 'A05-base',
   argomento: 'A05',
-  elo: 1220,
+  elo: 1130,
   adattoAllaSerie: true,
   crea: (casuale) => {
     const x = conSegno(casuale, 2, 12);
@@ -52,7 +52,7 @@ const base: Generatore = {
 const dueMembri: Generatore = {
   id: 'A05-due-membri',
   argomento: 'A05',
-  elo: 1300,
+  elo: 1180,
   adattoAllaSerie: true,
   crea: (casuale) => {
     const x = conSegno(casuale, 2, 10);
@@ -72,7 +72,7 @@ const dueMembri: Generatore = {
 const soluzioneFrazionaria: Generatore = {
   id: 'A05-soluzione-frazionaria',
   argomento: 'A05',
-  elo: 1350,
+  elo: 1230,
   adattoAllaSerie: true,
   crea: (casuale) => {
     const denominatore = intero(casuale, 2, 7);
@@ -103,7 +103,7 @@ const soluzioneFrazionaria: Generatore = {
 const parentesi: Generatore = {
   id: 'A05-parentesi',
   argomento: 'A05',
-  elo: 1400,
+  elo: 1280,
   adattoAllaSerie: true,
   crea: (casuale) => {
     const x = conSegno(casuale, 2, 9);
@@ -132,7 +132,7 @@ const parentesi: Generatore = {
 const quanteSoluzioni: Generatore = {
   id: 'A05-quante-soluzioni',
   argomento: 'A05',
-  elo: 1420,
+  elo: 1260,
   adattoAllaSerie: false,
   crea: (casuale) => {
     const caso = intero(casuale, 0, 2);
@@ -166,7 +166,7 @@ const quanteSoluzioni: Generatore = {
 const denominatori: Generatore = {
   id: 'A05-denominatori',
   argomento: 'A05',
-  elo: 1470,
+  elo: 1350,
   adattoAllaSerie: true,
   crea: (casuale) => {
     const [m, n] = scegli(casuale, [[2, 3], [2, 5], [3, 4], [3, 5], [4, 6], [2, 4], [3, 6], [5, 4]] as const);
@@ -200,6 +200,41 @@ const denominatori: Generatore = {
   },
 };
 
+const denominatoriConMeno: Generatore = {
+  id: 'A05-denominatori-meno',
+  argomento: 'A05',
+  elo: 1450,
+  adattoAllaSerie: true,
+  crea: (casuale) => {
+    // p(x+a)/m - (x+b)/n = c, con le due frazioni intere per la x scelta.
+    const [m, n, p] = scegli(casuale, [[3, 2, 2], [2, 3, 3], [5, 2, 2], [4, 3, 3], [5, 3, 2], [3, 5, 2], [2, 5, 3], [4, 6, 3]] as const);
+    const mcm = (m * n) / Number(mcd(BigInt(m), BigInt(n)));
+    const x = conSegno(casuale, 2, 9);
+    const termineNoto = (denominatore: number) =>
+      scegli(casuale, [-3, -2, -1, 1, 2, 3, 4].map((v) => denominatore * v - x).filter((v) => v !== 0));
+    const [a, b] = [termineNoto(m), termineNoto(n)];
+    const c = (p * (x + a)) / m - (x + b) / n;
+    const [f, g] = [(mcm / m) * p, mcm / n];
+    return {
+      testo: t('risolvi', {
+        equazione: `\\frac{${p}(${lineare(1, a)})}{${m}}-\\frac{${lineare(1, b)}}{${n}} = ${c}`,
+      }),
+      risposta: { modo: 'equivalente', valore: String(x), incognita: 'x' },
+      soluzione: paragrafi(
+        t('denominatori', {
+          mcm,
+          passaggio: `${f}(${lineare(1, a)})-${g === 1 ? '' : g}(${lineare(1, b)}) = ${mcm * c}`,
+        }),
+        t('togliParentesiMeno', {
+          passaggio: `${sommaLatex(termineX(f), noto(f * a), termineX(-g), noto(-g * b))} = ${mcm * c}`,
+        }),
+        t('riduci', { passaggio: `${termineX(f - g)} = ${(f - g) * x}` }),
+        ...(f - g === 1 ? [] : [dividi(f - g, String(x))]),
+      ),
+    };
+  },
+};
+
 export const GENERATORI_A05 = [
   base,
   dueMembri,
@@ -207,4 +242,5 @@ export const GENERATORI_A05 = [
   parentesi,
   quanteSoluzioni,
   denominatori,
+  denominatoriConMeno,
 ];

@@ -12,5 +12,9 @@
   "crescente": "Le differenze tra un numero e il successivo aumentano sempre della stessa quantità. Quale numero viene dopo? ${{lista}} ;\\; \\ldots$",
   "crescente.sol": "Le differenze sono ${{d1}}$, ${{d2}}$, ${{d3}}$: aumentano ogni volta di ${{k}}$.\n\nLa prossima differenza è ${{d3}} + {{k}} = {{d4}}$, quindi il numero è ${{ultimo}} + {{d4}} = {{valore}}$.",
   "ennesimo": "Una sequenza comincia così: ${{lista}} ;\\; \\ldots$ e prosegue aggiungendo sempre lo stesso valore. Qual è il **{{n}}º** numero?",
-  "ennesimo.sol": "Si aggiunge ogni volta ${{d}}$. Per arrivare al {{n}}º numero partendo dal primo servono ${{n}} - 1 = {{p}}$ passi.\n\n${{a}} + {{p}} \\cdot {{d}} = {{a}} + {{pd}} = {{valore}}$"
+  "ennesimo.sol": "Si aggiunge ogni volta ${{d}}$. Per arrivare al {{n}}º numero partendo dal primo servono ${{n}} - 1 = {{p}}$ passi.\n\n${{a}} + {{p}} \\cdot {{d}} = {{a}} + {{pd}} = {{valore}}$",
+  "posizione": "Una sequenza comincia così: ${{lista}} ;\\; \\ldots$ e prosegue aggiungendo sempre lo stesso valore. In che posizione si trova il numero ${{v}}$? (Il primo numero è in posizione $1$.)",
+  "posizione.sol": "Si aggiunge ogni volta ${{d}}$. Dal primo numero a ${{v}}$ la distanza è ${{v}} - {{a}} = {{distanza}}$, cioè ${{distanza}} : {{d}} = {{passi}}$ passi.\n\nDopo un passo sei in posizione $2$, quindi serve un’unità in più: ${{passi}} + 1 = {{valore}}$",
+  "dueTermini": "In una sequenza si aggiunge sempre lo stesso valore. Il {{p}}º numero è ${{vp}}$ e il {{q}}º è ${{vq}}$. Qual è il **{{n}}º** numero?",
+  "dueTermini.sol": "Dal {{p}}º al {{q}}º numero ci sono ${{q}} - {{p}} = {{passi}}$ passi e si aggiunge ${{vq}} - {{vp}} = {{salto}}$. Ogni passo vale ${{salto}} : {{passi}} = {{d}}$.\n\nDal {{q}}º al {{n}}º ci sono ${{n}} - {{q}} = {{altri}}$ passi: ${{vq}} + {{altri}} \\cdot {{d}} = {{valore}}$"
 }

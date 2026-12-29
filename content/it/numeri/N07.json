@@ -10,5 +10,7 @@
   "recinto": "Un orto quadrato ha un’area di ${{area}}$ m². Quanti metri di rete servono per recintarlo tutto?",
   "piastrelle": "Un pavimento quadrato è coperto da ${{area}}$ piastrelle quadrate uguali. Ogni piastrella ha il lato di ${{k}}$ cm. Quanti centimetri è lungo il lato del pavimento?",
   "recinto.sol": "Il lato è la radice dell’area: $\\sqrt{{{area}}} = {{r}}$.\n\nIl perimetro è quattro volte il lato: $4 \\cdot {{r}} = {{valore}}$.",
-  "piastrelle.sol": "Su ogni lato ci sono $\\sqrt{{{area}}} = {{r}}$ piastrelle.\n\nIl lato misura ${{r}} \\cdot {{k}} = {{valore}}$ cm, cioè ${{valore}}$."
+  "piastrelle.sol": "Su ogni lato ci sono $\\sqrt{{{area}}} = {{r}}$ piastrelle.\n\nIl lato misura ${{r}} \\cdot {{k}} = {{valore}}$ cm, cioè ${{valore}}$.",
+  "vialetto": "Un prato quadrato ha un’area di ${{area}}$ m². Tutto intorno, all’esterno, corre un vialetto largo ${{k}}$ m, che forma con il prato un quadrato più grande. Quanti metri quadrati misura il **solo vialetto**?",
+  "vialetto.sol": "Il lato del prato è $\\sqrt{{{area}}} = {{r}}$ m.\n\nIl vialetto si aggiunge da **entrambe** le parti: il lato del quadrato grande è ${{r}} + 2 \\cdot {{k}} = {{esterno}}$ m.\n\nL’area grande è ${{esterno}}^2 = {{grande}}$ m². Togli il prato: ${{grande}} - {{area}} = {{valore}}$"
 }

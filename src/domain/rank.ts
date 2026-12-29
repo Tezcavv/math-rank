@@ -2,7 +2,6 @@ import { GIOCO } from './config';
 import { variazioneElo, type Esito } from './elo';
 
 export const RANK = [
-  'iron',
   'bronze',
   'silver',
   'gold',
@@ -13,8 +12,8 @@ export const RANK = [
 ] as const;
 export type Rank = (typeof RANK)[number];
 
-/** Indice di Grandmaster, l'unico rank senza divisioni: 0 = Iron V ... 34 = Master I, 35 = Grandmaster. */
-export const GRANDMASTER = (RANK.length - 1) * GIOCO.divisioniPerRank;
+/** Indice di Grandmaster, l'unico rank senza divisioni: 5 = Bronze V ... 34 = Master I, 35 = Grandmaster. */
+export const GRANDMASTER = GIOCO.divisioneMinima + (RANK.length - 1) * GIOCO.divisioniPerRank;
 
 export type StatoSerie = { domande: string[]; esiti: boolean[] };
 
@@ -29,19 +28,30 @@ export type StatoMateria = {
 
 export const inizioDivisione = (divisione: number): number => divisione * GIOCO.puntiPerDivisione;
 
+export const ELO_MINIMO = inizioDivisione(GIOCO.divisioneMinima);
+
 /** Vero per la divisione I di un rank, da cui si esce solo con la serie di promozione. */
 export function richiedeSerie(divisione: number): boolean {
   return divisione < GRANDMASTER && divisione % GIOCO.divisioniPerRank === GIOCO.divisioniPerRank - 1;
 }
 
 export function rankDi(divisione: number): Rank {
-  return RANK[Math.floor(divisione / GIOCO.divisioniPerRank)]!;
+  return RANK[Math.floor((divisione - GIOCO.divisioneMinima) / GIOCO.divisioniPerRank)]!;
+}
+
+const NUMERI = ['V', 'IV', 'III', 'II', 'I'];
+
+/** Il contrario di rankDi e numeroDivisione: silver e IV danno 11. */
+export function indiceDivisione(rank: Rank, numero: string): number {
+  const [posizione, interna] = [RANK.indexOf(rank), NUMERI.indexOf(numero)];
+  if (posizione < 0 || interna < 0) throw new Error(`Divisione sconosciuta: ${rank} ${numero}`);
+  return GIOCO.divisioneMinima + posizione * GIOCO.divisioniPerRank + interna;
 }
 
 /** Numero romano della divisione, da V a I; null in Grandmaster. */
 export function numeroDivisione(divisione: number): string | null {
   if (divisione >= GRANDMASTER) return null;
-  return ['V', 'IV', 'III', 'II', 'I'][divisione % GIOCO.divisioniPerRank]!;
+  return NUMERI[divisione % GIOCO.divisioniPerRank]!;
 }
 
 export function lpMostrati(stato: Pick<StatoMateria, 'elo' | 'divisione'>): number {
@@ -51,14 +61,17 @@ export function lpMostrati(stato: Pick<StatoMateria, 'elo' | 'divisione'>): numb
 
 /** Divisione corrispondente a un Elo, senza considerare il margine di retrocessione. */
 export function divisioneDaElo(elo: number): number {
-  return Math.min(GRANDMASTER, Math.max(0, Math.floor(elo / GIOCO.puntiPerDivisione)));
+  return Math.min(GRANDMASTER, Math.max(GIOCO.divisioneMinima, Math.floor(elo / GIOCO.puntiPerDivisione)));
 }
 
 /** Applica una domanda classificata: aggiorna l'Elo, poi sale, apre la serie o scende di divisione. */
 export function applicaRisposta(stato: StatoMateria, eloProblema: number, esito: Esito): StatoMateria {
   if (stato.serie) throw new Error('Domande classificate sospese: serie di promozione aperta');
 
-  let elo = Math.max(0, stato.elo + variazioneElo(stato.elo, eloProblema, esito, stato.problemiGiocati));
+  let elo = Math.max(
+    ELO_MINIMO,
+    stato.elo + variazioneElo(stato.elo, eloProblema, esito, stato.problemiGiocati),
+  );
   let divisione = stato.divisione;
   let serie: StatoSerie | null = null;
 
@@ -70,7 +83,12 @@ export function applicaRisposta(stato: StatoMateria, eloProblema: number, esito:
     }
     divisione++;
   }
-  while (divisione > 0 && elo < inizioDivisione(divisione) - GIOCO.margineRetrocessione) divisione--;
+  while (
+    divisione > GIOCO.divisioneMinima &&
+    elo < inizioDivisione(divisione) - GIOCO.margineRetrocessione
+  ) {
+    divisione--;
+  }
 
   return {
     elo,

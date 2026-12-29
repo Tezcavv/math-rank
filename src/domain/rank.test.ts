@@ -2,7 +2,9 @@ import { describe, expect, test } from 'vitest';
 import { attesa, variazioneElo } from './elo';
 import {
   applicaRisposta,
+  divisioneDaElo,
   GRANDMASTER,
+  indiceDivisione,
   lpMostrati,
   numeroDivisione,
   rankDi,
@@ -46,10 +48,18 @@ describe('variazione di Elo', () => {
 
 describe('divisioni', () => {
   test('gli indici estremi corrispondono ai rank previsti', () => {
-    expect([rankDi(0), numeroDivisione(0)]).toEqual(['iron', 'V']);
+    expect([rankDi(5), numeroDivisione(5)]).toEqual(['bronze', 'V']);
+    expect(GRANDMASTER).toBe(35);
     expect([rankDi(34), numeroDivisione(34)]).toEqual(['master', 'I']);
     expect([rankDi(GRANDMASTER), numeroDivisione(GRANDMASTER)]).toEqual(['grandmaster', null]);
     expect(etichetta(stato(1342))).toBe('silver II 42');
+  });
+
+  test('da rank e numero all’indice e ritorno', () => {
+    for (let i = 5; i < GRANDMASTER; i++) expect(indiceDivisione(rankDi(i), numeroDivisione(i)!)).toBe(i);
+    expect(indiceDivisione('gold', 'V')).toBe(15);
+    expect(() => indiceDivisione('gold', 'VI')).toThrow();
+    expect(divisioneDaElo(120)).toBe(5);
   });
 
   test('Silver II a 90 LP, +24: Silver I a 14 LP', () => {
@@ -77,8 +87,8 @@ describe('divisioni', () => {
     expect(applicaRisposta(stato(1465, 15), 1465, 'errata').piccoDivisione).toBe(15);
   });
 
-  test('Iron V non scende sotto 0', () => {
-    expect(applicaRisposta(stato(5), 5, 'errata')).toMatchObject({ elo: 0, divisione: 0 });
+  test('Bronze V non scende sotto 500', () => {
+    expect(applicaRisposta(stato(505), 505, 'errata')).toMatchObject({ elo: 500, divisione: 5 });
   });
 
   test('Grandmaster non ha un massimo di LP e può retrocedere', () => {
@@ -99,4 +109,9 @@ test('la probabilità di superare la serie Silver-Gold resta quella voluta', () 
     return Math.round(100 * (5 * p ** 4 * (1 - p) + p ** 5));
   });
   expect(probabilita).toEqual([11, 29, 54, 75, 89]);
+});
+
+test('con la domanda finale di divisione I chi è alla soglia passa il 48% delle volte', () => {
+  const [p, finale] = [attesa(1500, 1350), attesa(1500, 1450)];
+  expect(Math.round(100 * (p ** 4 + 4 * p ** 3 * (1 - p) * finale))).toBe(48);
 });

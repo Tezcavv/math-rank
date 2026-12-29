@@ -5,5 +5,9 @@
   "espressione.sol": "Parti dalla parentesi più interna: ${{interna}}$.\n\nPoi la quadra: ${{quadra}}$.\n\nInfine: ${{fine}}$.",
   "quaderni": "Compri ${{a}}$ quaderni da ${{p}}$ € l’uno e ${{b}}$ penne da ${{q}}$ € l’una. Paghi con ${{banconota}}$ €. Quanti euro ricevi di resto?",
   "scatole": "Un negozio aveva ${{banconota}}$ uova. Ne ha vendute ${{a}}$ confezioni da ${{p}}$ e ${{b}}$ confezioni da ${{q}}$. Quante uova restano?",
-  "problema.sol": "Togli dal totale le due parti, ognuna calcolata con una moltiplicazione.\n\n${{passaggi}}$"
+  "problema.sol": "Togli dal totale le due parti, ognuna calcolata con una moltiplicazione.\n\n${{passaggi}}$",
+  "inverso": "Trova il numero $x$ che rende vera l’uguaglianza. $$ {{e}} $$",
+  "inverso.sol": "Percorri le operazioni al contrario, partendo dall’ultima.\n\nPrima di togliere ${{c}}$ c’era ${{d}} + {{c}} = {{prodotto}}$.\n\nPrima di moltiplicare per ${{b}}$ c’era ${{prodotto}} : {{b}} = {{parentesi}}$.\n\nQuesto è il valore della parentesi, quindi $x = {{parentesi}} - {{a}} = {{x}}$",
+  "gita": "${{n}}$ alunni vanno in gita con ${{m}}$ insegnanti. Il pullman costa ${{pullman}}$ € in tutto e l’ingresso al museo ${{p}}$ € a persona, insegnanti compresi. La scuola dà un contributo di ${{contributo}}$ €. Il resto della spesa si divide in parti uguali **solo tra gli alunni**. Quanti euro paga ogni alunno?",
+  "gita.sol": "Le persone sono ${{n}} + {{m}} = {{persone}}$ e gli ingressi costano ${{persone}} \\cdot {{p}} = {{ingressi}}$ €.\n\nTolto il contributo, restano da pagare ${{pullman}} + {{ingressi}} - {{contributo}} = {{spesa}}$ €.\n\nPagano solo gli alunni: ${{spesa}} : {{n}} = {{quota}}$."
 }

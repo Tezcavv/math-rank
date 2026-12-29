@@ -75,7 +75,9 @@ export function vera(a: Espressione, b: Espressione, punto: Punto): boolean {
   if (!x || !y) return false;
   if ('esatto' in x && 'esatto' in y) return uguali(x.esatto, y.esatto);
   const reale = (v: typeof x) => ('esatto' in v ? aNumero(v.esatto) : v.reale);
-  return Math.abs(reale(x) - reale(y)) < 1e-9;
+  const [p, q] = [reale(x), reale(y)];
+  // Tolleranza relativa: 3^(-19) e 3^(-20) sono piccoli, ma diversi.
+  return Math.abs(p - q) <= Math.max(1e-13, 1e-9 * Math.max(Math.abs(p), Math.abs(q)));
 }
 
 function identita(a: Espressione, b: Espressione): boolean {
@@ -140,3 +142,16 @@ export function veraDisequazione(e: Espressione, punto: ReadonlyMap<string, Razi
 export const GRIGLIA = Array.from({ length: 321 }, (_, i) => razionale(i - 160, 4)).filter(
   (x) => x.d === 1n || Math.abs(aNumero(x)) < 10,
 );
+
+const esitiNoti = new Map<string, boolean[] | null>();
+
+/** Dove è vera una disequazione, punto per punto della griglia. Il risultato si ricorda: è la parte lenta dei test. */
+export function esitiSuGriglia(latex: string, incognita: string): boolean[] | null {
+  const chiave = `${incognita}|${latex}`;
+  const noti = esitiNoti.get(chiave);
+  if (noti !== undefined) return noti;
+  const letta = leggiFormula(latex);
+  const esiti = letta && GRIGLIA.map((x) => veraDisequazione(letta, new Map([[incognita, x]])) ?? false);
+  esitiNoti.set(chiave, esiti);
+  return esiti;
+}

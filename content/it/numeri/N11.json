@@ -11,5 +11,6 @@
   "normalizza": "${{m}}$ è maggiore di $10$: sposta la virgola di un posto e aumenta l’esponente di $1$.\n\n${{passaggi}}$",
   "luce": "La luce percorre circa $3 \\cdot 10^5$ km al secondo. Quanti secondi impiega a percorrere ${{d}}$ km? Scrivi il risultato in notazione scientifica.",
   "cellule": "Una fila di cellule è lunga ${{d}}$ m. Ogni cellula è lunga ${{u}}$ m. Quante cellule ci sono nella fila? Scrivi il risultato in notazione scientifica.",
-  "divisione.sol": "Dividi la lunghezza totale per ${{u}}$: prima i numeri tra loro, poi le potenze di $10$.\n\n${{passaggi}}$"
+  "divisione.sol": "Dividi la lunghezza totale per ${{u}}$: prima i numeri tra loro, poi le potenze di $10$.\n\n${{passaggi}}$",
+  "potenza.sol": "Il quadrato vale per entrambi i fattori: ${{quadrato}}$.\n\nPoi dividi i numeri tra loro e le potenze di $10$ tra loro. Se serve, sposta la virgola per avere una sola cifra prima.\n\n${{passaggi}}$"
 }

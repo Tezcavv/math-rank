@@ -1,5 +1,5 @@
 import { describe, expect, test } from 'vitest';
-import argomenti from '../../../content/topics.json';
+import { provaLivelli } from '../controlloGeneratori';
 import { creaEsercizio, GENERATORI } from '../index';
 import type { Esercizio } from '../tipi';
 import { verifica } from '../verifica';
@@ -97,8 +97,4 @@ test('le tre risposte di "quante soluzioni" escono tutte spesso', () => {
   expect(Math.min(...conteggi)).toBeGreaterThan(250);
 });
 
-test('almeno 3 difficoltà diverse, entro 150 punti dal livello dell’argomento', () => {
-  const base = argomenti.find((argomento) => argomento.id === 'A05')!.elo;
-  expect(new Set(generatori.map((generatore) => generatore.elo)).size).toBeGreaterThanOrEqual(3);
-  for (const { elo } of generatori) expect(Math.abs(elo - base)).toBeLessThanOrEqual(150);
-});
+provaLivelli('A05');

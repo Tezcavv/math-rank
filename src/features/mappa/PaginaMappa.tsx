@@ -1,16 +1,15 @@
 import type { Materia, Progressi } from '../../domain/progressi';
-import { divisioneDaElo } from '../../domain/rank';
 import { t } from '../../i18n';
 import { BarraPadronanza } from '../../ui/BarraPadronanza';
 import { indirizzo } from '../../ui/navigazione';
 import { PulsanteLink } from '../../ui/Pulsante';
 import { nomeRank } from '../../ui/rank';
-import { argomentiDi, disponibile, titoloArgomento, trovaArgomento, type Argomento } from '../argomenti';
+import { argomentiDi, disponibile, ingressoDi, titoloArgomento, trovaArgomento, type Argomento } from '../argomenti';
 
 /** Gli argomenti di una materia raggruppati per livello, con i prerequisiti anche di altre materie. */
 export function PaginaMappa({ materia, progressi }: { materia: Materia; progressi: Progressi }) {
   const argomenti = argomentiDi(materia);
-  const livelli = [...new Set(argomenti.map(({ elo }) => divisioneDaElo(elo)))].sort((a, b) => a - b);
+  const livelli = [...new Set(argomenti.map(ingressoDi))].sort((a, b) => a - b);
   const mia = progressi.materie[materia].stato?.divisione;
 
   return (
@@ -27,7 +26,7 @@ export function PaginaMappa({ materia, progressi }: { materia: Materia; progress
           </h2>
           <ul className="grid gap-3 sm:grid-cols-2">
             {argomenti
-              .filter(({ elo }) => divisioneDaElo(elo) === livello)
+              .filter((argomento) => ingressoDi(argomento) === livello)
               .map((argomento) => (
                 <Nodo key={argomento.id} argomento={argomento} padronanza={progressi.padronanza[argomento.id] ?? 0} />
               ))}

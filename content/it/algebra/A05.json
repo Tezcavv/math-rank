@@ -14,5 +14,6 @@
   "casoUna": "I termini con $x$ non si annullano: resta ${{passaggio}}$, che ha una sola soluzione, $x = {{soluzione}}$.",
   "casoNessuna": "I termini con $x$ si annullano e resta ${{passaggio}}$, che è falso. L’equazione è impossibile: nessun valore di $x$ la rende vera.",
   "casoInfinite": "I due membri sono uguali: resta ${{passaggio}}$, sempre vero. L’equazione è indeterminata: ogni valore di $x$ è soluzione.",
-  "sommaNumeri": "Somma i numeri a destra: ${{passaggio}}$."
+  "sommaNumeri": "Somma i numeri a destra: ${{passaggio}}$.",
+  "togliParentesiMeno": "Il meno davanti alla seconda frazione vale per **tutto** il suo numeratore: togliendo la parentesi cambiano tutti i segni. ${{passaggio}}$."
 }

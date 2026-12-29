@@ -32,6 +32,15 @@ test('in prevalenza domande sotto il livello del giocatore', () => {
   expect(scelte.some((scelta) => scelta.elo > 1250)).toBe(true);
 });
 
+test('circa una domanda su 10 è un esercizio base già visto', () => {
+  // A 1650 il livello più basso cercato è circa 1500: le domande da 1000 possono venire solo dal ripasso.
+  const scelte = simula(1650, 2000);
+  const base = scelte.filter((scelta) => scelta.elo === 1000).length;
+  expect(base).toBeGreaterThan(140);
+  expect(base).toBeLessThan(260);
+  expect(scelte[0]!.elo).toBeGreaterThan(1000);
+});
+
 test('sotto i contenuti disponibili propone le domande più facili', () => {
   expect(simula(300, 50).every((scelta) => scelta.elo === 1000)).toBe(true);
 });

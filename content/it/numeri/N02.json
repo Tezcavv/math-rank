@@ -6,5 +6,7 @@
   "quoziente.sol": "La base è la stessa e si divide: gli esponenti si sottraggono.\n\n${{passaggi}}$",
   "potenza.sol": "È una potenza di potenza: gli esponenti si moltiplicano.\n\n${{passaggi}}$",
   "stessoEsponente.sol": "Gli esponenti sono uguali: si lavora sulle basi e l’esponente resta quello.\n\n${{passaggi}}$",
-  "espressione.sol": "Applica una proprietà alla volta. Prima la potenza di potenza, poi la parentesi, infine la divisione.\n\n${{passaggi}}$"
+  "espressione.sol": "Applica una proprietà alla volta. Prima la potenza di potenza, poi la parentesi, infine la divisione.\n\n${{passaggi}}$",
+  "baseNascosta.sol": "Le basi sono diverse, ma sono tutte potenze di ${{base}}$. Riscrivile.\n\n${{prima}}$\n\n${{seconda}}$\n\nOra la base è la stessa: ${{fine}}$",
+  "sommaUguale.sol": "Nella parentesi c’è una **somma**: gli esponenti non si sommano. Sono ${{base}}$ termini uguali, cioè una moltiplicazione per ${{base}}$.\n\n${{somma}}$\n\nOra usa le proprietà: ${{fine}}$"
 }

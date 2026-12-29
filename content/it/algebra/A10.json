@@ -7,5 +7,6 @@
   "base.sol": "Condizione: il denominatore non può essere zero, quindi $x \\ne {{vietato}}$.\n\nMoltiplica entrambi i membri per ${{d}}$: ${{p1}}$.\n\nTogli la parentesi e risolvi: ${{p2}}$, quindi $x = {{valore}}$. La condizione è rispettata.",
   "due.sol": "Condizioni: $x \\ne {{v1}}$ e $x \\ne {{v2}}$.\n\nMoltiplica in croce: ${{p1}}$.\n\nTogli le parentesi: ${{p2}}$.\n\nPorta le $x$ da una parte: ${{p3}}$, quindi $x = {{valore}}$. Rispetta le condizioni.",
   "scarta": "Risolvi l’equazione. Attenzione alle condizioni di esistenza. $$ {{e}} $$",
-  "scarta.sol": "Condizione: $x \\ne {{a}}$.\n\nI denominatori sono uguali: basta che siano uguali i numeratori, ${{p1}}$.\n\nPorta tutto a sinistra e scomponi: ${{p2}}$.\n\nSi trovano ${{a}}$ e ${{b}}$, ma ${{a}}$ annulla il denominatore e va scartato. Resta $x = {{b}}$."
+  "scarta.sol": "Condizione: $x \\ne {{a}}$.\n\nI denominatori sono uguali: basta che siano uguali i numeratori, ${{p1}}$.\n\nPorta tutto a sinistra e scomponi: ${{p2}}$.\n\nSi trovano ${{a}}$ e ${{b}}$, ma ${{a}}$ annulla il denominatore e va scartato. Resta $x = {{b}}$.",
+  "tre.sol": "Scomponi l’ultimo denominatore: ${{fattori}}$. È il denominatore comune.\n\nCondizioni: $x \\ne {{q}}$ e $x \\ne -{{q}}$.\n\nMoltiplica tutto per il denominatore comune: ${{p1}}$.\n\nTogli le parentesi: ${{p2}}$.\n\nSomma i termini simili e porta i numeri a destra: ${{p3}}$.\n\nQuindi $x = {{valore}}$, che rispetta le condizioni: la soluzione è ${{valore}}$"
 }

@@ -5,5 +5,9 @@
   "potenze.sol": "Metti i numeri al posto delle lettere. Prima le potenze, poi le moltiplicazioni, infine le somme.\n\n${{passaggi}}$",
   "trapezio": "L’area di un trapezio è $\\frac{(B + b) \\cdot h}{2}$. Calcolala con $B = {{g}}$, $b = {{p}}$ e $h = {{h}}$.",
   "velocita": "La distanza percorsa partendo da fermi è $\\frac{a \\cdot t^2}{2}$. Calcolala con $a = {{a}}$ e $t = {{s}}$.",
-  "formula.sol": "Sostituisci ogni lettera con il suo numero, poi calcola.\n\n${{passaggi}}$"
+  "formula.sol": "Sostituisci ogni lettera con il suo numero, poi calcola.\n\n${{passaggi}}$",
+  "coefficiente": "L’espressione $kx^2 + {{b}}x$ vale ${{v}}$ quando $x = {{x}}$. Quanto vale $k$?",
+  "coefficiente.sol": "Metti ${{x}}$ al posto di $x$: il primo termine diventa $k \\cdot {{q}}$, il secondo ${{b}} \\cdot {{x}} = {{bx}}$.\n\nTogli dal totale la parte che conosci: ${{v}} - {{bx}} = {{resto}}$. È il valore di $k \\cdot {{q}}$.\n\nQuindi dividi: ${{resto}} : {{q}} = {{valore}}$",
+  "blocco": "Due numeri $a$ e $b$ non si conoscono, ma si sa che ${{blocco}}$ vale ${{v}}$. Quanto vale ${{e}}$?",
+  "blocco.sol": "Non serve trovare $a$ e $b$. Confronta i coefficienti: sono tutti ${{k}}$ volte quelli del blocco che conosci.\n\n${{parte}} = {{k}}({{blocco}})$\n\nMetti il valore al posto del blocco: ${{conto}}$"
 }

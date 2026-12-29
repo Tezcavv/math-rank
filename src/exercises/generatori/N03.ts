@@ -33,7 +33,7 @@ const soluzioneMcm = (a: number, b: number) =>
   t('mcm.sol', { a, b, fa: scomposizione(a), fb: scomposizione(b), conto: scomposizione(mcmInteri(a, b)), valore: mcmInteri(a, b) });
 
 export const GENERATORI_N03 = [
-  generatore('N03-scomponi', 960, (casuale) => {
+  generatore('N03-scomponi', 1030, (casuale) => {
     let n = 1;
     let quanti = 0;
     const obiettivo = intero(casuale, 3, 5);
@@ -50,15 +50,15 @@ export const GENERATORI_N03 = [
       soluzione: t('scomponi.sol', { n, fattori: fattoriPrimi(n).join(' \\cdot '), risposta }),
     };
   }),
-  generatore('N03-mcd', 1030, (casuale) => {
+  generatore('N03-mcd', 1070, (casuale) => {
     const [a, b] = coppia(casuale, 18);
     return { testo: t('mcd', { a, b }), risposta: risultato(mcdInteri(a, b)), soluzione: soluzioneMcd(a, b) };
   }),
-  generatore('N03-mcm', 1070, (casuale) => {
+  generatore('N03-mcm', 1150, (casuale) => {
     const [a, b] = coppia(casuale, 12);
     return { testo: t('mcm', { a, b }), risposta: risultato(mcmInteri(a, b)), soluzione: soluzioneMcm(a, b) };
   }),
-  generatore('N03-problema', 1160, (casuale) => {
+  generatore('N03-problema', 1250, (casuale) => {
     const [a, b] = coppia(casuale, 12);
     const contesto = scegli(casuale, ['autobus', 'luci', 'sacchetti', 'nastri'] as const);
     const conMcm = contesto === 'autobus' || contesto === 'luci';
@@ -68,6 +68,29 @@ export const GENERATORI_N03 = [
       soluzione: conMcm
         ? `${t('problemaMcm')}\n\n${soluzioneMcm(a, b)}`
         : `${t('problemaMcd')}\n\n${soluzioneMcd(a, b)}`,
+    };
+  }),
+  generatore('N03-inverso', 1350, (casuale) => {
+    const [a, b] = coppia(casuale, 15);
+    const [mcd, mcm] = [mcdInteri(a, b), mcmInteri(a, b)];
+    return {
+      testo: t('inverso', { a, mcd, mcm }),
+      risposta: risultato(b),
+      soluzione: t('inverso.sol', { a, mcd, mcm, prodotto: mcd * mcm, b }),
+    };
+  }),
+  generatore('N03-tre-autobus', 1440, (casuale) => {
+    const comune = intero(casuale, 2, 6);
+    const [a, b, c] = scegli(casuale, [[2, 3, 4], [3, 4, 6], [2, 3, 5], [4, 5, 10], [3, 4, 8], [2, 5, 6], [4, 6, 9], [3, 5, 6]] as const).map(
+      (numero) => numero * comune,
+    ) as [number, number, number];
+    const mcm = mcmInteri(mcmInteri(a, b), c);
+    return {
+      testo: t('treAutobus', { a, b, c }),
+      risposta: risultato(mcm / a),
+      soluzione: t('treAutobus.sol', {
+        a, b, c, fa: scomposizione(a), fb: scomposizione(b), fc: scomposizione(c), conto: scomposizione(mcm), mcm, valore: mcm / a,
+      }),
     };
   }),
 ];

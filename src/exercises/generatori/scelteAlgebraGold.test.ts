@@ -7,7 +7,7 @@ import { aNumero } from '../verifica/razionale';
 /** Per ogni variante confronta l'opzione dichiarata con quella ricalcolata dal testo; tutte devono uscire spesso. */
 function provaScelta(generatore: string, opzioni: number, ricalcola: (formula: string) => number) {
   const conteggi = Array<number>(opzioni).fill(0);
-  for (let seme = 0; seme < 400; seme++) {
+  for (let seme = 0; seme < 1000; seme++) {
     const { testo, risposta } = creaEsercizio(generatore, seme);
     const attesa = ricalcola(formule(testo).find((formula) => /[=<>]|\\[lg]e/.test(formula))!);
     expect([testo, risposta.modo === 'scelta' && risposta.corretta]).toEqual([testo, attesa]);

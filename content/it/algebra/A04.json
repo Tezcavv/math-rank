@@ -5,5 +5,9 @@
   "monomi.sol": "Moltiplica i numeri tra loro. Per ogni lettera somma gli esponenti.\n\n${{passaggi}}$",
   "togliParentesi": "Togli le parentesi e semplifica. $$ {{e}} $$",
   "sottrazione.sol": "Il più davanti alla parentesi non cambia niente. Il meno cambia **tutti** i segni che ci sono dentro.\n\n${{passaggi}}$",
-  "distributiva.sol": "Il monomio davanti alla parentesi moltiplica ogni termine. Poi somma i termini simili.\n\n${{passaggi}}$"
+  "distributiva.sol": "Il monomio davanti alla parentesi moltiplica ogni termine. Poi somma i termini simili.\n\n${{passaggi}}$",
+  "mancante": "Quale polinomio bisogna **sommare** a ${{primo}}$ per ottenere ${{somma}}$?",
+  "mancante.sol": "È l’operazione inversa: dal risultato si toglie il polinomio che conosci. Attento al meno, che cambia tutti i segni.\n\n${{passaggi}}$",
+  "area": "Una parete rettangolare ha i lati lunghi ${{a}}x + {{b}}$ e ${{c}}x$. Dentro c’è una finestra rettangolare con i lati lunghi $x + {{e}}$ e ${{d}}x$. Scrivi l’area della parete **senza la finestra**, togliendo le parentesi e semplificando.",
+  "area.sol": "L’area di tutta la parete: ${{grande}}$.\n\nL’area della finestra: ${{piccola}}$.\n\nSottrai, cambiando segno a tutti i termini della finestra: ${{passaggi}}$"
 }

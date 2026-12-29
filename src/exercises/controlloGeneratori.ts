@@ -1,6 +1,9 @@
 import katex from 'katex';
 import { describe, expect, test } from 'vitest';
 import argomenti from '../../content/topics.json';
+import { divisioneDaElo, indiceDivisione, inizioDivisione, rankDi } from '../domain/rank';
+import { ingressoDi } from '../features/argomenti';
+import { daA } from './aiuti';
 import {
   assegnazioni,
   comeEspressione,
@@ -10,7 +13,7 @@ import {
   leggiFormula,
   punti,
   vera,
-  veraDisequazione,
+  esitiSuGriglia,
   type Assegnazione,
   type Punto,
 } from './controllo';
@@ -18,7 +21,23 @@ import { creaEsercizio, GENERATORI } from './index';
 import type { Esercizio } from './tipi';
 import { verifica, type RispostaAttesa } from './verifica';
 
-const VARIANTI = 300;
+const VARIANTI = 1000;
+/** Un generatore richiede 1-2 secondi, di più quando i file di test girano tutti insieme. */
+const TEMPO_MASSIMO = 30_000;
+
+/** Ogni argomento deve avere esercizi adatti a tutte le divisioni in cui può uscire. */
+export function provaLivelli(id: string): void {
+  test('esercizi per ogni divisione del rank, da quella in cui l’argomento entra fino alla I', () => {
+    const suoi = GENERATORI.filter(({ argomento }) => argomento === id);
+    const ingresso = ingressoDi(argomenti.find((argomento) => argomento.id === id)!);
+    const ultima = indiceDivisione(rankDi(ingresso), 'I');
+    const perSerie = suoi.filter(({ adattoAllaSerie }) => adattoAllaSerie);
+    const coperte = [...new Set(perSerie.map(({ elo }) => divisioneDaElo(elo)))].sort((a, b) => a - b);
+    expect(coperte).toEqual(daA(ingresso, ultima));
+    if (ingresso === ultima) expect(perSerie.length).toBeGreaterThanOrEqual(3);
+    for (const { elo } of suoi) expect([ingresso, elo >= inizioDivisione(ingresso)]).toEqual([ingresso, true]);
+  });
+}
 
 /** Traduzioni dal testo: non hanno uguaglianze da ricalcolare e hanno una prova dedicata in algebraSilver.test.ts. */
 const SENZA_CALCOLI = new Set(['A02-frase', 'A02-contesto']);
@@ -28,11 +47,7 @@ export function provaArgomento(id: string) {
   const generatori = GENERATORI.filter(({ argomento }) => argomento === id);
 
   describe(id, () => {
-    test('almeno 3 difficoltà, entro 150 punti dal livello dell’argomento', () => {
-      const base = argomenti.find((argomento) => argomento.id === id)!.elo;
-      expect(new Set(generatori.map(({ elo }) => elo)).size).toBeGreaterThanOrEqual(3);
-      for (const { elo } of generatori) expect(Math.abs(elo - base)).toBeLessThanOrEqual(150);
-    });
+    provaLivelli(id);
 
     test.each(generatori.map((generatore) => [generatore.id, generatore] as const))('%s', (idGeneratore, generatore) => {
       const esercizi = Array.from({ length: VARIANTI }, (_, seme) => creaEsercizio(idGeneratore, seme));
@@ -54,7 +69,7 @@ export function provaArgomento(id: string) {
       // Le formule che il lettore non capisce si saltano: qui si controlla che non siano tutte.
       if (generatore.adattoAllaSerie && !SENZA_CALCOLI.has(idGeneratore)) expect(verificate).toBeGreaterThanOrEqual(VARIANTI);
       if (generatore.adattoAllaSerie) expect(esercizi.some(({ risposta }) => risposta.modo === 'scelta')).toBe(false);
-    });
+    }, TEMPO_MASSIMO);
   });
 }
 
@@ -115,12 +130,9 @@ const disequazioni = (testo: string) => formule(testo).filter((formula) => /[<>]
 
 /** Una disequazione mostrata deve avere le stesse soluzioni della risposta: si provano molti valori. */
 function confrontaDisequazioni(mostrata: string, risposta: RispostaAttesa & { modo: 'disequazione' }): string[] {
-  const [data, attesa] = [leggiFormula(mostrata), leggiFormula(risposta.soluzione)];
+  const [data, attesa] = [mostrata, risposta.soluzione].map((latex) => esitiSuGriglia(latex, risposta.incognita));
   if (!data || !attesa) return [`disequazione illeggibile: ${mostrata}`];
-  const diversi = GRIGLIA.filter((x) => {
-    const punto = new Map([[risposta.incognita, x]]);
-    return (veraDisequazione(data, punto) ?? false) !== veraDisequazione(attesa, punto);
-  });
+  const diversi = GRIGLIA.filter((_, i) => data[i] !== attesa[i]);
   return diversi.slice(0, 3).map((x) => `${mostrata}: soluzione diversa per ${x.n}/${x.d}`);
 }
 

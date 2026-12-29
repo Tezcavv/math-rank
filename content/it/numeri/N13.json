@@ -13,5 +13,9 @@
   "unaPotenza": "Scrivi il risultato come una sola potenza di base ${{base}}$. $$ {{e}} $$",
   "proprieta.sol": "Le proprietà delle potenze valgono anche con gli esponenti negativi. Somma quando moltiplichi, sottrai quando dividi.\n\n${{passaggi}}$",
   "somma.sol": "Trasforma ogni potenza in frazione: ${{p1}}$ e ${{p2}}$.\n\nPoi calcola: ${{passaggi}}$.",
-  "basi.sol": "Scrivi tutto con la stessa base: ${{b1}}$ e ${{b2}}$.\n\n${{passaggi}}$"
+  "basi.sol": "Scrivi tutto con la stessa base: ${{b1}}$ e ${{b2}}$.\n\n${{passaggi}}$",
+  "esponente": "Trova il valore di $x$. $$ {{e}} $$",
+  "esponente.sol": "Scrivi tutto con la stessa base: ${{potenza}}$.\n\nIl primo membro diventa una sola potenza: ${{unita}}$.\n\nDue potenze con la stessa base sono uguali solo se hanno lo stesso esponente: ${{equazione}}$.\n\nQuindi ${{isolata}}$ e $x = {{x}}$",
+  "raccoglimento": "Il risultato non dipende dal numero naturale $n$. Calcolalo. $$ {{e}} $$",
+  "raccoglimento.sol": "Sopra c’è una somma o una differenza: gli esponenti non si possono unire. Raccogli ${{fattore}}$.\n\n${{sopra}}$\n\nOra dividi le potenze, sottraendo gli esponenti: ${{divisione}}$.\n\nResta ${{fine}}$"
 }

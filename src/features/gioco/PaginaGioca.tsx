@@ -21,7 +21,7 @@ import { RiquadroDomanda } from '../../ui/RiquadroDomanda';
 import { Stemma } from '../../ui/Stemma';
 import { TitoloConFocus } from '../../ui/TitoloConFocus';
 import { suonaDivisione } from '../animazioni/suoni';
-import { argomentiDi, titoloArgomento } from '../argomenti';
+import { argomentiDi, ingressoDi, titoloArgomento } from '../argomenti';
 import type { Aggiorna } from '../useProgressi';
 import { apriDomanda, modoAttuale, rispondi, type Catalogo, type Modo } from './flusso';
 import { RisultatoSerie } from './RisultatoSerie';
@@ -37,7 +37,11 @@ function creaCatalogo(materia: Materia): Catalogo {
   return {
     candidati: candidatiPer(ids),
     candidatiSerie: candidatiPer(ids, true),
-    eloArgomenti: new Map(argomenti.map(({ id, elo }) => [id, elo])),
+    argomenti: argomenti.map((argomento) => ({
+      id: argomento.id,
+      ingresso: ingressoDi(argomento),
+      finale: argomento.finale ?? false,
+    })),
   };
 }
 const CATALOGHI: Record<Materia, Catalogo> = {

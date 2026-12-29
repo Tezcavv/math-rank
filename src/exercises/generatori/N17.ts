@@ -9,7 +9,7 @@ import { comeRadicale, conRadice } from './N15';
 const t = testiEsercizi(testi);
 
 export const GENERATORI_N17 = [
-  generatore('N17-potenze', 1850, (casuale) => {
+  generatore('N17-potenze', 1910, (casuale) => {
     // a^(-m) + b^(p/q) - |c - d|
     const [a, m] = [intero(casuale, 2, 5), intero(casuale, 1, 2)];
     const [b, q, p] = scegli(casuale, [[4, 2, 3], [8, 3, 2], [27, 3, 2], [16, 4, 3], [9, 2, 3], [25, 2, 3], [64, 3, 2], [32, 5, 2]] as const);
@@ -29,13 +29,13 @@ export const GENERATORI_N17 = [
       }),
     };
   }),
-  generatore('N17-diagonale', 1910, (casuale) => {
+  generatore('N17-diagonale', 1920, (casuale) => {
     const d = 2 * intero(casuale, 2, 40);
     const l = conRadice(d / 2, 2);
     const valore = conRadice(2 * d, 2);
     return { testo: t('diagonale', { d }), risposta: comeRadicale(valore), soluzione: t('diagonale.sol', { d, l, valore }) };
   }),
-  generatore('N17-quadrati', 1970, (casuale) => {
+  generatore('N17-quadrati', 1950, (casuale) => {
     // (a + √r)² - (√r + b)(√r - b) = a² + b² + 2a√r
     const r = scegli(casuale, [2, 3, 5, 6, 7]);
     const [a, b] = [intero(casuale, 2, 6), intero(casuale, 1, 6)];
@@ -55,7 +55,7 @@ export const GENERATORI_N17 = [
       }),
     };
   }),
-  generatore('N17-equazione', 2060, (casuale) => {
+  generatore('N17-equazione', 1980, (casuale) => {
     // x√r = bx + n, con n multiplo di r - b²: la soluzione è c(√r + b).
     const [r, b] = scegli(casuale, [[3, 1], [5, 1], [5, 2], [6, 1], [6, 2], [7, 1], [7, 2], [11, 3], [10, 2], [13, 3], [2, 1]] as const);
     const c = intero(casuale, 1, 6);

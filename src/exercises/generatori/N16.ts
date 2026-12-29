@@ -16,7 +16,7 @@ function radicaleSu(n: number, r: number, d: number): string {
 }
 
 export const GENERATORI_N16 = [
-  generatore('N16-differenza', 1710, (casuale) => {
+  generatore('N16-differenza', 1630, (casuale) => {
     const [r, b] = [scegli(casuale, RADICANDI), intero(casuale, 1, 6)];
     const k = intero(casuale, 1, 4);
     const radicale = conRadice(k, r);
@@ -28,7 +28,7 @@ export const GENERATORI_N16 = [
       soluzione: t('differenza.sol', { passaggi: `${e} = (${radicale})^2 - ${b}^2 = ${k * k * r} - ${b * b} = ${valore}` }),
     };
   }),
-  generatore('N16-quadrato', 1780, (casuale) => {
+  generatore('N16-quadrato', 1670, (casuale) => {
     const [r, a] = [scegli(casuale, RADICANDI), intero(casuale, 1, 7)];
     const segno = scegli(casuale, ['+', '-']);
     const e = `(${a} ${segno} \\sqrt{${r}})^2`;
@@ -39,7 +39,7 @@ export const GENERATORI_N16 = [
       soluzione: t('quadrato.sol', { passaggi: `${e} = ${a}^2 ${segno} 2 \\cdot ${a} \\cdot \\sqrt{${r}} + (\\sqrt{${r}})^2 = ${valore}` }),
     };
   }),
-  generatore('N16-esponente', 1830, (casuale) => {
+  generatore('N16-esponente', 1730, (casuale) => {
     const indice = intero(casuale, 2, 4);
     const base = intero(casuale, 2, indice === 2 ? 9 : indice === 3 ? 5 : 3);
     const p = scegli(casuale, daA(1, 5).filter((n) => mcdInteri(n, indice) === 1 && base ** n <= 250));
@@ -59,7 +59,7 @@ export const GENERATORI_N16 = [
       }),
     };
   }),
-  generatore('N16-razionalizza', 1870, (casuale) => {
+  generatore('N16-razionalizza', 1760, (casuale) => {
     const [a, k, r] = [intero(casuale, 1, 12), intero(casuale, 1, 4), scegli(casuale, RADICANDI)];
     const e = fraz(a, conRadice(k, r));
     const valore = radicaleSu(a, r, k * r);
@@ -70,7 +70,7 @@ export const GENERATORI_N16 = [
       soluzione: t('semplice.sol', { r, passaggi: intermedio.endsWith(`= ${valore}`) ? `${e} = ${intermedio}` : `${e} = ${intermedio} = ${valore}` }),
     };
   }),
-  generatore('N16-razionalizza-somma', 1960, (casuale) => {
+  generatore('N16-razionalizza-somma', 1850, (casuale) => {
     // c·(r - b²) / (√r ± b) = c·(√r ∓ b): il denominatore si semplifica sempre.
     const [r, b] = scegli(casuale, [[3, 1], [5, 1], [5, 2], [6, 1], [6, 2], [7, 1], [7, 2], [11, 3], [10, 2], [10, 3], [13, 3], [2, 1]] as const);
     const c = intero(casuale, 1, 5);
@@ -86,6 +86,26 @@ export const GENERATORI_N16 = [
       soluzione: t('somma.sol', {
         coniugato,
         passaggi: `${e} = ${fraz(c * d === 1 ? coniugato : `${c * d}(${coniugato})`, `${r} - ${b * b}`)} = ${c === 1 ? coniugato : `${c}(${coniugato}) = ${valore}`}`,
+      }),
+    };
+  }),
+  generatore('N16-due-frazioni', 1940, (casuale) => {
+    // cd/(√r - b) + ed/(√r + b), con d = r - b²: ogni frazione si semplifica.
+    const [r, b] = scegli(casuale, [[3, 1], [5, 1], [5, 2], [6, 1], [6, 2], [7, 1], [7, 2], [11, 3], [10, 2], [10, 3], [2, 1]] as const);
+    const c = intero(casuale, 1, 5);
+    const g = scegli(casuale, daA(1, 5).filter((v) => v !== c));
+    const d = r - b * b;
+    const [meno, piu] = [`\\sqrt{${r}} - ${b}`, `\\sqrt{${r}} + ${b}`];
+    const per = (n: number, somma: string) => (n === 1 ? somma : `${n}(${somma})`);
+    const [f1, f2] = [fraz(c * d, meno), fraz(g * d, piu)];
+    const valore = `${conRadice(c + g, r)} ${c > g ? '+' : '-'} ${Math.abs(c - g) * b}`;
+    return {
+      testo: t('calcola', { e: `${f1} + ${f2}` }),
+      risposta: comeRadicale(valore),
+      soluzione: t('dueFrazioni.sol', {
+        p1: `${f1} = ${fraz(per(c * d, piu), `${r} - ${b * b}`)} = ${per(c, piu)}`,
+        p2: `${f2} = ${fraz(per(g * d, meno), `${r} - ${b * b}`)} = ${per(g, meno)}`,
+        passaggi: `${per(c, piu)} + ${per(g, meno)} = ${valore}`,
       }),
     };
   }),

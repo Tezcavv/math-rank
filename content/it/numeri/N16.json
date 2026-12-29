@@ -7,5 +7,6 @@
   "esponenteNegativo.sol": "Il segno meno capovolge. Il denominatore dell’esponente è l’indice della radice, il numeratore è la potenza.\n\n${{passaggi}}$",
   "razionalizza": "Razionalizza, cioè riscrivi senza radici al denominatore, e semplifica. $$ {{e}} $$",
   "semplice.sol": "Moltiplica sopra e sotto per $\\sqrt{{{r}}}$: al denominatore la radice sparisce.\n\n${{passaggi}}$",
-  "somma.sol": "Moltiplica sopra e sotto per ${{coniugato}}$: al denominatore si forma una differenza di quadrati.\n\n${{passaggi}}$"
+  "somma.sol": "Moltiplica sopra e sotto per ${{coniugato}}$: al denominatore si forma una differenza di quadrati.\n\n${{passaggi}}$",
+  "dueFrazioni.sol": "Razionalizza una frazione alla volta, moltiplicando sopra e sotto per la somma o la differenza opposta.\n\n${{p1}}$\n\n${{p2}}$\n\nOra somma i radicali con i radicali e i numeri con i numeri: ${{passaggi}}$"
 }

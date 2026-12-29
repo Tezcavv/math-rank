@@ -3,6 +3,7 @@ import katex from 'katex';
 import { describe, expect, test } from 'vitest';
 import testi from '../src/i18n/it.json';
 import { assegnazioni, controllaUguaglianze, formule } from '../src/exercises/controllo';
+import { ingressoDi } from '../src/features/argomenti';
 import argomenti from './topics.json';
 
 describe('mappa degli argomenti', () => {
@@ -13,11 +14,22 @@ describe('mappa degli argomenti', () => {
     for (const { id } of argomenti) expect(testi).toHaveProperty([`argomento.${id}`]);
   });
 
-  test('i prerequisiti esistono e non sono più difficili dell’argomento', () => {
-    for (const { id, elo, prerequisiti } of argomenti) {
+  test('ogni rank di una materia ha almeno 5 argomenti e uno per la domanda finale', () => {
+    for (const materia of ['numeri', 'algebra']) {
+      for (const rank of ['silver', 'gold']) {
+        const gruppo = argomenti.filter((argomento) => argomento.materia === materia && argomento.rank === rank);
+        expect(gruppo.length).toBeGreaterThanOrEqual(5);
+        expect(gruppo.filter(({ finale }) => finale)).toHaveLength(1);
+      }
+    }
+  });
+
+  test('i prerequisiti esistono e non entrano dopo l’argomento', () => {
+    for (const argomento of argomenti) {
+      const { id, prerequisiti } = argomento;
       for (const prerequisito of prerequisiti) {
         expect([id, prerequisito, perId.has(prerequisito)]).toEqual([id, prerequisito, true]);
-        expect(perId.get(prerequisito)!.elo).toBeLessThanOrEqual(elo);
+        expect(ingressoDi(perId.get(prerequisito)!)).toBeLessThanOrEqual(ingressoDi(argomento));
       }
     }
   });

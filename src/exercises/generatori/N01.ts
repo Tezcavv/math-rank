@@ -7,7 +7,7 @@ const t = testiEsercizi(testi);
 /* Ordine delle operazioni. Solo numeri naturali: i negativi arrivano con N10. */
 
 export const GENERATORI_N01 = [
-  generatore('N01-precedenze', 920, (casuale) => {
+  generatore('N01-precedenze', 1030, (casuale) => {
     const [b, c] = [intero(casuale, 2, 9), intero(casuale, 2, 9)];
     const a = intero(casuale, 1, 30);
     const d = intero(casuale, 2, 9);
@@ -24,7 +24,7 @@ export const GENERATORI_N01 = [
     };
   }),
 
-  generatore('N01-problema', 980, (casuale) => {
+  generatore('N01-problema', 1080, (casuale) => {
     const [a, b] = [intero(casuale, 2, 6), intero(casuale, 2, 6)];
     const [p, q] = [intero(casuale, 2, 6), intero(casuale, 2, 6)];
     const spesa = a * p + b * q;
@@ -39,7 +39,7 @@ export const GENERATORI_N01 = [
     };
   }),
 
-  generatore('N01-parentesi', 1030, (casuale) => {
+  generatore('N01-parentesi', 1150, (casuale) => {
     const [a, b] = [intero(casuale, 2, 12), intero(casuale, 2, 12)];
     const c = intero(casuale, 2, 9);
     const d = intero(casuale, 1, 15);
@@ -56,7 +56,7 @@ export const GENERATORI_N01 = [
     };
   }),
 
-  generatore('N01-espressione', 1140, (casuale) => {
+  generatore('N01-espressione', 1250, (casuale) => {
     // [a + (b - c) · d] : e + f, costruita scegliendo prima il risultato della divisione.
     const [differenza, c, d] = [intero(casuale, 2, 7), intero(casuale, 2, 9), intero(casuale, 2, 6)];
     const divisore = intero(casuale, 2, 9);
@@ -74,6 +74,32 @@ export const GENERATORI_N01 = [
         quadra: `${quadra} = ${a} + ${differenza * d} = ${quoziente * divisore}`,
         fine: `${quoziente * divisore} : ${divisore} + ${f} = ${quoziente} + ${f} = ${valore}`,
       }),
+    };
+  }),
+  generatore('N01-inverso', 1340, (casuale) => {
+    // (x + a) · b - c = d
+    const [x, a] = [intero(casuale, 2, 20), intero(casuale, 2, 15)];
+    const b = intero(casuale, 2, 9);
+    const c = intero(casuale, 1, Math.min(30, (x + a) * b - 1));
+    const d = (x + a) * b - c;
+    return {
+      testo: t('inverso', { e: `(x + ${a}) \\cdot ${b} - ${c} = ${d}` }),
+      risposta: risultato(x, { incognita: 'x' }),
+      soluzione: t('inverso.sol', { a, b, c, d, prodotto: d + c, parentesi: x + a, x }),
+    };
+  }),
+  generatore('N01-gita', 1440, (casuale) => {
+    const [n, m] = [intero(casuale, 18, 27), intero(casuale, 2, 3)];
+    const p = intero(casuale, 4, 9);
+    const quota = p + intero(casuale, 6, 14);
+    const contributo = 10 * intero(casuale, 4, 12);
+    const [persone, spesa] = [n + m, n * quota];
+    const ingressi = persone * p;
+    const pullman = spesa + contributo - ingressi;
+    return {
+      testo: t('gita', { n, m, p, pullman, contributo }),
+      risposta: risultato(quota),
+      soluzione: t('gita.sol', { n, m, p, pullman, contributo, persone, ingressi, spesa, quota }),
     };
   }),
 ];

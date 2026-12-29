@@ -12,5 +12,14 @@
   "rettangolo": "Un rettangolo ha il perimetro di ${{p}}$ cm. La base è più lunga dell’altezza di ${{d}}$ cm. Quanti cm² misura l’**area**?",
   "rettangolo.sol": "Chiama $x$ l’altezza. La base è $x + {{d}}$.\n\n$2(x + x + {{d}}) = {{p}}$\n\n$4x + {{dd}} = {{p}}$, quindi $4x = {{m}}$ e $x = {{x}}$.\n\nLa base è ${{x}} + {{d}} = {{b}}$. L’area è ${{b}} \\cdot {{x}} = {{valore}}$.",
   "biglietti": "Al cinema il biglietto intero costa ${{a}}$ € e il ridotto ${{r}}$ €. Sono entrate ${{n}}$ persone e l’incasso è ${{tot}}$ €. Quanti biglietti **interi** sono stati venduti?",
-  "biglietti.sol": "Chiama $x$ i biglietti interi. I ridotti sono ${{n}} - x$.\n\n${{a}}x + {{r}}({{n}} - x) = {{tot}}$\n\nTogli la parentesi: ${{a}}x + {{rn}} - {{r}}x = {{tot}}$.\n\nSomma i termini simili: ${{d}} = {{m}}$.\n\nQuindi $x = {{valore}}$."
+  "biglietti.sol": "Chiama $x$ i biglietti interi. I ridotti sono ${{n}} - x$.\n\n${{a}}x + {{r}}({{n}} - x) = {{tot}}$\n\nTogli la parentesi: ${{a}}x + {{rn}} - {{r}}x = {{tot}}$.\n\nSomma i termini simili: ${{d}} = {{m}}$.\n\nQuindi $x = {{valore}}$.",
+  "avanzo": "Un’insegnante distribuisce dei fogli alla classe. Se ne dà ${{a}}$ a testa, ne avanzano ${{avanzo}}$. Per darne ${{b}}$ a testa, ne mancano ${{mancanti}}$. Quanti **fogli** ha?",
+  "avanzo.sol": "Chiama $x$ il numero di alunni. I fogli sono sempre gli stessi, quindi puoi scriverli in due modi.\n\n${{a}}x + {{avanzo}} = {{b}}x - {{mancanti}}$\n\nPorta le $x$ da una parte e i numeri dall’altra: ${{m}} = {{d}}$, quindi $x = {{x}}$.\n\nLa domanda chiede i fogli: ${{a}} \\cdot {{x}} + {{avanzo}} = {{valore}}$",
+  "parti": "In una scuola {{m}} degli alunni arriva a piedi, {{n}} arriva in bicicletta e gli altri ${{r}}$ prendono l’autobus. Quanti sono in tutto gli alunni?",
+  "parte.2": "metà",
+  "parte.3": "un terzo",
+  "parte.4": "un quarto",
+  "parte.5": "un quinto",
+  "parte.6": "un sesto",
+  "parti.sol": "Chiama $x$ il numero totale di alunni. Le tre parti insieme danno il totale: ${{eq}}$.\n\nMoltiplica tutto per ${{mcm}}$, il mcm dei denominatori: ${{senza}}$.\n\nPorta le $x$ da una parte: ${{fine}}$.\n\nDividi: $x = {{valore}}$"
 }

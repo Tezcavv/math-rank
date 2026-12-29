@@ -33,7 +33,6 @@ export type Aspetto = {
 
 /** Penne per ala, loro lunghezza e corona: più il rank è alto, più lo stemma è ricco. */
 const FORMA: Record<Rank, readonly [penne: number, lunghezza: number, corona: boolean]> = {
-  iron: [0, 0, false],
   bronze: [1, 60, false],
   silver: [2, 78, false],
   gold: [6, 172, true],
