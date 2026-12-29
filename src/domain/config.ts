@@ -45,6 +45,9 @@ export const GIOCO = {
     massimoPerArgomento: 3,
   },
 
+  /** Quota del percorso che manca (se corretta) o già fatto (se errata) guadagnata o persa a ogni risposta. */
+  padronanza: { quotaCorretta: 0.15, quotaErrata: 0.1 },
+
   /** Ultima divisione con contenuti: Gold I. Per ora la serie verso Platinum non si può giocare. */
   ultimaDivisioneConContenuti: 19,
 } as const;

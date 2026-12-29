@@ -1,0 +1,67 @@
+import { GIOCO } from './config';
+import type { Esito } from './elo';
+import type { StatoMateria } from './rank';
+import type { StatoTest } from './testIniziale';
+
+/** Materie con contenuti giocabili. Le altre compaiono solo come "In arrivo". */
+export const MATERIE = ['numeri', 'algebra'] as const;
+export type Materia = (typeof MATERIE)[number];
+
+/** Domanda aperta: resta la stessa anche ricaricando la pagina, così non si può evitare. */
+export type DomandaAperta = { esercizio: string; inizio: number };
+
+export type RispostaRegistrata = {
+  modo: 'test' | 'classificata' | 'serie';
+  esercizio: string;
+  argomento: string;
+  eloEsercizio: number;
+  esito: Esito;
+  tempoMs: number;
+  data: string;
+};
+
+export type ProgressiMateria = {
+  /** Null finché il test iniziale non è completato: la materia è "Non classificata". */
+  stato: StatoMateria | null;
+  test: StatoTest | null;
+  domanda: DomandaAperta | null;
+  registro: RispostaRegistrata[];
+};
+
+export type Preferenze = { audio: boolean; effetti: 'sistema' | 'completi' | 'ridotti' };
+
+/** Tutto ciò che si salva sul dispositivo. Se cambia forma, serve una migrazione in src/storage/formato.ts. */
+export type Progressi = {
+  versione: 1;
+  materie: Record<Materia, ProgressiMateria>;
+  /** Da 0 a 100 per argomento; assente significa 0. */
+  padronanza: Record<string, number>;
+  preferenze: Preferenze;
+};
+
+export function nuoviProgressi(): Progressi {
+  const vuota = (): ProgressiMateria => ({ stato: null, test: null, domanda: null, registro: [] });
+  return {
+    versione: 1,
+    materie: { numeri: vuota(), algebra: vuota() },
+    padronanza: {},
+    preferenze: { audio: true, effetti: 'sistema' },
+  };
+}
+
+/** Restituisce una copia con una materia cambiata: lo stato di React non si modifica mai sul posto. */
+export function conMateria(progressi: Progressi, materia: Materia, nuova: ProgressiMateria): Progressi {
+  return { ...progressi, materie: { ...progressi.materie, [materia]: nuova } };
+}
+
+/** Aggiorna la padronanza dopo un esercizio. "Non lo so" non la cambia. */
+export function aggiornaPadronanza(progressi: Progressi, argomento: string, esito: Esito): Progressi {
+  if (esito === 'non-lo-so') return progressi;
+  const { quotaCorretta, quotaErrata } = GIOCO.padronanza;
+  const attuale = progressi.padronanza[argomento] ?? 0;
+  const nuova =
+    esito === 'corretta'
+      ? Math.min(100, attuale + Math.max(1, Math.round((100 - attuale) * quotaCorretta)))
+      : Math.round(attuale * (1 - quotaErrata));
+  return { ...progressi, padronanza: { ...progressi.padronanza, [argomento]: nuova } };
+}
