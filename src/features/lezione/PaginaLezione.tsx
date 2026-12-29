@@ -1,8 +1,10 @@
 import { lazy } from 'react';
+import type { Materia } from '../../domain/progressi';
 import { t } from '../../i18n';
 import { indirizzo } from '../../ui/navigazione';
 import { PulsanteLink } from '../../ui/Pulsante';
 import { ARGOMENTI, caricaLezione, disponibile, titoloArgomento, type Argomento } from '../argomenti';
+import type { Aggiorna } from '../useProgressi';
 import { MiniVerifica } from './MiniVerifica';
 
 /** Un componente "lazy" per lezione, creato una volta sola: il testo si scarica quando la si apre. */
@@ -10,7 +12,9 @@ const TESTI = new Map(
   ARGOMENTI.filter(disponibile).map((argomento) => [argomento.id, lazy(caricaLezione(argomento)!)]),
 );
 
-export default function PaginaLezione({ argomento }: { argomento: Argomento }) {
+type Props = { argomento: Argomento; aggiorna: Aggiorna };
+
+export default function PaginaLezione({ argomento, aggiorna }: Props) {
   const Testo = TESTI.get(argomento.id)!;
   const prerequisiti = ARGOMENTI.filter(({ id }) => argomento.prerequisiti.includes(id));
   const successivi = ARGOMENTI.filter((altro) => altro.prerequisiti.includes(argomento.id));
@@ -23,11 +27,11 @@ export default function PaginaLezione({ argomento }: { argomento: Argomento }) {
       {/* Falso positivo: Testo viene dalla mappa TESTI, creata una volta sola fuori dal componente. */}
       {/* oxlint-disable-next-line react/static-components */}
       <Testo />
-      <MiniVerifica argomento={argomento.id} />
+      <MiniVerifica argomento={argomento.id} aggiorna={aggiorna} />
       <div className="mt-8 flex flex-wrap gap-3">
         <PulsanteLink href={indirizzo.allenamento(argomento.id)}>{t('nav.allenamento')}</PulsanteLink>
-        <PulsanteLink aspetto="secondario" href={indirizzo.classificata}>
-          {t('nav.classificata')}
+        <PulsanteLink aspetto="secondario" href={indirizzo.mappa(argomento.materia as Materia)}>
+          {t('home.mappa')}
         </PulsanteLink>
       </div>
       <Collegati titolo={t('lezione.successivi')} argomenti={successivi} />

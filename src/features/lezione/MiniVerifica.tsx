@@ -1,8 +1,10 @@
 import { useState } from 'react';
+import { aggiornaPadronanza } from '../../domain/progressi';
 import { candidatiPer, nuovoEsercizio, type Esercizio } from '../../exercises';
 import { t } from '../../i18n';
 import { Pulsante } from '../../ui/Pulsante';
 import { RiquadroDomanda } from '../../ui/RiquadroDomanda';
+import type { Aggiorna } from '../useProgressi';
 
 const DOMANDE = 3;
 
@@ -14,7 +16,7 @@ function nuoveDomande(argomento: string): Esercizio[] {
   );
 }
 
-export function MiniVerifica({ argomento }: { argomento: string }) {
+export function MiniVerifica({ argomento, aggiorna }: { argomento: string; aggiorna: Aggiorna }) {
   const [domande, setDomande] = useState<Esercizio[] | null>(null);
   const [indice, setIndice] = useState(0);
   const [corrette, setCorrette] = useState(0);
@@ -41,7 +43,10 @@ export function MiniVerifica({ argomento }: { argomento: string }) {
           <RiquadroDomanda
             key={domanda.id}
             esercizio={domanda}
-            onEsito={(esito) => esito === 'corretta' && setCorrette(corrette + 1)}
+            onEsito={(esito) => {
+              if (esito === 'corretta') setCorrette(corrette + 1);
+              aggiorna((prima) => aggiornaPadronanza(prima, argomento, esito));
+            }}
             azioni={<Pulsante onClick={() => setIndice(indice + 1)}>{t('lezione.verifica.avanti')}</Pulsante>}
           />
         </>

@@ -1,10 +1,12 @@
 import { useState } from 'react';
+import { aggiornaPadronanza } from '../../domain/progressi';
 import { candidatiPer, nuovoEsercizio, type Esercizio } from '../../exercises';
 import { t } from '../../i18n';
 import { indirizzo } from '../../ui/navigazione';
 import { Pulsante, PulsanteLink } from '../../ui/Pulsante';
 import { RiquadroDomanda } from '../../ui/RiquadroDomanda';
 import { titoloArgomento } from '../argomenti';
+import type { Aggiorna } from '../useProgressi';
 
 const DIFFICOLTA = ['facile', 'media', 'difficile'] as const;
 type Difficolta = (typeof DIFFICOLTA)[number];
@@ -23,7 +25,7 @@ function estrai(argomento: string, difficolta: Difficolta, visti: readonly strin
   return nuovoEsercizio(generatori[visti.length % generatori.length]!, visti, Math.random);
 }
 
-export default function PaginaAllenamento({ argomento }: { argomento: string }) {
+export default function PaginaAllenamento({ argomento, aggiorna }: { argomento: string; aggiorna: Aggiorna }) {
   const [difficolta, setDifficolta] = useState<Difficolta>('facile');
   const [visti, setVisti] = useState<string[]>([]);
   // Passando una funzione, il primo esercizio si crea una volta sola e non a ogni ridisegno.
@@ -57,7 +59,7 @@ export default function PaginaAllenamento({ argomento }: { argomento: string }) 
       <RiquadroDomanda
         key={esercizio.id}
         esercizio={esercizio}
-        onEsito={() => {}}
+        onEsito={(esito) => aggiorna((prima) => aggiornaPadronanza(prima, argomento, esito))}
         azioni={
           <>
             <Pulsante onClick={() => prossimo(difficolta)}>{t('allenamento.avanti')}</Pulsante>
