@@ -1,0 +1,8 @@
+{
+  "semplifica": "Semplifica il radicale, portando fuori dalla radice tutto il possibile. $$ {{e}} $$",
+  "fuori.sol": "Cerca il più grande quadrato perfetto che divide ${{n}}$: è ${{q}}$.\n\n${{passaggi}}$",
+  "cubica.sol": "Cerca il più grande cubo perfetto che divide ${{n}}$: è ${{q}} = {{k}}^3$.\n\n${{passaggi}}$",
+  "calcola": "Calcola e semplifica. $$ {{e}} $$",
+  "prodotto.sol": "Con lo stesso indice si moltiplicano i radicandi. Poi si porta fuori quello che si può.\n\n${{passaggi}}$",
+  "somma.sol": "Le radici diverse non si possono sommare. Prima semplificale: ${{p1}}$ e ${{p2}}$.\n\nOra il radicale è lo stesso: somma i coefficienti. ${{passaggi}}$"
+}

@@ -1,0 +1,10 @@
+{
+  "calcola": "Calcola. $$ {{e}} $$",
+  "espressione.sol": "Il valore assoluto toglie il segno. Prima calcola quello che c’è dentro: ${{p1}}$ e ${{p2}}$.\n\n${{passaggi}}$",
+  "distanza": "Quanto distano sulla retta dei numeri ${{a}}$ e ${{b}}$?",
+  "distanza.sol": "La distanza è il valore assoluto della differenza: non importa l’ordine.\n\n$\\left|{{a}} - {{pb}}\\right| = \\left|{{d}}\\right| = {{valore}}$",
+  "equazione": "Trova tutte le soluzioni. $$ {{e}} $$",
+  "equazione.sol": "Un valore assoluto vale ${{c}}$ se quello che c’è dentro è ${{c}}$ oppure $-{{c}}$.\n\nPrimo caso: ${{dentro}} = {{c}}$, quindi $x = {{x1}}$.\n\nSecondo caso: ${{dentro}} = -{{c}}$, quindi $x = {{x2}}$.",
+  "maggiore": "Quale di questi numeri è il più grande? Scrivilo. ${{n1}}$ ; ${{n2}}$ ; ${{n3}}$",
+  "maggiore.sol": "Sono tutti positivi: il più grande è quello con il quadrato più grande.\n\n${{q1}}$; ${{q2}}$; ${{q3}}$.\n\nIl più grande è ${{valore}}$."
+}

@@ -1,0 +1,73 @@
+## L’idea
+
+Qui si combinano potenze negative, valori assoluti, radicali e razionalizzazione. Non serve nessuna formula nuova: serve **ordine**.
+
+1. Dividi l’espressione in **blocchi** e calcolali uno alla volta.
+2. Quando un blocco ha un meno davanti, **tienilo tra parentesi** finché non hai cambiato tutti i segni.
+3. Lascia i radicali esatti fino alla fine: niente approssimazioni.
+4. Controlla con una stima. Se $\sqrt{2}$ vale circa $1{,}4$, il risultato ti sembra possibile?
+
+## Esempi svolti
+
+### Tre blocchi diversi
+
+$$
+4^{-1} + 9^{\frac{3}{2}} - \left|3 - 8\right|
+$$
+
+Il primo: $4^{-1} = \frac{1}{4}$. Il secondo: $9^{\frac{3}{2}} = 3^3 = 27$. Il terzo: $\left|3 - 8\right| = 5$.
+
+$$
+\frac{1}{4} + 27 - 5 = \frac{1}{4} + 22 = \frac{89}{4}
+$$
+
+### Attenzione al meno
+
+$$
+(1 + \sqrt{3})^2 - (\sqrt{3} + 4)(\sqrt{3} - 4)
+$$
+
+Primo blocco: $(1 + \sqrt{3})^2 = 1 + 2\sqrt{3} + 3 = 4 + 2\sqrt{3}$.
+
+Secondo blocco: $(\sqrt{3} + 4)(\sqrt{3} - 4) = 3 - 16 = -13$.
+
+$$
+4 + 2\sqrt{3} - (-13) = 17 + 2\sqrt{3}
+$$
+
+### Un problema di geometria
+
+La diagonale di un quadrato è il lato per $\sqrt{2}$: si ricava dal teorema di Pitagora. Se la diagonale è $10$ cm, il lato è:
+
+$$
+\frac{10}{\sqrt{2}} = \frac{10\sqrt{2}}{2} = 5\sqrt{2}
+$$
+
+Il perimetro è $4 \cdot 5\sqrt{2} = 20\sqrt{2}$ cm, circa $28$ cm.
+
+### Un’equazione con i radicali
+
+{/* verifica: 2\sqrt{3}+2 */}
+
+$$
+x\sqrt{3} = x + 4
+$$
+
+$\sqrt{3}$ è un numero come gli altri. Porta le $x$ a sinistra e raccogli.
+
+$$
+x(\sqrt{3} - 1) = 4
+$$
+
+Dividi e razionalizza.
+
+$$
+x = \frac{4}{\sqrt{3} - 1} = \frac{4(\sqrt{3} + 1)}{3 - 1} = 2\sqrt{3} + 2
+$$
+
+## Errori tipici
+
+- **Perdere un segno quando si sottrae un blocco.** $-(-13)$ diventa $+13$.
+- **Approssimare a metà strada.** Gli errori si accumulano: approssima solo alla fine, e solo se richiesto.
+- **Trattare $\sqrt{3}$ come un’incognita.** È un numero: si può dividere per $\sqrt{3} - 1$.
+- **Sommare parti diverse.** $17 + 2\sqrt{3}$ non fa $19\sqrt{3}$.

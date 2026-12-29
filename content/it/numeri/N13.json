@@ -1,0 +1,17 @@
+{
+  "calcola": "Calcola e scrivi il risultato come frazione o numero intero. $$ {{e}} $$",
+  "negativo.sol": "L’esponente negativo capovolge la base: poi l’esponente diventa positivo.\n\n${{passaggi}}$",
+  "insieme": "Qual è il più piccolo insieme numerico che contiene ${{e}}$?",
+  "naturali": "Numeri naturali (N)",
+  "interi": "Numeri interi (Z)",
+  "razionali": "Numeri razionali (Q)",
+  "reali": "Numeri reali (R)",
+  "insieme.naturali": "${{e}} = {{valore}}$, un intero non negativo: è un numero naturale.",
+  "insieme.interi": "${{e}} = {{valore}}$, un intero negativo: non è naturale, ma è un numero intero.",
+  "insieme.razionali": "${{e}}$ vale ${{valore}}$: non è intero, ma si può scrivere come frazione, quindi è razionale.",
+  "insieme.reali": "${{n}}$ non è un quadrato perfetto: la sua radice ha infinite cifre decimali non periodiche e non si può scrivere come frazione. È un numero irrazionale, quindi solo reale.",
+  "unaPotenza": "Scrivi il risultato come una sola potenza di base ${{base}}$. $$ {{e}} $$",
+  "proprieta.sol": "Le proprietà delle potenze valgono anche con gli esponenti negativi. Somma quando moltiplichi, sottrai quando dividi.\n\n${{passaggi}}$",
+  "somma.sol": "Trasforma ogni potenza in frazione: ${{p1}}$ e ${{p2}}$.\n\nPoi calcola: ${{passaggi}}$.",
+  "basi.sol": "Scrivi tutto con la stessa base: ${{b1}}$ e ${{b2}}$.\n\n${{passaggi}}$"
+}

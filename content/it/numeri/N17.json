@@ -1,0 +1,9 @@
+{
+  "calcola": "Calcola e semplifica. $$ {{e}} $$",
+  "quadrati.sol": "Sviluppa i due pezzi separatamente: ${{p1}}$ e ${{p2}}$.\n\nPoi sottrai, facendo attenzione ai segni: ${{passaggi}}$.",
+  "potenze.sol": "Trasforma ogni pezzo: ${{p1}}$; ${{p2}}$; ${{p3}}$.\n\n${{passaggi}}$",
+  "diagonale": "Un quadrato ha la diagonale lunga ${{d}}$ cm. Quanto misura il **perimetro**, in centimetri? Scrivi il valore esatto, con il radicale semplificato.",
+  "diagonale.sol": "Chiama $l$ il lato. La diagonale divide il quadrato in due triangoli rettangoli, quindi per il teorema di Pitagora la diagonale è $l\\sqrt{2}$.\n\nIl lato si trova dividendo: $\\frac{{{d}}}{\\sqrt{2}} = \\frac{{{d}}\\sqrt{2}}{2} = {{l}}$.\n\nIl perimetro è $4 \\cdot {{l}} = {{valore}}$.",
+  "equazione": "Risolvi l’equazione. Scrivi il risultato senza radici al denominatore. $$ {{eq}} $$",
+  "equazione.sol": "Porta le $x$ a sinistra e raccogli: $x({{fattore}}) = {{n}}$.\n\nDividi e razionalizza, moltiplicando sopra e sotto per ${{coniugato}}$.\n\n${{passaggi}}$"
+}

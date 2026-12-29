@@ -7,7 +7,9 @@ import { equivalenti, valuta } from './verifica/valuta';
  * Non sa come un esercizio è stato costruito, quindi trova anche gli errori dei generatori.
  */
 
-export type Punto = ReadonlyMap<string, Razionale>;
+/** Valore delle lettere. È un'espressione e non un numero, così può essere anche irrazionale: 1+√3. */
+export type Punto = ReadonlyMap<string, Espressione>;
+export type Assegnazione = [lettera: string, valore: Espressione];
 
 const lette = new Map<string, Espressione | null>();
 
@@ -17,7 +19,14 @@ export function leggiFormula(latex: string): Espressione | null {
   if (nota !== undefined) return nota;
   let letta: Espressione | null = null;
   try {
-    letta = leggi(latex.replace(/\\left|\\right/g, '').replace(/\\\{|\[/g, '(').replace(/\\\}|\]/g, ')'));
+    const conTonde = latex
+      .replace(/\\left|\\right/g, '')
+      // Le quadre dell'indice di una radice non sono parentesi.
+      .replace(/\\sqrt\[(\d+)\]/g, '\\sqrt@$1@')
+      .replace(/\\\{|\[/g, '(')
+      .replace(/\\\}|\]/g, ')')
+      .replace(/@(\d+)@/g, '[$1]');
+    letta = leggi(conTonde);
   } catch (errore) {
     if (!(errore instanceof NonInterpretabile)) throw errore;
   }
@@ -28,25 +37,32 @@ export function leggiFormula(latex: string): Espressione | null {
 export const formule = (testo: string) =>
   [...testo.matchAll(/\$\$([^$]+)\$\$|\$([^$]+)\$/g)].map((trovata) => (trovata[1] ?? trovata[2]!).trim());
 
-const esatto = (e: Espressione, punto?: Punto) => {
-  const valore = valuta(e, punto);
-  return valore && 'esatto' in valore ? valore.esatto : null;
-};
+/** Mette i valori al posto delle lettere. */
+function sostituisci(e: Espressione, punto: Punto): Espressione {
+  if (e.tipo === 'numero') return e;
+  if (e.tipo === 'incognita') return punto.get(e.nome) ?? e;
+  return { tipo: e.tipo, argomenti: e.argomenti.map((argomento) => sostituisci(argomento, punto)) };
+}
 
-/** Assegnazioni come "x = 3", in cui una lettera vale un numero esatto. */
-export function assegnazioni(testo: string): [string, Razionale][] {
+export function comeEspressione({ n, d }: Razionale): Espressione {
+  const numero = (valore: bigint): Espressione => ({ tipo: 'numero', testo: String(valore) });
+  const frazione: Espressione = { tipo: 'quoziente', argomenti: [numero(n < 0n ? -n : n), numero(d)] };
+  return n < 0n ? { tipo: 'opposto', argomenti: [frazione] } : frazione;
+}
+
+/** Assegnazioni come "x = 3", in cui una lettera vale un numero. */
+export function assegnazioni(testo: string): Assegnazione[] {
   return formule(testo).flatMap((formula) => {
     const trovata = /^([a-zA-Z]) ?= ?([^=]+)$/.exec(formula);
     const letta = trovata && leggiFormula(trovata[2]!);
     if (!letta || incognite(letta).size > 0) return [];
-    const valore = esatto(letta);
-    return valore ? [[trovata[1]!, valore] as [string, Razionale]] : [];
+    return [[trovata[1]!, letta] as Assegnazione];
   });
 }
 
 /** Tutte le combinazioni di valori delle lettere. */
-export function punti(valori: [string, Razionale][]): Punto[] {
-  let risultato: Map<string, Razionale>[] = [new Map()];
+export function punti(valori: Assegnazione[]): Punto[] {
+  let risultato: Map<string, Espressione>[] = [new Map()];
   for (const nome of new Set(valori.map(([lettera]) => lettera))) {
     const possibili = valori.filter(([lettera]) => lettera === nome);
     risultato = risultato.flatMap((punto) => possibili.map(([, valore]) => new Map(punto).set(nome, valore)));
@@ -55,7 +71,7 @@ export function punti(valori: [string, Razionale][]): Punto[] {
 }
 
 export function vera(a: Espressione, b: Espressione, punto: Punto): boolean {
-  const [x, y] = [valuta(a, punto), valuta(b, punto)];
+  const [x, y] = [valuta(sostituisci(a, punto)), valuta(sostituisci(b, punto))];
   if (!x || !y) return false;
   if ('esatto' in x && 'esatto' in y) return uguali(x.esatto, y.esatto);
   const reale = (v: typeof x) => ('esatto' in v ? aNumero(v.esatto) : v.reale);
@@ -80,7 +96,7 @@ export type Controllo = { verificate: number; saltate: string[]; false: string[]
  * Controlla ogni catena "a = b = c": ogni uguaglianza deve essere vera sempre (identità) oppure
  * per uno dei valori noti delle lettere (equazione).
  */
-export function controllaUguaglianze(testo: string, valori: [string, Razionale][] = []): Controllo {
+export function controllaUguaglianze(testo: string, valori: Assegnazione[] = []): Controllo {
   const controllo: Controllo = { verificate: 0, saltate: [], false: [] };
   const possibili = punti([...valori, ...assegnazioni(testo)]);
   const righe = formule(testo).flatMap((formula) =>
@@ -103,13 +119,15 @@ export function controllaUguaglianze(testo: string, valori: [string, Razionale][
 }
 
 /** Verità di una disequazione, anche composta, in un punto. Null se non è definita. */
-export function veraDisequazione(e: Espressione, punto: Punto): boolean | null {
+export function veraDisequazione(e: Espressione, punto: ReadonlyMap<string, Razionale>): boolean | null {
   if (e.tipo === 'numero' || e.tipo === 'incognita') throw new Error('Non è una disequazione');
   if (e.tipo === 'e') return e.argomenti.every((parte) => veraDisequazione(parte, punto));
   if (e.tipo === 'o') return e.argomenti.some((parte) => veraDisequazione(parte, punto));
-  const valori = e.argomenti.map((membro) => esatto(membro, punto));
-  if (valori.includes(null)) return null;
-  const numeri = valori.map((valore) => aNumero(valore!));
+  const numeri = e.argomenti.map((membro) => {
+    const valore = valuta(membro, punto);
+    return valore && 'esatto' in valore ? aNumero(valore.esatto) : NaN;
+  });
+  if (numeri.some(Number.isNaN)) return null;
   return numeri.slice(1).every((b, i) => {
     const a = numeri[i]!;
     return { minore: a < b, 'minore-uguale': a <= b, maggiore: a > b, 'maggiore-uguale': a >= b }[

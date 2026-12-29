@@ -3,6 +3,7 @@ import { describe, expect, test } from 'vitest';
 import argomenti from '../../content/topics.json';
 import {
   assegnazioni,
+  comeEspressione,
   controllaUguaglianze,
   formule,
   GRIGLIA,
@@ -10,12 +11,12 @@ import {
   punti,
   vera,
   veraDisequazione,
+  type Assegnazione,
+  type Punto,
 } from './controllo';
 import { creaEsercizio, GENERATORI } from './index';
 import type { Esercizio } from './tipi';
 import { verifica } from './verifica';
-import type { Razionale } from './verifica/razionale';
-import { valuta } from './verifica/valuta';
 
 const VARIANTI = 300;
 
@@ -57,7 +58,7 @@ export function provaArgomento(id: string) {
 }
 
 /** Valori delle lettere che risolvono l'esercizio. */
-function soluzioni({ risposta }: Esercizio): [string, Razionale][] {
+function soluzioni({ risposta }: Esercizio): Assegnazione[] {
   const coppie: [string, string][] =
     risposta.modo === 'coppia'
       ? risposta.incognite.map((nome, i) => [nome, risposta.valori[i]!])
@@ -66,10 +67,7 @@ function soluzioni({ risposta }: Esercizio): [string, Razionale][] {
         : 'valore' in risposta && risposta.incognita
           ? [[risposta.incognita, risposta.valore]]
           : [];
-  return coppie.flatMap(([nome, valore]) => {
-    const calcolato = valuta(leggiFormula(valore)!);
-    return calcolato && 'esatto' in calcolato ? [[nome, calcolato.esatto] as [string, Razionale]] : [];
-  });
+  return coppie.map(([nome, valore]) => [nome, leggiFormula(valore)!]);
 }
 
 function scrittura({ testo, soluzione }: Esercizio): string[] {
@@ -77,7 +75,7 @@ function scrittura({ testo, soluzione }: Esercizio): string[] {
   const tutto = `${testo}\n\n${soluzione}`;
   if (/\{\{|NaN|undefined|Infinity|e[+-]\d/.test(tutto)) problemi.push('segnaposto o numero non valido');
   for (const formula of formule(tutto)) {
-    if (/\+ ?-|- ?-|\+ ?\+|(?<![\d,}.])[01][a-z]/.test(formula)) problemi.push(`scritta male: ${formula}`);
+    if (/\+ ?-|- ?-|\+ ?\+|(?<![\d,}.])[01][a-z]|(?<![\d,}.^])1(\\left)?(\(|\\sqrt)/.test(formula)) problemi.push(`scritta male: ${formula}`);
     try {
       katex.renderToString(formula, { throwOnError: true, strict: 'error' });
     } catch (errore) {
@@ -133,7 +131,7 @@ function consegna(esercizio: Esercizio): string[] {
     const trovate = punti(soluzioni(esercizio));
     const equazioni = righe.map((riga) => riga.split('=').map((lato) => leggiFormula(lato)));
     if (equazioni.flat().includes(null) || equazioni.some(({ length }) => length !== 2)) return ['equazione illeggibile'];
-    const soddisfatta = (punto: ReadonlyMap<string, Razionale>) => equazioni.every(([a, b]) => vera(a!, b!, punto));
+    const soddisfatta = (punto: Punto) => equazioni.every(([a, b]) => vera(a!, b!, punto));
     const problemi: string[] = [];
     if (!trovate.every(soddisfatta)) problemi.push('la soluzione non soddisfa l’equazione');
     // Nessun'altra soluzione intera o mezza: con due lettere basta spostare la prima.
@@ -141,8 +139,9 @@ function consegna(esercizio: Esercizio): string[] {
       const nome = [...trovate[0].keys()][0]!;
       const note = trovate.map((punto) => punto.get(nome)!);
       for (const x of GRIGLIA) {
-        if (note.some((nota) => nota.n * x.d === x.n * nota.d)) continue;
-        if (soddisfatta(new Map([[nome, x]]))) problemi.push(`manca la soluzione ${x.n}/${x.d}`);
+        const candidata = comeEspressione(x);
+        if (note.some((nota) => vera(nota, candidata, new Map()))) continue;
+        if (soddisfatta(new Map([[nome, candidata]]))) problemi.push(`manca la soluzione ${x.n}/${x.d}`);
       }
     }
     return problemi;

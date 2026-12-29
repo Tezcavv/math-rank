@@ -1,0 +1,11 @@
+{
+  "calcola": "Calcola e semplifica. $$ {{e}} $$",
+  "differenza.sol": "È una somma per differenza: il risultato è il quadrato del primo meno il quadrato del secondo.\n\n${{passaggi}}$",
+  "quadrato.sol": "Quadrato di un binomio: quadrato del primo, doppio prodotto, quadrato del secondo.\n\n${{passaggi}}$",
+  "esponente": "Calcola e scrivi il risultato come numero intero o frazione. $$ {{e}} $$",
+  "esponente.sol": "Il denominatore dell’esponente è l’indice della radice, il numeratore è la potenza.\n\n${{passaggi}}$",
+  "esponenteNegativo.sol": "Il segno meno capovolge. Il denominatore dell’esponente è l’indice della radice, il numeratore è la potenza.\n\n${{passaggi}}$",
+  "razionalizza": "Razionalizza, cioè riscrivi senza radici al denominatore, e semplifica. $$ {{e}} $$",
+  "semplice.sol": "Moltiplica sopra e sotto per $\\sqrt{{{r}}}$: al denominatore la radice sparisce.\n\n${{passaggi}}$",
+  "somma.sol": "Moltiplica sopra e sotto per ${{coniugato}}$: al denominatore si forma una differenza di quadrati.\n\n${{passaggi}}$"
+}
