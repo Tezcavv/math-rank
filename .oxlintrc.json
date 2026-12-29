@@ -5,7 +5,8 @@
   "rules": {
     "eqeqeq": "error",
     "react/rules-of-hooks": "error",
-    "react/exhaustive-deps": "error"
+    "react/exhaustive-deps": "error",
+    "jsx-a11y/prefer-tag-over-role": "off"
   },
   "ignorePatterns": ["dist", "prototipi"],
   "overrides": [

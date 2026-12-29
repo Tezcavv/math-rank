@@ -3,6 +3,7 @@
 @import '@fontsource/saira/latin-500.css';
 @import '@fontsource/saira/latin-700.css';
 @import '@fontsource/saira-extra-condensed/latin-800.css';
+@import 'katex/dist/katex.min.css';
 
 /*
  * Tema unico dell'app. Ogni variabile --color-* genera le classi Tailwind omonime:
@@ -27,7 +28,46 @@
   --radius-riquadro: 4px;
 }
 
+/* Metallo e gemma di ogni rank, usati dallo stemma. */
+:root {
+  --stemma-luce: #ffffff;
+  --stemma-ombra: #0b1a20;
+  --metallo-iron: #7d8288;
+  --gemma-iron: #4a5058;
+  --metallo-bronze: #b8794a;
+  --gemma-bronze: #6b3a22;
+  --metallo-silver: #a9c3cd;
+  --gemma-silver: #2b7f9a;
+  --metallo-gold: #f0b13c;
+  --gemma-gold: #b01430;
+  --metallo-platinum: #7fd6c6;
+  --gemma-platinum: #17766f;
+  --metallo-diamond: #8fb8ff;
+  --gemma-diamond: #3a4fd0;
+  --metallo-master: #c79bff;
+  --gemma-master: #6f22b0;
+  --metallo-grandmaster: #ff9a7a;
+  --gemma-grandmaster: #a81616;
+}
+
+/* Tastiera matematica di MathLive. */
+body {
+  --keyboard-background: var(--color-superficie);
+  --keyboard-accent-color: var(--color-accento);
+  --keyboard-toolbar-text: var(--color-testo);
+  --keycap-background: var(--color-rilievo);
+  --keycap-background-hover: var(--color-bordo);
+  --keycap-text: var(--color-testo);
+  --keycap-secondary-background: var(--color-bordo);
+  --keycap-secondary-text: var(--color-testo);
+}
+
 @layer base {
+  a {
+    color: var(--color-accento);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
   html {
     background: var(--color-sfondo);
     color: var(--color-testo);
@@ -36,6 +76,39 @@
   :focus-visible {
     outline: 3px solid var(--color-testo);
     outline-offset: 3px;
+  }
+}
+
+/* Testo delle lezioni: i file .mdx generano elementi HTML senza classi. */
+@layer components {
+  .lezione h2 {
+    @apply mt-10 mb-3 text-3xl font-bold;
+  }
+  .lezione h3 {
+    @apply mt-7 mb-2 text-xl font-bold;
+  }
+  .lezione p {
+    @apply my-3;
+  }
+  .lezione ul {
+    @apply my-3 list-disc space-y-2 pl-6;
+  }
+  .katex-display {
+    @apply overflow-x-auto overflow-y-hidden py-1;
+  }
+  .campo-risposta {
+    @apply mt-3 block w-full rounded-riquadro border border-bordo bg-sfondo px-3 py-2 text-2xl text-testo;
+    --caret-color: var(--color-accento);
+    --selection-background-color: var(--color-bordo);
+    --selection-color: var(--color-testo);
+    --contains-highlight-background-color: transparent;
+    --placeholder-color: var(--color-tenue);
+  }
+  .campo-risposta::part(menu-toggle) {
+    display: none;
+  }
+  .campo-risposta::part(virtual-keyboard-toggle) {
+    color: var(--color-accento);
   }
 }
 

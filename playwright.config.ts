@@ -12,6 +12,8 @@ export default defineConfig({
     // In locale si usa il Firefox installato nel computer; su GitHub il Chromium di Playwright.
     ...(suGitHub ? { browserName: 'chromium' } : { browserName: 'firefox', channel: 'moz-firefox' }),
     trace: 'retain-on-failure',
+    // Un clic senza effetto deve fallire subito, non confondersi con un test lento.
+    actionTimeout: 5_000,
   },
   projects: [
     { name: 'computer', use: { viewport: { width: 1280, height: 800 } } },
