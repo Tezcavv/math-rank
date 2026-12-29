@@ -1,2 +1,23 @@
 # math-rank
 
+App web per imparare la matematica con un sistema di rank. Il nome è provvisorio.
+
+## Comandi
+
+Serve Node.js 24 o successivo. I comandi si lanciano nella cartella del progetto.
+
+| Comando | Cosa fa | Equivalente .NET |
+|---|---|---|
+| `npm install` | Scarica le librerie elencate in `package.json` | `dotnet restore` |
+| `npm run dev` | Avvia l'app su http://localhost:5173/math-rank/ e la aggiorna a ogni modifica | `dotnet watch` |
+| `npm test` | Esegue i test delle regole (Vitest) | `dotnet test` |
+| `npm run controlla` | Controlla i tipi TypeScript | errori di compilazione |
+| `npm run lint` | Cerca errori comuni nel codice | analyzer |
+| `npm run build` | Crea il sito in `dist` | `dotnet publish` |
+| `npm run test:e2e` | Prova l'app compilata nel Firefox installato (Playwright). Prima serve il build | |
+
+I tipi TypeScript spariscono durante il build: Vite **non** li controlla, quindi prima di una pull request lancia anche `npm run controlla`.
+
+## Pubblicazione
+
+Su GitHub, in Settings > Pages, scegli **GitHub Actions** come origine. Da quel momento ogni modifica su `main` viene pubblicata, solo se i test passano.

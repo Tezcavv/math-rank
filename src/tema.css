@@ -1,0 +1,49 @@
+@import 'tailwindcss';
+@import '@fontsource/saira/latin-400.css';
+@import '@fontsource/saira/latin-500.css';
+@import '@fontsource/saira/latin-700.css';
+@import '@fontsource/saira-extra-condensed/latin-800.css';
+
+/*
+ * Tema unico dell'app. Ogni variabile --color-* genera le classi Tailwind omonime:
+ * --color-superficie diventa bg-superficie, text-superficie, border-superficie.
+ * Nei componenti non si scrivono mai colori diretti.
+ */
+@theme {
+  --color-*: initial;
+  --color-sfondo: #09181f;
+  --color-superficie: #10262e;
+  --color-rilievo: #1b3a45;
+  --color-bordo: #41646f;
+  --color-testo: #f3f1ec;
+  --color-tenue: #a9c0c7;
+  --color-accento: #ffd277;
+  --color-su-accento: #1a1210;
+  --color-positivo: #7fe0a8;
+  --color-negativo: #ff9c8a;
+
+  --font-sans: 'Saira', system-ui, sans-serif;
+  --font-titolo: 'Saira Extra Condensed', Impact, sans-serif;
+  --radius-riquadro: 4px;
+}
+
+@layer base {
+  html {
+    background: var(--color-sfondo);
+    color: var(--color-testo);
+    color-scheme: dark;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-testo);
+    outline-offset: 3px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

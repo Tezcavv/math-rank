@@ -1,0 +1,24 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["typescript", "react", "jsx-a11y", "oxc"],
+  "categories": { "correctness": "error" },
+  "rules": {
+    "eqeqeq": "error",
+    "react/rules-of-hooks": "error",
+    "react/exhaustive-deps": "error"
+  },
+  "ignorePatterns": ["dist", "prototipi"],
+  "overrides": [
+    {
+      "files": ["src/domain/**", "src/exercises/**"],
+      "rules": {
+        "no-restricted-properties": [
+          "error",
+          { "object": "Math", "property": "random", "message": "Passa la casualità come parametro." },
+          { "object": "Date", "property": "now", "message": "Passa il tempo come parametro." }
+        ],
+        "no-restricted-globals": ["error", "window", "document", "localStorage", "indexedDB", "performance"]
+      }
+    }
+  ]
+}
