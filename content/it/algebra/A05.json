@@ -1,0 +1,18 @@
+{
+  "risolvi": "Risolvi l’equazione. $$ {{equazione}} $$",
+  "risolviFrazione": "Risolvi l’equazione. Scrivi il risultato come frazione ridotta ai minimi termini. $$ {{equazione}} $$",
+  "quanteSoluzioni": "Quante soluzioni ha questa equazione? $$ {{equazione}} $$",
+  "soluzione-unaSola": "Una sola",
+  "soluzione-nessuna": "Nessuna",
+  "soluzione-infinite": "Infinite",
+  "portaADestra": "Porta il termine ${{termine}}$ a destra cambiando segno: ${{passaggio}}$.",
+  "raccogliX": "Porta i termini con $x$ a sinistra e i numeri a destra, cambiando segno a ciò che sposti: ${{spostati}}$, cioè ${{passaggio}}$.",
+  "dividi": "Dividi entrambi i membri per ${{coefficiente}}$: $x = {{soluzione}}$.",
+  "togliParentesi": "Moltiplica per togliere le parentesi: ${{passaggio}}$.",
+  "riduci": "Somma i termini simili e porta i numeri a destra: ${{passaggio}}$.",
+  "denominatori": "Moltiplica **tutti** i termini per ${{mcm}}$, il mcm dei denominatori: ${{passaggio}}$.",
+  "casoUna": "I termini con $x$ non si annullano: resta ${{passaggio}}$, che ha una sola soluzione, $x = {{soluzione}}$.",
+  "casoNessuna": "I termini con $x$ si annullano e resta ${{passaggio}}$, che è falso. L’equazione è impossibile: nessun valore di $x$ la rende vera.",
+  "casoInfinite": "I due membri sono uguali: resta ${{passaggio}}$, sempre vero. L’equazione è indeterminata: ogni valore di $x$ è soluzione.",
+  "sommaNumeri": "Somma i numeri a destra: ${{passaggio}}$."
+}

@@ -1,11 +1,10 @@
 import { casualeDaSeme, type Casuale } from '../domain/casuale';
 import type { Candidato } from '../domain/selettore';
-import { GENERATORI_A05 } from './generatori/A05';
-import type { Esercizio, Generatore } from './tipi';
+import { GENERATORI } from './generatori';
+import type { Esercizio } from './tipi';
 
+export { GENERATORI };
 export type { Esercizio };
-
-export const GENERATORI: readonly Generatore[] = [...GENERATORI_A05];
 
 /** I generatori di uno o più argomenti, nel formato usato dal selettore delle domande. */
 export function candidatiPer(argomenti: readonly string[], soloPerSerie = false): Candidato[] {

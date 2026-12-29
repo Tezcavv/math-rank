@@ -70,6 +70,7 @@ describe('una risposta dubbia o incompleta non è mai un errore', () => {
     ['\\pm3', 'illeggibile'],
     ['3!', 'illeggibile'],
     ['x>3', 'illeggibile'],
+    ['x\\ne3', 'illeggibile'],
     ['5\\text{ cm}', 'illeggibile'],
     ['\\text{non so}', 'illeggibile'],
     ['\\infty', 'illeggibile'],
@@ -139,7 +140,7 @@ test('forma: chiede la frazione ridotta ai minimi termini', () => {
   ];
   for (const [valore, risposte, esito] of casi) {
     for (const risposta of risposte) {
-      const attesa: RispostaAttesa = { modo: 'forma', forma: 'frazione-ridotta', valore, incognita: 'x' };
+      const attesa: RispostaAttesa = { modo: 'forma', forma: { tipo: 'frazione-ridotta' }, valore, incognita: 'x' };
       expect([risposta, prova(attesa, risposta)]).toEqual([risposta, esito]);
     }
   }
@@ -147,12 +148,13 @@ test('forma: chiede la frazione ridotta ai minimi termini', () => {
 
 test('approssimata: la tolleranza comprende gli estremi', () => {
   const attesa: RispostaAttesa = { modo: 'approssimata', valore: '1.41', tolleranza: '0.01' };
-  for (const risposta of ['1,41', '1,4', '1,42', '\\sqrt2', '\\frac{141}{100}']) {
+  for (const risposta of ['1,41', '1,4', '1,42', '\\frac{141}{100}']) {
     expect([risposta, prova(attesa, risposta)]).toEqual([risposta, 'corretta']);
   }
   for (const risposta of ['1,39', '1,4200001', '-1,41', '2']) {
     expect([risposta, prova(attesa, risposta)]).toEqual([risposta, 'errata']);
   }
+  expect(prova(attesa, '\\sqrt2')).toBe('forma-sbagliata');
   expect(prova(attesa, 'x')).toBe('incognita-di-troppo');
 });
 

@@ -1,15 +1,22 @@
+import { stesseSoluzioni } from './disequazione';
 import { incognite, leggi, NonInterpretabile, type Espressione, type MotivoIlleggibile } from './espressione';
-import { aNumero, daDecimale, mcd, opposto, razionale, somma, type Razionale } from './razionale';
+import { haForma, type Forma } from './forme';
+import { aNumero, daDecimale, opposto, razionale, somma, type Razionale } from './razionale';
 import { equivalenti, valuta } from './valuta';
 
-export type { MotivoIlleggibile };
+export type { Forma, MotivoIlleggibile };
 
-/** Che cosa accetta un esercizio. Le soluzioni sono in LaTeX, con il punto decimale. */
+/** Che cosa accetta un esercizio. Le soluzioni sono in LaTeX, con la virgola scritta {,}. */
 export type RispostaAttesa =
-  | { modo: 'equivalente'; valore: string; incognita?: string }
-  | { modo: 'forma'; valore: string; forma: 'frazione-ridotta'; incognita?: string }
+  /** percentuale: si accetta anche "20%" oltre a "20". */
+  | { modo: 'equivalente'; valore: string; incognita?: string; percentuale?: true }
+  | { modo: 'forma'; valore: string; forma: Forma; incognita?: string; percentuale?: true }
+  /** Qui valore e tolleranza sono numeri con il punto, per esempio 1.41 e 0.01. */
   | { modo: 'approssimata'; valore: string; tolleranza: string; incognita?: string }
   | { modo: 'insieme'; valori: string[]; incognita?: string }
+  /** Due valori in ordine, per esempio le soluzioni di un sistema. */
+  | { modo: 'coppia'; valori: [string, string]; incognite: [string, string] }
+  | { modo: 'disequazione'; soluzione: string; incognita: string }
   | { modo: 'scelta'; opzioni: string[]; corretta: number };
 
 export type EsitoVerifica =
@@ -38,14 +45,24 @@ function confronta(attesa: RispostaAttesa, risposta: string): EsitoVerifica {
       return esito(risposta === String(attesa.corretta));
     }
     case 'equivalente':
-      return esito(equivalenti(leggiValore(risposta, attesa.incognita), leggi(attesa.valore)));
+      return esito(equivalenti(leggiValore(senzaPercento(attesa, risposta), attesa.incognita), leggi(attesa.valore)));
     case 'forma': {
-      const data = leggiValore(risposta, attesa.incognita);
+      const data = leggiValore(senzaPercento(attesa, risposta), attesa.incognita);
       if (!equivalenti(data, leggi(attesa.valore))) return esito(false);
-      return eFrazioneRidotta(data) ? esito(true) : { esito: 'forma-sbagliata' };
+      return haForma(data, attesa.forma) ? esito(true) : { esito: 'forma-sbagliata' };
     }
-    case 'approssimata':
-      return esito(entroTolleranza(leggiValore(risposta, attesa.incognita), attesa.valore, attesa.tolleranza));
+    case 'approssimata': {
+      const data = leggiValore(risposta, attesa.incognita);
+      if (!entroTolleranza(data, attesa.valore, attesa.tolleranza)) return esito(false);
+      // √30 ha il valore giusto, ma si chiedeva di approssimarlo.
+      return haForma(data, { tipo: 'numero' }) ? esito(true) : { esito: 'forma-sbagliata' };
+    }
+    case 'coppia': {
+      const date = leggiCoppia(risposta, attesa.incognite);
+      return esito(date.every((data, i) => equivalenti(data, leggi(attesa.valori[i]!))));
+    }
+    case 'disequazione':
+      return esito(stesseSoluzioni(leggi(risposta), leggi(attesa.soluzione), attesa.incognita));
     case 'insieme': {
       const date = separaSoluzioni(risposta).map((parte) => leggiValore(parte, attesa.incognita));
       const attese = attesa.valori.map(leggi);
@@ -58,9 +75,12 @@ function confronta(attesa: RispostaAttesa, risposta: string): EsitoVerifica {
   }
 }
 
+const CONFRONTI = new Set(['minore', 'minore-uguale', 'maggiore', 'maggiore-uguale', 'e', 'o']);
+
 /** Legge un valore, togliendo l'eventuale "x =" (o "= x"). */
 function leggiValore(risposta: string, incognita?: string): Espressione {
   const letta = leggi(risposta);
+  if (CONFRONTI.has(letta.tipo)) throw new NonInterpretabile('illeggibile');
   if (letta.tipo !== 'uguale') return letta;
   const [sinistra, destra] = letta.argomenti as [Espressione, Espressione];
   const eIncognita = (lato: Espressione) => lato.tipo === 'incognita' && lato.nome === incognita;
@@ -70,26 +90,29 @@ function leggiValore(risposta: string, incognita?: string): Espressione {
   return valore;
 }
 
+/** Toglie il simbolo % finale quando la domanda chiede una percentuale. */
+const senzaPercento = (attesa: { percentuale?: true }, risposta: string) =>
+  attesa.percentuale ? risposta.replace(/\\%\s*$|%\s*$/, '') : risposta;
+
+/** Legge "2; -1", "(2; -1)" oppure "x = 2; y = -1", anche in ordine inverso se ci sono le lettere. */
+function leggiCoppia(risposta: string, nomi: readonly [string, string]): [Espressione, Espressione] {
+  const parti = separaSoluzioni(risposta.replace(/^\s*(\\left)?\((.*;.*)(\\right)?\)\s*$/, '$2'));
+  if (parti.length !== 2) throw new NonInterpretabile(risposta.trim() === '' ? 'vuota' : 'coppia');
+  const lette = parti.map((parte) => {
+    const letta = leggi(parte);
+    const sinistra = letta.tipo === 'uguale' ? letta.argomenti[0]! : null;
+    return { letta, nome: sinistra?.tipo === 'incognita' ? sinistra.nome : null };
+  });
+  const invertita = lette[0]!.nome === nomi[1] && lette[1]!.nome === nomi[0];
+  const [prima, seconda] = invertita ? [parti[1]!, parti[0]!] : [parti[0]!, parti[1]!];
+  return [leggiValore(prima, nomi[0]), leggiValore(seconda, nomi[1])];
+}
+
 /** Le soluzioni si separano con il punto e virgola, perché la virgola è decimale. Si accetta anche "x=2 ∨ x=3". */
 function separaSoluzioni(risposta: string): string[] {
   return risposta
     .replace(/\\left|\\right|\\[{}]|\\[lr]brace/g, ' ')
     .split(/;|\\lor|\\vee|∨/);
-}
-
-/** Intero, oppure frazione tra interi ai minimi termini. Il segno può stare davanti o al numeratore. */
-function eFrazioneRidotta(espressione: Espressione): boolean {
-  const comeIntero = (e: Espressione): bigint | null =>
-    e.tipo === 'numero' && /^\d+$/.test(e.testo) ? BigInt(e.testo) : null;
-  const senzaSegno = (e: Espressione) => (e.tipo === 'opposto' ? e.argomenti[0]! : e);
-
-  const valore = senzaSegno(espressione);
-  if (valore.tipo !== 'quoziente') return comeIntero(valore) !== null;
-  const segnoGiaUsato = valore !== espressione;
-  const [sopra, sotto] = valore.argomenti as [Espressione, Espressione];
-  const n = comeIntero(segnoGiaUsato ? sopra : senzaSegno(sopra));
-  const d = comeIntero(sotto);
-  return n !== null && d !== null && d > 1n && mcd(n, d) === 1n;
 }
 
 function entroTolleranza(risposta: Espressione, valore: string, tolleranza: string): boolean {

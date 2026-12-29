@@ -16,7 +16,13 @@ export type Operazione =
   | 'potenza'
   | 'radice'
   | 'modulo'
-  | 'uguale';
+  | 'uguale'
+  | 'minore'
+  | 'minore-uguale'
+  | 'maggiore'
+  | 'maggiore-uguale'
+  | 'e'
+  | 'o';
 
 /** Perché una risposta non si può valutare. In questi casi non conta mai come errore. */
 export type MotivoIlleggibile =
@@ -26,7 +32,9 @@ export type MotivoIlleggibile =
   | 'punto-migliaia'
   | 'frazione-ambigua'
   | 'incognita-di-troppo'
-  | 'non-definita';
+  | 'non-definita'
+  | 'disequazione-non-risolta'
+  | 'coppia';
 
 /** Eccezione interna alla verifica: viene sempre trasformata in un esito "non-interpretabile". */
 export class NonInterpretabile extends Error {
@@ -52,6 +60,12 @@ const OPERAZIONI: Record<string, Operazione> = {
   Root: 'radice',
   Abs: 'modulo',
   Equal: 'uguale',
+  Less: 'minore',
+  LessEqual: 'minore-uguale',
+  Greater: 'maggiore',
+  GreaterEqual: 'maggiore-uguale',
+  And: 'e',
+  Or: 'o',
 };
 
 /** Legge una risposta in LaTeX. Lancia NonInterpretabile se ci sono dubbi sul significato. */
@@ -116,7 +130,8 @@ function convertiOperazione(nome: unknown, operandi: unknown[]): Espressione {
   const argomenti = operandi.map(converti);
   if (nome === 'Sqrt') argomenti.push({ tipo: 'numero', testo: '2' });
   const attesi = tipo === 'opposto' || tipo === 'modulo' ? 1 : 2;
-  const variabili = tipo === 'somma' || tipo === 'prodotto';
+  // Queste operazioni accettano due o più termini, per esempio -2 < x < 3.
+  const variabili = !['opposto', 'modulo', 'differenza', 'quoziente', 'potenza', 'radice', 'uguale'].includes(tipo);
   if (variabili ? argomenti.length < attesi : argomenti.length !== attesi) {
     throw new NonInterpretabile('illeggibile');
   }

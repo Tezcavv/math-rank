@@ -1,5 +1,6 @@
-import { intero, scegli, type Casuale } from '../../domain/casuale';
-import { t } from '../../i18n';
+import { intero, scegli } from '../../domain/casuale';
+import testi from '../../../content/it/algebra/A05.json';
+import { conSegno, testiEsercizi } from '../aiuti';
 import { frazioneLatex, lineare, noto, sommaLatex, termineX } from '../latex';
 import type { Generatore } from '../tipi';
 import { mcd, razionale } from '../verifica/razionale';
@@ -9,20 +10,18 @@ import { mcd, razionale } from '../verifica/razionale';
  * così i numeri restano puliti e non escono casi impossibili non voluti.
  */
 
-/** Intero tra -massimo e massimo, escludendo quelli con valore assoluto sotto il minimo. */
-const conSegno = (casuale: Casuale, minimo: number, massimo: number) =>
-  intero(casuale, minimo, massimo) * scegli(casuale, [1, -1]);
+const t = testiEsercizi(testi);
 
 const paragrafi = (...testi: string[]) => testi.join('\n\n');
 
 const dividi = (coefficiente: number, soluzione: string) =>
-  t('esercizio.A05.dividi', { coefficiente, soluzione });
+  t('dividi', { coefficiente, soluzione });
 
 /** Da ax + b = cx + d alla soluzione, dopo che parentesi e denominatori sono stati tolti. */
 function risolviLineare(a: number, b: number, c: number, d: number, soluzione: string): string {
   const spostati = `${sommaLatex(termineX(a), termineX(-c))} = ${sommaLatex(noto(d), noto(-b))}`;
   const passaggio = `${termineX(a - c)} = ${d - b}`;
-  const raccolta = t('esercizio.A05.raccogliX', { spostati, passaggio });
+  const raccolta = t('raccogliX', { spostati, passaggio });
   return a - c === 1 ? raccolta : paragrafi(raccolta, dividi(a - c, soluzione));
 }
 
@@ -37,10 +36,10 @@ const base: Generatore = {
     const b = conSegno(casuale, 1, 20);
     const c = a * x + b;
     return {
-      testo: t('esercizio.risolvi', { equazione: `${lineare(a, b)} = ${c}` }),
+      testo: t('risolvi', { equazione: `${lineare(a, b)} = ${c}` }),
       risposta: { modo: 'equivalente', valore: String(x), incognita: 'x' },
       soluzione: paragrafi(
-        t('esercizio.A05.portaADestra', {
+        t('portaADestra', {
           termine: b > 0 ? `+${b}` : b,
           passaggio: `${termineX(a)} = ${c - b}`,
         }),
@@ -63,7 +62,7 @@ const dueMembri: Generatore = {
     const b = conSegno(casuale, 1, 15);
     const d = (a - c) * x + b;
     return {
-      testo: t('esercizio.risolvi', { equazione: `${lineare(a, b)} = ${lineare(c, d)}` }),
+      testo: t('risolvi', { equazione: `${lineare(a, b)} = ${lineare(c, d)}` }),
       risposta: { modo: 'equivalente', valore: String(x), incognita: 'x' },
       soluzione: risolviLineare(a, b, c, d, String(x)),
     };
@@ -88,10 +87,10 @@ const soluzioneFrazionaria: Generatore = {
     const c = numeratore * fattore + b;
     const x = frazioneLatex(razionale(numeratore, denominatore));
     return {
-      testo: t('esercizio.risolviFrazione', { equazione: `${lineare(a, b)} = ${c}` }),
-      risposta: { modo: 'forma', forma: 'frazione-ridotta', valore: x, incognita: 'x' },
+      testo: t('risolviFrazione', { equazione: `${lineare(a, b)} = ${c}` }),
+      risposta: { modo: 'forma', forma: { tipo: 'frazione-ridotta' }, valore: x, incognita: 'x' },
       soluzione: paragrafi(
-        t('esercizio.A05.portaADestra', {
+        t('portaADestra', {
           termine: b > 0 ? `+${b}` : b,
           passaggio: `${termineX(a)} = ${c - b}`,
         }),
@@ -117,13 +116,13 @@ const parentesi: Generatore = {
     const destra = sommaLatex(`${c}(${lineare(1, d)})`, noto(e));
     const passaggio = `${lineare(a, a * b)} = ${sommaLatex(termineX(c), noto(c * d), noto(e))}`;
     return {
-      testo: t('esercizio.risolvi', { equazione: `${a}(${lineare(1, b)}) = ${destra}` }),
+      testo: t('risolvi', { equazione: `${a}(${lineare(1, b)}) = ${destra}` }),
       risposta: { modo: 'equivalente', valore: String(x), incognita: 'x' },
       soluzione: paragrafi(
-        t('esercizio.A05.togliParentesi', { passaggio }),
+        t('togliParentesi', { passaggio }),
         ...(e === 0
           ? []
-          : [t('esercizio.A05.sommaNumeri', { passaggio: `${lineare(a, a * b)} = ${lineare(c, c * d + e)}` })]),
+          : [t('sommaNumeri', { passaggio: `${lineare(a, a * b)} = ${lineare(c, c * d + e)}` })]),
         risolviLineare(a, a * b, c, c * d + e, String(x)),
       ),
     };
@@ -146,19 +145,19 @@ const quanteSoluzioni: Generatore = {
     const passaggio = caso === 0 ? `${termineX(a - c)} = ${d - a * b}` : `${a * b} = ${d}`;
     const spiegazione = (['casoUna', 'casoNessuna', 'casoInfinite'] as const)[caso]!;
     return {
-      testo: t('esercizio.quanteSoluzioni', { equazione: `${a}(${lineare(1, b)}) = ${lineare(c, d)}` }),
+      testo: t('quanteSoluzioni', { equazione: `${a}(${lineare(1, b)}) = ${lineare(c, d)}` }),
       risposta: {
         modo: 'scelta',
         opzioni: [
-          t('esercizio.soluzione.unaSola'),
-          t('esercizio.soluzione.nessuna'),
-          t('esercizio.soluzione.infinite'),
+          t('soluzione-unaSola'),
+          t('soluzione-nessuna'),
+          t('soluzione-infinite'),
         ],
         corretta: caso,
       },
       soluzione: paragrafi(
-        t('esercizio.A05.togliParentesi', { passaggio: `${lineare(a, a * b)} = ${lineare(c, d)}` }),
-        t(`esercizio.A05.${spiegazione}`, { passaggio, soluzione: x }),
+        t('togliParentesi', { passaggio: `${lineare(a, a * b)} = ${lineare(c, d)}` }),
+        t(spiegazione, { passaggio, soluzione: x }),
       ),
     };
   },
@@ -184,17 +183,17 @@ const denominatori: Generatore = {
     const conParentesi = (fattore: number, valore: number) =>
       fattore === 1 ? lineare(1, valore) : `${fattore}(${lineare(1, valore)})`;
     return {
-      testo: t('esercizio.risolvi', {
+      testo: t('risolvi', {
         equazione: `\\frac{${lineare(1, a)}}{${m}}+\\frac{${lineare(1, b)}}{${n}} = ${c}`,
       }),
       risposta: { modo: 'equivalente', valore: String(x), incognita: 'x' },
       soluzione: paragrafi(
-        t('esercizio.A05.denominatori', {
+        t('denominatori', {
           mcm,
           passaggio: `${sommaLatex(conParentesi(f, a), conParentesi(g, b))} = ${mcm * c}`,
         }),
-        t('esercizio.A05.togliParentesi', { passaggio: senzaParentesi }),
-        t('esercizio.A05.riduci', { passaggio: `${termineX(f + g)} = ${(f + g) * x}` }),
+        t('togliParentesi', { passaggio: senzaParentesi }),
+        t('riduci', { passaggio: `${termineX(f + g)} = ${(f + g) * x}` }),
         dividi(f + g, String(x)),
       ),
     };

@@ -1,7 +1,7 @@
 import { useEffect, useId, useRef, useState, type ReactNode } from 'react';
 import type { Esito } from '../domain/elo';
 import type { Esercizio } from '../exercises';
-import { verifica } from '../exercises/verifica';
+import { verifica, type RispostaAttesa } from '../exercises/verifica';
 import { t } from '../i18n';
 import { CampoRisposta } from './CampoRisposta';
 import { Pulsante } from './Pulsante';
@@ -47,7 +47,7 @@ export function RiquadroDomanda({ esercizio, onEsito, dopo = 'soluzione', riepil
       setAvviso(t(`risposta.motivo.${risultato.motivo}`));
     } else if (risultato.esito === 'forma-sbagliata' && !formaGiaSegnalata) {
       setFormaGiaSegnalata(true);
-      setAvviso(t('risposta.formaSbagliata'));
+      setAvviso(t('risposta.formaSbagliata', { aiuto: aiutoForma(esercizio.risposta) }));
     } else {
       concludi(risultato.esito === 'corretta' ? 'corretta' : 'errata');
     }
@@ -69,7 +69,7 @@ export function RiquadroDomanda({ esercizio, onEsito, dopo = 'soluzione', riepil
           {esercizio.risposta.modo === 'scelta' ? (
             <Opzioni opzioni={esercizio.risposta.opzioni} scelta={risposta} onScelta={cambiaRisposta} />
           ) : (
-            <CampoRisposta onCambia={cambiaRisposta} onInvio={conferma} />
+            <CampoRisposta attesa={esercizio.risposta} onCambia={cambiaRisposta} onInvio={conferma} />
           )}
           <p role="status" className="min-h-6 py-2 text-accento">
             {avviso}
@@ -101,6 +101,9 @@ export function RiquadroDomanda({ esercizio, onEsito, dopo = 'soluzione', riepil
     </section>
   );
 }
+
+const aiutoForma = (attesa: RispostaAttesa) =>
+  t(`risposta.forma.${attesa.modo === 'forma' ? attesa.forma.tipo : 'numero'}`);
 
 const TESTO_ESITO = {
   corretta: 'risposta.corretta',

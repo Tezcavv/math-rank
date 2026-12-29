@@ -57,7 +57,8 @@ export function valuta(espressione: Espressione, punto: Punto = new Map()): Valo
       return potenza(a, b);
     case 'radice':
       return radice(a, b);
-    case 'uguale':
+    default:
+      // Uguaglianze e disuguaglianze non hanno un valore.
       throw new NonInterpretabile('illeggibile');
   }
 }

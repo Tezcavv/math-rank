@@ -1,6 +1,8 @@
 import { MathfieldElement, type VirtualKeyboardLayout } from 'mathlive';
 import 'mathlive/fonts.css';
 import { useEffect, useRef } from 'react';
+import { incognite, leggi } from '../exercises/verifica/espressione';
+import type { RispostaAttesa } from '../exercises/verifica';
 import { t } from '../i18n';
 
 // Font e suoni non si cercano in rete: i font arrivano dal CSS importato qui sopra.
@@ -9,43 +11,56 @@ MathfieldElement.soundsDirectory = null;
 MathfieldElement.locale = 'it';
 MathfieldElement.decimalSeparator = ',';
 
-const TASTIERA: VirtualKeyboardLayout = {
-  label: '123',
-  tooltip: t('tastiera.titolo'),
-  rows: [
-    ['7', '8', '9', { latex: '\\frac{#@}{#0}', class: 'small' }, '[left]', '[right]'],
-    ['4', '5', '6', 'x', '=', { label: '[backspace]', width: 1 }],
-    ['1', '2', '3', '-', '+', { latex: '\\sqrt{#0}', class: 'small' }],
-    ['0', { latex: '{,}', label: ',' }, ';', '(', ')', { latex: '#@^{#0}', class: 'small' }],
-  ],
-};
+/** Tasti comuni, più una riga con lettere e disuguaglianze quando la risposta le richiede. */
+function tastiera(attesa: RispostaAttesa): VirtualKeyboardLayout {
+  return {
+    label: '123',
+    tooltip: t('tastiera.titolo'),
+    rows: [
+      ['7', '8', '9', { latex: '\\frac{#@}{#0}', class: 'small' }, '(', ')', '[left]', '[right]'],
+      ['4', '5', '6', { latex: '\\cdot', label: '·' }, ':', '=', { latex: '\\sqrt{#0}', class: 'small' }, { latex: '#@^{#0}', class: 'small' }],
+      ['1', '2', '3', '-', '+', ';', { latex: '\\%', label: '%' }, { label: '[backspace]', width: 1 }],
+      ['0', { latex: '{,}', label: ',' }, ...lettere(attesa)],
+      ...(attesa.modo === 'disequazione' ? [['<', '>', '\\le', '\\ge', { latex: '\\lor', label: 'o' }]] : []),
+    ],
+  };
+}
+
+function lettere(attesa: RispostaAttesa): string[] {
+  if (attesa.modo === 'coppia') return attesa.incognite;
+  const nomi = new Set<string>();
+  if ('incognita' in attesa && attesa.incognita) nomi.add(attesa.incognita);
+  if ('valore' in attesa) for (const nome of incognite(leggi(attesa.valore))) nomi.add(nome);
+  return [...nomi].sort();
+}
 
 type Props = {
+  attesa: RispostaAttesa;
   onCambia: (latex: string) => void;
   onInvio: () => void;
 };
 
 /** Campo per scrivere formule. MathLive è un componente web, non React: si collega con un ref. */
-export function CampoRisposta({ onCambia, onInvio }: Props) {
+export function CampoRisposta({ attesa, onCambia, onInvio }: Props) {
   const campo = useRef<MathfieldElement>(null);
 
   // useEffect esegue il codice dopo che il componente è comparso nella pagina.
   useEffect(() => {
     const elemento = campo.current;
     if (!elemento) return;
-    const tastiera = window.mathVirtualKeyboard;
+    const pannello = window.mathVirtualKeyboard;
     // Quando la tastiera si apre, il campo resta visibile sopra di essa.
     const mostraCampo = () => {
-      if (tastiera.visible) elemento.scrollIntoView({ block: 'center' });
+      if (pannello.visible) elemento.scrollIntoView({ block: 'center' });
     };
-    tastiera.layouts = [TASTIERA];
-    tastiera.addEventListener('geometrychange', mostraCampo);
+    pannello.layouts = [tastiera(attesa)];
+    pannello.addEventListener('geometrychange', mostraCampo);
     elemento.focus();
     return () => {
-      tastiera.removeEventListener('geometrychange', mostraCampo);
-      tastiera.hide();
+      pannello.removeEventListener('geometrychange', mostraCampo);
+      pannello.hide();
     };
-  }, []);
+  }, [attesa]);
 
   return (
     <math-field
