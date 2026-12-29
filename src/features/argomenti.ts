@@ -1,3 +1,4 @@
+import type { Materia } from '../domain/progressi';
 import argomenti from '../../content/topics.json';
 import { t, type ChiaveTesto } from '../i18n';
 
@@ -16,3 +17,5 @@ export const disponibile = (argomento: Argomento) => caricaLezione(argomento) !=
 
 // I test sui contenuti controllano che ogni argomento abbia il suo titolo.
 export const titoloArgomento = (id: string) => t(`argomento.${id}` as ChiaveTesto);
+
+export const argomentiDi = (materia: Materia) => ARGOMENTI.filter((argomento) => argomento.materia === materia);

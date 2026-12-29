@@ -8,8 +8,11 @@ export type { Esercizio };
 export const GENERATORI: readonly Generatore[] = [...GENERATORI_A05];
 
 /** I generatori di uno o più argomenti, nel formato usato dal selettore delle domande. */
-export function candidatiPer(argomenti: readonly string[]): Candidato[] {
-  return GENERATORI.filter((generatore) => argomenti.includes(generatore.argomento)).map(
+export function candidatiPer(argomenti: readonly string[], soloPerSerie = false): Candidato[] {
+  return GENERATORI.filter(
+    (generatore) =>
+      argomenti.includes(generatore.argomento) && (generatore.adattoAllaSerie || !soloPerSerie),
+  ).map(
     ({ id, argomento, elo }) => ({ generatore: id, argomento, elo }),
   );
 }
@@ -25,6 +28,11 @@ export function creaEsercizio(idGeneratore: string, seme: number): Esercizio {
 export function esercizioDaId(id: string): Esercizio {
   const [generatore = '', seme] = id.split(':');
   return creaEsercizio(generatore, Number(seme));
+}
+
+/** Falso per le domande salvate da una versione dell'app con generatori diversi. */
+export function esercizioEsiste(id: string): boolean {
+  return GENERATORI.some((generatore) => id.startsWith(`${generatore.id}:`));
 }
 
 const TENTATIVI = 30;

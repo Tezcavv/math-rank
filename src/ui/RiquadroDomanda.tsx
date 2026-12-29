@@ -11,6 +11,8 @@ type Props = {
   esercizio: Esercizio;
   /** Chiamata una sola volta, quando la domanda è conclusa. */
   onEsito: (esito: Esito) => void;
+  /** Che cosa si vede dopo la risposta. Nel test non si vede nulla, nella serie solo l'esito. */
+  dopo?: 'soluzione' | 'esito' | 'niente';
   /** Mostrato dopo l'esito, prima della soluzione. */
   riepilogo?: ReactNode;
   /** Pulsanti mostrati dopo la soluzione. */
@@ -21,7 +23,7 @@ type Props = {
  * Domanda, risposta e soluzione: la usano mini-verifica, allenamento e classificata.
  * Va usata con key={esercizio.id}: cambiando la key React crea un componente nuovo, con lo stato iniziale.
  */
-export function RiquadroDomanda({ esercizio, onEsito, riepilogo, azioni }: Props) {
+export function RiquadroDomanda({ esercizio, onEsito, dopo = 'soluzione', riepilogo, azioni }: Props) {
   const [risposta, setRisposta] = useState('');
   const [avviso, setAvviso] = useState<string | null>(null);
   const [formaGiaSegnalata, setFormaGiaSegnalata] = useState(false);
@@ -35,7 +37,7 @@ export function RiquadroDomanda({ esercizio, onEsito, riepilogo, azioni }: Props
 
   function concludi(nuovo: Esito) {
     setAvviso(null);
-    setEsito(nuovo);
+    if (dopo !== 'niente') setEsito(nuovo);
     onEsito(nuovo);
   }
 
@@ -84,11 +86,15 @@ export function RiquadroDomanda({ esercizio, onEsito, riepilogo, azioni }: Props
       ) : (
         <>
           <h2 ref={titoloEsito} tabIndex={-1} className={`text-2xl font-bold outline-none ${COLORE_ESITO[esito]}`}>
-            {t(TESTO_ESITO[esito])}
+            {t(esito === 'non-lo-so' && dopo === 'esito' ? 'risposta.nonLoSo' : TESTO_ESITO[esito])}
           </h2>
           {riepilogo}
-          <h3 className="mt-4 font-bold">{t('risposta.soluzione')}</h3>
-          <TestoConFormule testo={esercizio.soluzione} />
+          {dopo === 'soluzione' && (
+            <>
+              <h3 className="mt-4 font-bold">{t('risposta.soluzione')}</h3>
+              <TestoConFormule testo={esercizio.soluzione} />
+            </>
+          )}
           {azioni && <div className="mt-5 flex flex-wrap gap-3">{azioni}</div>}
         </>
       )}
