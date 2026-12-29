@@ -1,0 +1,9 @@
+{
+  "calcola": "Calcola. $$ {{e}} $$",
+  "precedenze.sol": "Prima moltiplicazioni e divisioni, poi addizioni e sottrazioni.\n\n${{passaggi}}$",
+  "parentesi.sol": "Prima si calcola la parentesi, poi moltiplicazioni e divisioni, infine addizioni e sottrazioni.\n\n${{passaggi}}$",
+  "espressione.sol": "Parti dalla parentesi più interna: ${{interna}}$.\n\nPoi la quadra: ${{quadra}}$.\n\nInfine: ${{fine}}$.",
+  "quaderni": "Compri ${{a}}$ quaderni da ${{p}}$ € l’uno e ${{b}}$ penne da ${{q}}$ € l’una. Paghi con ${{banconota}}$ €. Quanti euro ricevi di resto?",
+  "scatole": "Un negozio aveva ${{banconota}}$ uova. Ne ha vendute ${{a}}$ confezioni da ${{p}}$ e ${{b}}$ confezioni da ${{q}}$. Quante uova restano?",
+  "problema.sol": "Togli dal totale le due parti, ognuna calcolata con una moltiplicazione.\n\n${{passaggi}}$"
+}

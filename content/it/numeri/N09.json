@@ -1,0 +1,14 @@
+{
+  "calcola": "Quanto vale il ${{p}}\\%$ di ${{n}}$?",
+  "calcola.sol": "Il ${{p}}\\%$ vuol dire ${{p}}$ parti su $100$. Dividi per $100$ e moltiplica per ${{p}}$.\n\n${{n}} : 100 \\cdot {{p}} = {{valore}}$",
+  "tiri": "Una giocatrice tira ${{b}}$ volte e segna ${{a}}$ canestri. Qual è la sua percentuale di canestri?",
+  "compito": "In un compito ci sono ${{b}}$ domande. Ne hai fatte giuste ${{a}}$. Qual è la percentuale di risposte giuste?",
+  "quanto.sol": "Dividi la parte per il totale, poi moltiplica per $100$.\n\n${{a}} : {{b}} \\cdot 100 = {{valore}}$",
+  "sconto": "Una giacca costa ${{n}}$ €. C’è uno sconto del ${{p}}\\%$. Quanti euro la paghi?",
+  "aumento": "Un abbonamento costa ${{n}}$ € al mese e aumenta del ${{p}}\\%$. Quanti euro costa dopo l’aumento?",
+  "sconto.sol": "Lo sconto è ${{n}} : 100 \\cdot {{p}} = {{q}}$ €.\n\nToglilo dal prezzo: ${{n}} - {{q}} = {{valore}}$.",
+  "aumento.sol": "L’aumento è ${{n}} : 100 \\cdot {{p}} = {{q}}$ €.\n\nAggiungilo al prezzo: ${{n}} + {{q}} = {{valore}}$.",
+  "prezzoIniziale": "Dopo uno sconto del ${{p}}\\%$ un paio di scarpe costa ${{f}}$ €. Quanti euro costava prima dello sconto?",
+  "prezzoRincarato": "Dopo un aumento del ${{p}}\\%$ un biglietto costa ${{f}}$ €. Quanti euro costava prima dell’aumento?",
+  "iniziale.sol": "Il prezzo di partenza è il $100\\%$. Il nuovo prezzo è il ${{resto}}\\%$: $100 {{segno}} {{p}} = {{resto}}$.\n\nSe il ${{resto}}\\%$ vale ${{f}}$ €, dividi per ${{resto}}$ e moltiplica per $100$.\n\n${{f}} : {{resto}} \\cdot 100 = {{valore}}$"
+}

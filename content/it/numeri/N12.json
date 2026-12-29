@@ -1,0 +1,11 @@
+{
+  "scuola": "In una scuola ci sono ${{n}}$ studenti. I ${{f}}$ fanno sport. Di questi, il ${{p}}\\%$ gioca a calcio. Quanti studenti giocano a calcio?",
+  "azienda": "Un’azienda ha ${{n}}$ dipendenti. I ${{f}}$ lavorano in fabbrica. Di questi, il ${{p}}\\%$ fa il turno di notte. Quanti dipendenti fanno il turno di notte?",
+  "frazionePercentuale.sol": "Prima la frazione: ${{n}} : {{b}} \\cdot {{a}} = {{m}}$.\n\nPoi la percentuale di ${{m}}$: ${{m}} : 100 \\cdot {{p}} = {{valore}}$.",
+  "doppioSconto": "Un oggetto da ${{n}}$ € viene scontato del ${{p}}\\%$. Poi, sul prezzo già ridotto, si applica un altro sconto del ${{q}}\\%$. Qual è lo sconto complessivo, in percentuale?",
+  "doppioSconto.sol": "Dopo il primo sconto: ${{n}} - {{s1}} = {{r1}}$ €.\n\nIl secondo sconto si calcola su ${{r1}}$, non su ${{n}}$: ${{r1}} : 100 \\cdot {{q}} = {{s2}}$ €. Restano ${{r1}} - {{s2}} = {{r2}}$ €.\n\nIn tutto hai risparmiato ${{n}} - {{r2}} = {{s}}$ €. In percentuale: ${{s}} : {{n}} \\cdot 100 = {{valore}}$.",
+  "calcola": "Calcola. $$ {{e}} $$",
+  "espressione.sol": "Prima potenze e radici, poi moltiplicazioni e divisioni, infine le somme.\n\n${{passaggi}}$",
+  "giardino": "Un giardino quadrato ha un’area di ${{area}}$ m². Lo recinti lasciando un’apertura di ${{k}}$ m per il cancello. La rete costa ${{c}}$ € al metro, ma hai uno sconto del ${{p}}\\%$. Quanti euro spendi per la rete?",
+  "giardino.sol": "Il lato misura $\\sqrt{{{area}}} = {{r}}$ m.\n\nLa rete da comprare: $4 \\cdot {{r}} - {{k}} = {{m}}$ m.\n\nSenza sconto costa ${{m}} \\cdot {{c}} = {{tot}}$ €.\n\nLo sconto è ${{tot}} : 100 \\cdot {{p}} = {{s}}$ €. Spendi ${{tot}} - {{s}} = {{valore}}$."
+}

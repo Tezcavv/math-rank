@@ -1,0 +1,14 @@
+{
+  "scomponi": "Scomponi ${{n}}$ in fattori primi. Scrivi il prodotto, per esempio $2^2 \\cdot 3$.",
+  "scomponi.sol": "Dividi per il più piccolo numero primo possibile, finché arrivi a $1$. I divisori usati sono i fattori.\n\n${{n}} = {{fattori}} = {{risposta}}$",
+  "mcd": "Trova il MCD (massimo comune divisore) di ${{a}}$ e ${{b}}$.",
+  "mcd.sol": "Scomponi: ${{a}} = {{fa}}$ e ${{b}} = {{fb}}$.\n\nPrendi solo i fattori comuni, con l’esponente più piccolo: ${{conto}} = {{valore}}$.",
+  "mcm": "Trova il mcm (minimo comune multiplo) di ${{a}}$ e ${{b}}$.",
+  "mcm.sol": "Scomponi: ${{a}} = {{fa}}$ e ${{b}} = {{fb}}$.\n\nPrendi tutti i fattori, comuni e non comuni, con l’esponente più grande: ${{conto}} = {{valore}}$.",
+  "autobus": "Due autobus partono insieme dal capolinea. Il primo riparte ogni ${{a}}$ minuti, il secondo ogni ${{b}}$. Dopo quanti minuti ripartono di nuovo insieme?",
+  "luci": "Due luci lampeggiano insieme. Poi la prima lampeggia ogni ${{a}}$ secondi e la seconda ogni ${{b}}$. Dopo quanti secondi lampeggiano di nuovo insieme?",
+  "sacchetti": "Con ${{a}}$ caramelle e ${{b}}$ cioccolatini vuoi preparare sacchetti tutti uguali, senza avanzi. Qual è il numero massimo di sacchetti?",
+  "nastri": "Hai due nastri lunghi ${{a}}$ cm e ${{b}}$ cm. Vuoi tagliarli in pezzi tutti uguali, i più lunghi possibile, senza avanzi. Quanti centimetri è lungo ogni pezzo?",
+  "problemaMcm": "Serve il più piccolo numero che sia multiplo di entrambi: il mcm.",
+  "problemaMcd": "Serve il più grande numero che divida entrambi: il MCD."
+}

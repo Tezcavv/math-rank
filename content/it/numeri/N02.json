@@ -1,0 +1,10 @@
+{
+  "calcola": "Calcola la potenza. $$ {{e}} $$",
+  "calcola.sol": "L’esponente dice quante volte si ripete la base come fattore.\n\n${{passaggi}}$",
+  "unaPotenza": "Scrivi il risultato come una sola potenza di base ${{base}}$. $$ {{e}} $$",
+  "prodotto.sol": "La base è la stessa e si moltiplica: gli esponenti si sommano.\n\n${{passaggi}}$",
+  "quoziente.sol": "La base è la stessa e si divide: gli esponenti si sottraggono.\n\n${{passaggi}}$",
+  "potenza.sol": "È una potenza di potenza: gli esponenti si moltiplicano.\n\n${{passaggi}}$",
+  "stessoEsponente.sol": "Gli esponenti sono uguali: si lavora sulle basi e l’esponente resta quello.\n\n${{passaggi}}$",
+  "espressione.sol": "Applica una proprietà alla volta. Prima la potenza di potenza, poi la parentesi, infine la divisione.\n\n${{passaggi}}$"
+}

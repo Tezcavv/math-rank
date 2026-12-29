@@ -1,0 +1,12 @@
+{
+  "semplifica": "Riduci la frazione ai minimi termini. $$ {{e}} $$",
+  "semplifica.sol": "Il MCD di ${{a}}$ e ${{b}}$ è ${{m}}$. Dividi sopra e sotto per ${{m}}$.\n\n${{passaggi}}$",
+  "manca": "Trova il numero che manca, cioè $x$. $$ {{e}} $$",
+  "manca.sol": "Per passare da ${{da}}$ a ${{a}}$ si moltiplica per ${{k}}$. Moltiplica per ${{k}}$ anche ${{altro}}$.\n\n$x = {{altro}} \\cdot {{k}} = {{valore}}$",
+  "studenti": "In una scuola ci sono ${{n}}$ studenti. I ${{f}}$ vengono a scuola in autobus. Quanti sono?",
+  "serbatoio": "Un serbatoio contiene ${{n}}$ litri quando è pieno. Ora è pieno per ${{f}}$. Quanti litri contiene?",
+  "libro": "Un libro ha ${{n}}$ pagine. Ne hai letti i ${{f}}$. Quante pagine hai letto?",
+  "frazioneDi.sol": "Dividi il totale in ${{b}}$ parti uguali e prendine ${{a}}$.\n\n${{n}} : {{b}} \\cdot {{a}} = {{parte}} \\cdot {{a}} = {{valore}}$",
+  "confronta": "Quale di queste frazioni è la più grande? Scrivila. ${{f1}}$ ; ${{f2}}$ ; ${{f3}}$",
+  "confronta.sol": "Riscrivi le frazioni con lo stesso denominatore, ${{m}}$: ${{u1}}$; ${{u2}}$; ${{u3}}$.\n\nA parità di denominatore vince il numeratore maggiore. La più grande è ${{valore}}$."
+}

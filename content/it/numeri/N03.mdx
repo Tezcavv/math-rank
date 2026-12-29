@@ -1,0 +1,66 @@
+## L’idea
+
+Un numero è **divisore** di un altro se lo divide senza resto: $4$ è un divisore di $12$. Allora $12$ è un **multiplo** di $4$.
+
+Un numero **primo** ha solo due divisori: $1$ e sé stesso. I primi sono $2, 3, 5, 7, 11, 13$ e così via. Il numero $1$ non è primo.
+
+I primi sono i mattoni dei numeri: ogni numero maggiore di $1$ si ottiene moltiplicando numeri primi, in un modo solo.
+
+Con questi mattoni si trovano due numeri utili:
+
+- **MCD**, massimo comune divisore: il più grande numero che divide tutti i numeri dati;
+- **mcm**, minimo comune multiplo: il più piccolo numero, diverso da zero, che è multiplo di tutti.
+
+## Esempi svolti
+
+### Scomporre in fattori primi
+
+Dividi $60$ per il più piccolo primo possibile e continua fino a $1$.
+
+- $60 : 2 = 30$
+- $30 : 2 = 15$
+- $15 : 3 = 5$
+- $5 : 5 = 1$
+
+$$
+60 = 2 \cdot 2 \cdot 3 \cdot 5 = 2^2 \cdot 3 \cdot 5
+$$
+
+### Trovare il MCD
+
+Cerchiamo il MCD di $60$ e $72$.
+
+$$
+60 = 2^2 \cdot 3 \cdot 5
+$$
+
+$$
+72 = 2^3 \cdot 3^2
+$$
+
+Prendi solo i fattori **comuni**, con l’esponente **più piccolo**.
+
+$$
+2^2 \cdot 3 = 12
+$$
+
+### Trovare il mcm
+
+Con gli stessi numeri, prendi **tutti** i fattori, con l’esponente **più grande**.
+
+$$
+2^3 \cdot 3^2 \cdot 5 = 360
+$$
+
+### Quale dei due serve?
+
+Due fari lampeggiano insieme, poi uno ogni $6$ secondi e l’altro ogni $8$. Per sapere quando lampeggiano di nuovo insieme cerchi un numero che sia multiplo di entrambi: il **mcm**, cioè $24$.
+
+Se invece devi dividere $24$ rose e $36$ tulipani in mazzi uguali senza avanzi, cerchi un numero che divida entrambi: il **MCD**, cioè $12$ mazzi.
+
+## Errori tipici
+
+- **Scambiare MCD e mcm.** Il MCD non supera mai il numero più piccolo; il mcm non è mai minore del più grande.
+- **Fermarsi troppo presto.** $60 = 4 \cdot 15$ è vero, ma $4$ e $15$ non sono primi.
+- **Moltiplicare i due numeri per trovare il mcm.** $6 \cdot 8$ fa $48$, che è un multiplo comune, ma non il più piccolo.
+- **Dimenticare i fattori non comuni nel mcm.** Vanno presi tutti.

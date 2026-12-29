@@ -1,0 +1,65 @@
+## L’idea
+
+Scrivere $0{,}0000007$ o $300\,000\,000$ è scomodo ed è facile sbagliare il numero di zeri. La **notazione scientifica** usa le potenze di $10$:
+
+- prima un numero con **una sola cifra diversa da zero** prima della virgola;
+- poi una potenza di $10$ che dice di quanti posti si è spostata la virgola.
+
+$$
+300\,000\,000 = 3 \cdot 10^8
+$$
+
+Con i numeri piccoli l’esponente è negativo: $10^{-1}$ è un decimo, $10^{-2}$ un centesimo, e così via.
+
+$$
+10^{-3} = \frac{1}{10^3} = 0{,}001
+$$
+
+L’**ordine di grandezza** è la potenza di $10$ più vicina: serve a farsi un’idea veloce di quanto è grande un numero.
+
+## Esempi svolti
+
+### Un numero grande
+
+$$
+45\,000 = 4{,}5 \cdot 10^4
+$$
+
+La virgola si è spostata di $4$ posti verso sinistra.
+
+### Un numero piccolo
+
+$$
+0{,}00062 = 6{,}2 \cdot 10^{-4}
+$$
+
+La virgola si è spostata di $4$ posti verso destra, quindi l’esponente è $-4$.
+
+### Moltiplicare
+
+Lavora separatamente sui numeri e sulle potenze.
+
+$$
+(4 \cdot 10^5) \cdot (6 \cdot 10^{-2}) = 24 \cdot 10^3
+$$
+
+$24$ è maggiore di $10$: non è ancora notazione scientifica. Sposta la virgola di un posto e aumenta l’esponente di $1$.
+
+$$
+24 \cdot 10^3 = 2{,}4 \cdot 10^4
+$$
+
+### Dividere
+
+Gli esponenti si sottraggono.
+
+$$
+\frac{9 \cdot 10^7}{3 \cdot 10^5} = 3 \cdot 10^{7 - 5} = 3 \cdot 10^2
+$$
+
+## Errori tipici
+
+- **Contare gli zeri invece dei posti.** In $45\,000$ gli zeri sono $3$, ma la virgola si sposta di $4$ posti.
+- **Sbagliare il segno dell’esponente.** Numero più piccolo di $1$: esponente negativo.
+- **Lasciare un numero maggiore di 10 davanti.** $24 \cdot 10^3$ ha il valore giusto, ma non è in notazione scientifica.
+- **Credere che $10^{-3}$ sia un numero negativo.** È positivo e molto piccolo: $0{,}001$.

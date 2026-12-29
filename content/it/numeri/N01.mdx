@@ -1,0 +1,66 @@
+## L’idea
+
+Quando un’espressione contiene più operazioni, tutti devono ottenere lo stesso risultato. Per questo esiste un ordine preciso:
+
+1. prima le **parentesi**, partendo dalla più interna: tonde $( )$, poi quadre $[ ]$, poi graffe;
+2. poi **moltiplicazioni e divisioni**, da sinistra a destra;
+3. infine **addizioni e sottrazioni**, da sinistra a destra.
+
+Pensa alla spesa: 2 € di pane più 3 bottiglie da 4 € l’una. Prima calcoli quanto costano le bottiglie, poi aggiungi il pane.
+
+$$
+2 + 3 \cdot 4 = 2 + 12 = 14
+$$
+
+## Esempi svolti
+
+### Senza parentesi
+
+$$
+20 - 12 : 4 + 5
+$$
+
+Prima la divisione.
+
+$$
+20 - 12 : 4 + 5 = 20 - 3 + 5
+$$
+
+Restano una sottrazione e un’addizione: si va da sinistra a destra.
+
+$$
+20 - 3 + 5 = 17 + 5 = 22
+$$
+
+### Con le parentesi
+
+$$
+(2 + 3) \cdot 4 = 5 \cdot 4 = 20
+$$
+
+I numeri sono gli stessi della spesa, ma la parentesi cambia l’ordine e quindi il risultato.
+
+### Parentesi dentro altre parentesi
+
+$$
+[6 + (9 - 5) \cdot 3] : 2
+$$
+
+Parti dalla tonda: $9 - 5 = 4$.
+
+$$
+[6 + 4 \cdot 3] : 2 = [6 + 12] : 2
+$$
+
+$$
+18 : 2 = 9
+$$
+
+Riscrivi l’espressione intera a ogni passaggio: è più lungo, ma si sbaglia molto meno.
+
+## Errori tipici
+
+- **Andare sempre da sinistra a destra.** $2 + 3 \cdot 4$ fa $14$, non $20$: la moltiplicazione viene prima.
+- **Fare tutte le addizioni prima delle sottrazioni.** In $20 - 3 + 5$ si va in ordine: il risultato è $22$, non $12$.
+- **Togliere la parentesi troppo presto.** Prima si calcola tutto quello che c’è dentro, poi la parentesi sparisce.
+- **Perdere un pezzo per strada.** Ricopia anche i numeri che in quel passaggio non cambiano.

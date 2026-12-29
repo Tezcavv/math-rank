@@ -1,0 +1,15 @@
+{
+  "proporzione": "Trova $x$ nella proporzione. $$ {{e}} $$",
+  "medio.sol": "$x$ è un medio: moltiplica i due estremi e dividi per l’altro medio.\n\n$x = {{conto}} = {{valore}}$",
+  "estremo.sol": "$x$ è un estremo: moltiplica i due medi e dividi per l’altro estremo.\n\n$x = {{conto}} = {{valore}}$",
+  "ricetta": "Una ricetta per ${{a}}$ persone richiede ${{b}}$ g di farina. Quanti grammi servono per ${{c}}$ persone?",
+  "auto": "Un’auto percorre ${{b}}$ km con ${{a}}$ litri di benzina. Quanti chilometri percorre con ${{c}}$ litri?",
+  "diretta.sol": "Le due quantità crescono insieme: sono direttamente proporzionali. Trova prima il valore per $1$.\n\n${{b}} : {{a}} = {{unita}}$\n\nPoi moltiplica: ${{unita}} \\cdot {{c}} = {{valore}}$.",
+  "scala": "Su una carta in scala $1 : {{s}}$ due paesi distano ${{cm}}$ cm. Quanti **chilometri** distano nella realtà?",
+  "scala.sol": "Ogni centimetro sulla carta vale ${{s}}$ cm reali: ${{cm}} \\cdot {{s}} = {{tot}}$ cm.\n\nIn un chilometro ci sono $100\\,000$ cm: ${{tot}} : 100\\,000 = {{valore}}$.",
+  "operai": "${{a}}$ operai finiscono un lavoro in ${{b}}$ giorni. Quanti giorni servono a ${{c}}$ operai che lavorano allo stesso ritmo?",
+  "rubinetti": "${{a}}$ rubinetti uguali riempiono una vasca in ${{b}}$ minuti. Quanti minuti servono con ${{c}}$ rubinetti?",
+  "inversa.sol": "Se una quantità aumenta, l’altra diminuisce: sono inversamente proporzionali. Il prodotto resta uguale.\n\n${{a}} \\cdot {{b}} = {{prodotto}}$\n\nDividi: ${{prodotto}} : {{c}} = {{valore}}$.",
+  "premio": "Due amici dividono una vincita di ${{tot}}$ € in parti proporzionali a ${{p}}$ e ${{q}}$. Quanti euro riceve chi prende la parte **maggiore**?",
+  "premio.sol": "Le parti uguali sono in tutto ${{p}} + {{q}} = {{n}}$. Ognuna vale ${{tot}} : {{n}} = {{u}}$ €.\n\nLa parte maggiore è ${{m}} \\cdot {{u}} = {{valore}}$."
+}

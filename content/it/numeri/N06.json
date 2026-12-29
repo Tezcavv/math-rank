@@ -1,0 +1,12 @@
+{
+  "inDecimale": "Scrivi la frazione come numero decimale. $$ {{e}} $$",
+  "inDecimale.sol": "Cerca una frazione equivalente con denominatore $10$, $100$ o $1000$: qui moltiplica sopra e sotto per ${{k}}$.\n\n${{passaggi}}$",
+  "daDecimale": "Scrivi il numero come frazione ridotta ai minimi termini. $$ {{e}} $$",
+  "daDecimale.sol": "Al numeratore metti il numero senza virgola. Al denominatore $1$ seguito da tanti zeri quante sono le cifre decimali. Poi semplifica.\n\n${{passaggi}}$",
+  "calcola": "Calcola. $$ {{e}} $$",
+  "prodotto.sol": "Moltiplica come se la virgola non ci fosse: ${{interi}}$. In tutto le cifre decimali sono ${{cifre}}$: spostati di altrettanti posti.\n\n${{passaggi}}$",
+  "quoziente.sol": "Moltiplica entrambi i numeri per ${{k}}$, così il divisore diventa intero. Il risultato non cambia.\n\n${{passaggi}}$",
+  "periodico": "Trova la frazione generatrice, ridotta ai minimi termini. $$ {{e}} $$",
+  "periodico.sol": "Al numeratore: tutto il numero senza virgola, meno la parte che precede il periodo. Al denominatore: un $9$ per ogni cifra del periodo.\n\n${{passaggi}}$",
+  "misto.sol": "Al numeratore: tutto il numero senza virgola, meno la parte che precede il periodo. Al denominatore: un $9$ per ogni cifra del periodo e uno $0$ per ogni cifra decimale prima del periodo.\n\n${{passaggi}}$"
+}

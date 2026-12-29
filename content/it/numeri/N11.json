@@ -1,0 +1,15 @@
+{
+  "scrivi": "Scrivi il numero in notazione scientifica, cioè nella forma $a \\cdot 10^n$ con $a$ compreso tra $1$ e $10$. $$ {{e}} $$",
+  "grande.sol": "Sposta la virgola verso sinistra finché resta una sola cifra (diversa da zero) prima della virgola: sono ${{n}}$ posti. Il numero è grande, quindi l’esponente è positivo.\n\n${{e}} = {{valore}}$",
+  "piccolo.sol": "Sposta la virgola verso destra finché c’è una sola cifra (diversa da zero) prima della virgola: sono ${{n}}$ posti. Il numero è più piccolo di $1$, quindi l’esponente è negativo.\n\n${{e}} = {{valore}}$",
+  "leggi": "Scrivi il numero per esteso, senza potenze. $$ {{e}} $$",
+  "leggi.sol": "L’esponente è ${{esp}}$: sposta la virgola di ${{n}}$ posti verso {{verso}}.\n\n${{e}} = {{valore}}$",
+  "destra": "destra",
+  "sinistra": "sinistra",
+  "prodotto": "Calcola e scrivi il risultato in notazione scientifica. $$ {{e}} $$",
+  "prodotto.sol": "Moltiplica tra loro i numeri e tra loro le potenze di $10$.\n\n${{passaggi}}$",
+  "normalizza": "${{m}}$ è maggiore di $10$: sposta la virgola di un posto e aumenta l’esponente di $1$.\n\n${{passaggi}}$",
+  "luce": "La luce percorre circa $3 \\cdot 10^5$ km al secondo. Quanti secondi impiega a percorrere ${{d}}$ km? Scrivi il risultato in notazione scientifica.",
+  "cellule": "Una fila di cellule è lunga ${{d}}$ m. Ogni cellula è lunga ${{u}}$ m. Quante cellule ci sono nella fila? Scrivi il risultato in notazione scientifica.",
+  "divisione.sol": "Dividi la lunghezza totale per ${{u}}$: prima i numeri tra loro, poi le potenze di $10$.\n\n${{passaggi}}$"
+}

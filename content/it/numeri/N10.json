@@ -1,0 +1,11 @@
+{
+  "calcola": "Calcola. $$ {{e}} $$",
+  "somma.sol": "Togli le parentesi: il meno davanti a un numero negativo lo fa diventare positivo.\n\n${{passaggi}}$",
+  "prodotto.sol": "Segni uguali danno più, segni diversi danno meno. Conta i numeri negativi: sono ${{negativi}}$, quindi il risultato è {{segno}}.\n\n${{passaggi}}$",
+  "positivo": "positivo",
+  "negativo": "negativo",
+  "potenze.sol": "Se il meno è dentro la parentesi, si eleva anche quello. Se è fuori, resta davanti.\n\n${{potenze}}$\n\n${{passaggi}}$",
+  "frazioni.sol": "Prima la parentesi: ${{parentesi}}$.\n\nPoi moltiplica per la frazione capovolta, tenendo il segno: ${{fine}}$.",
+  "temperatura": "All’alba ci sono ${{a}}$ °C. A mezzogiorno la temperatura è salita di ${{b}}$ gradi, poi di sera è scesa di ${{c}}$. Quanti gradi ci sono la sera?",
+  "temperatura.sol": "Salire vuol dire aggiungere, scendere vuol dire togliere.\n\n${{passaggi}}$"
+}

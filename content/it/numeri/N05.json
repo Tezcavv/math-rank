@@ -1,0 +1,10 @@
+{
+  "calcola": "Calcola e riduci ai minimi termini. $$ {{e}} $$",
+  "somma.sol": "Porta le frazioni allo stesso denominatore, il mcm ${{m}}$, poi lavora sui numeratori.\n\n${{passaggi}}$",
+  "prodotto.sol": "Moltiplica numeratore per numeratore e denominatore per denominatore, poi semplifica.\n\n${{passaggi}}$",
+  "quoziente.sol": "Dividere per una frazione equivale a moltiplicare per la frazione capovolta.\n\n${{passaggi}}$",
+  "espressione.sol": "Prima la parentesi: ${{parentesi}}$.\n\nPoi la moltiplicazione: ${{fine}}$.",
+  "libro": "Lunedì leggi ${{f}}$ di un libro. Martedì leggi ${{g}}$ **di quello che resta**. Quale frazione del libro ti rimane da leggere?",
+  "serbatoio": "Da una botte piena si toglie prima ${{f}}$ del contenuto, poi ${{g}}$ **di quello che resta**. Quale frazione del contenuto iniziale rimane?",
+  "problema.sol": "Dopo la prima parte resta ${{resto1}}$.\n\nDella parte rimasta ne resta ${{resto2}}$.\n\nMoltiplica: ${{fine}}$."
+}
