@@ -1,0 +1,108 @@
+## L’idea
+
+{/* da non verificare: ax^2 + bx + c = 0 */}
+
+In un’equazione di secondo grado compare $x^2$. Si può sempre scrivere così, con $a$ diverso da zero:
+
+$$
+ax^2 + bx + c = 0
+$$
+
+Può avere **due soluzioni, una o nessuna**. Per saperlo si calcola il **discriminante**, indicato con $\Delta$:
+
+$$
+\Delta = b^2 - 4ac
+$$
+
+- se è positivo, le soluzioni sono due;
+- se è zero, ce n’è una sola;
+- se è negativo, non ci sono soluzioni reali, perché non esiste la radice quadrata di un numero negativo.
+
+Le soluzioni si trovano con la **formula risolutiva**:
+
+$$
+x = \frac{-b \pm \sqrt{\Delta}}{2a}
+$$
+
+Il simbolo $\pm$ vuol dire che fai il calcolo due volte: una con il più, una con il meno.
+
+## Esempi svolti
+
+### Manca il termine con x
+
+{/* verifica: 5; -5 */}
+
+$$
+2x^2 - 50 = 0
+$$
+
+Isola il quadrato.
+
+$$
+x^2 = 25
+$$
+
+I numeri che al quadrato danno $25$ sono due: $x = 5$ e $x = -5$.
+
+### Manca il numero
+
+{/* verifica: 0; 4 */}
+
+$$
+3x^2 - 12x = 0
+$$
+
+Raccogli. Un prodotto è zero quando uno dei fattori è zero.
+
+$$
+3x(x - 4) = 0
+$$
+
+Quindi $x = 0$ oppure $x = 4$.
+
+### Equazione completa
+
+{/* verifica: 3; -1/2 */}
+
+$$
+2x^2 - 5x - 3 = 0
+$$
+
+Qui $a = 2$, $b = -5$, $c = -3$. Il discriminante:
+
+$$
+(-5)^2 - 4 \cdot 2 \cdot (-3) = 25 + 24 = 49
+$$
+
+È positivo e la sua radice è $7$. Le due soluzioni:
+
+$$
+x = \frac{5 + 7}{4} = 3
+$$
+
+$$
+x = \frac{5 - 7}{4} = -\frac{1}{2}
+$$
+
+### Soluzioni con i radicali
+
+{/* verifica: 2+\sqrt{3}; 2-\sqrt{3} */}
+
+$$
+x^2 - 4x + 1 = 0
+$$
+
+Il discriminante è $16 - 4 = 12$, che non è un quadrato perfetto. Semplifica: $\sqrt{12} = 2\sqrt{3}$.
+
+$$
+x = \frac{4 + 2\sqrt{3}}{2} = 2 + \sqrt{3}
+$$
+
+L’altra soluzione è $2 - \sqrt{3}$.
+
+## Errori tipici
+
+- **Perdere una soluzione.** Da $x^2 = 25$ si ottengono $5$ **e** $-5$.
+- **Dividere per $x$.** In $3x^2 - 12x = 0$, dividendo per $x$ sparisce la soluzione $0$. Raccogli invece.
+- **Sbagliare i segni nel discriminante.** Metti sempre tra parentesi i numeri negativi: $(-5)^2$ fa $25$.
+- **Dividere solo una parte per $2a$.** Va diviso tutto il numeratore, anche il pezzo prima della radice.

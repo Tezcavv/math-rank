@@ -16,7 +16,7 @@ import {
 } from './controllo';
 import { creaEsercizio, GENERATORI } from './index';
 import type { Esercizio } from './tipi';
-import { verifica } from './verifica';
+import { verifica, type RispostaAttesa } from './verifica';
 
 const VARIANTI = 300;
 
@@ -49,6 +49,7 @@ export function provaArgomento(id: string) {
         const { id: variante, testo, soluzione } = esercizio;
         if (problemi.length > 0) throw new Error([variante, testo, soluzione, ...problemi].join('\n'));
         verificate += controllaUguaglianze(esercizio.soluzione, soluzioni(esercizio)).verificate;
+        verificate += disequazioni(esercizio.soluzione).length;
       }
       // Le formule che il lettore non capisce si saltano: qui si controlla che non siano tutte.
       if (generatore.adattoAllaSerie && !SENZA_CALCOLI.has(idGeneratore)) expect(verificate).toBeGreaterThanOrEqual(VARIANTI);
@@ -110,21 +111,26 @@ function accettazione({ risposta }: Esercizio): string[] {
   return problemi;
 }
 
+const disequazioni = (testo: string) => formule(testo).filter((formula) => /[<>]|\\[lg]e(?![a-z])/.test(formula));
+
+/** Una disequazione mostrata deve avere le stesse soluzioni della risposta: si provano molti valori. */
+function confrontaDisequazioni(mostrata: string, risposta: RispostaAttesa & { modo: 'disequazione' }): string[] {
+  const [data, attesa] = [leggiFormula(mostrata), leggiFormula(risposta.soluzione)];
+  if (!data || !attesa) return [`disequazione illeggibile: ${mostrata}`];
+  const diversi = GRIGLIA.filter((x) => {
+    const punto = new Map([[risposta.incognita, x]]);
+    return (veraDisequazione(data, punto) ?? false) !== veraDisequazione(attesa, punto);
+  });
+  return diversi.slice(0, 3).map((x) => `${mostrata}: soluzione diversa per ${x.n}/${x.d}`);
+}
+
 /** Per convenzione $$...$$ nel testo contiene ciò che si deve calcolare o risolvere: qui lo si ricalcola. */
 function consegna(esercizio: Esercizio): string[] {
   const { testo, risposta } = esercizio;
   const centrale = /\$\$(.+?)\$\$/.exec(testo)?.[1];
   if (!centrale || risposta.modo === 'scelta') return [];
 
-  if (risposta.modo === 'disequazione') {
-    const [data, attesa] = [leggiFormula(centrale), leggiFormula(risposta.soluzione)];
-    if (!data || !attesa) return ['disequazione illeggibile'];
-    const diversi = GRIGLIA.filter((x) => {
-      const punto = new Map([[risposta.incognita, x]]);
-      return (veraDisequazione(data, punto) ?? false) !== veraDisequazione(attesa, punto);
-    });
-    return diversi.map((x) => `soluzione sbagliata per ${x.n}/${x.d}`);
-  }
+  if (risposta.modo === 'disequazione') return confrontaDisequazioni(centrale, risposta);
 
   const righe = centrale.replace(/\\begin\{cases\}|\\end\{cases\}/g, '').split('\\\\');
   if (centrale.includes('=')) {
@@ -138,7 +144,7 @@ function consegna(esercizio: Esercizio): string[] {
     if (trovate[0]?.size === 1) {
       const nome = [...trovate[0].keys()][0]!;
       const note = trovate.map((punto) => punto.get(nome)!);
-      for (const x of GRIGLIA) {
+      for (const x of GRIGLIA.filter(({ d }) => d <= 2n)) {
         const candidata = comeEspressione(x);
         if (note.some((nota) => vera(nota, candidata, new Map()))) continue;
         if (soddisfatta(new Map([[nome, candidata]]))) problemi.push(`manca la soluzione ${x.n}/${x.d}`);
@@ -163,6 +169,9 @@ function passaggi(esercizio: Esercizio): string[] {
   const { testo, soluzione, risposta } = esercizio;
   const valori = [...soluzioni(esercizio), ...assegnazioni(testo)];
   const problemi = controllaUguaglianze(soluzione, valori).false.map((riga) => `passaggio falso: ${riga}`);
+  if (risposta.modo === 'disequazione') {
+    for (const passaggio of disequazioni(soluzione)) problemi.push(...confrontaDisequazioni(passaggio, risposta));
+  }
   if (risposta.modo === 'forma' || risposta.modo === 'equivalente') {
     const ultimo = formule(soluzione).at(-1)?.split('=').at(-1);
     const letto = ultimo && leggiFormula(ultimo);

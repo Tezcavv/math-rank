@@ -60,7 +60,7 @@ describe.each(lezioni)('lezione $nome', ({ testo }) => {
       const valori = dichiarati.flatMap((valore) => assegnazioni(`$x = ${valore}$`));
       expect(valori).toHaveLength(dichiarati.length);
       const controllo = controllaUguaglianze(sezione, valori);
-      expect(controllo.false).toEqual(/\{\/\* false apposta: (.+?) \*\/\}/.exec(sezione)?.[1]?.split(' | ') ?? []);
+      expect(controllo.false).toEqual(/\{\/\* da non verificare: (.+?) \*\/\}/.exec(sezione)?.[1]?.split(' | ') ?? []);
       verificate += controllo.verificate;
     }
     expect(verificate).toBeGreaterThanOrEqual(5);

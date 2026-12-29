@@ -1,0 +1,10 @@
+{
+  "area": "Un rettangolo ha l’area di ${{s}}$ cm². La base supera l’altezza di ${{d}}$ cm. Quanti centimetri misura il **perimetro**?",
+  "area.sol": "Chiama $x$ l’altezza. La base è $x + {{d}}$ e l’area è $x(x + {{d}}) = {{s}}$.\n\nDiventa $x^2 + {{dx}} - {{s}} = 0$. Il discriminante è ${{delta}}$, quindi le soluzioni sono $x = {{x1}}$ e $x = {{x2}}$.\n\nUna lunghezza è positiva: l’altezza è ${{x1}}$ e la base ${{b}}$.\n\nIl perimetro è $2 \\cdot ({{x1}} + {{b}}) = {{valore}}$.",
+  "numeri": "La somma di due numeri è ${{s}}$ e la somma dei loro quadrati è ${{q}}$. Qual è il **maggiore** dei due?",
+  "numeri.sol": "Chiama $x$ un numero. L’altro è ${{s}} - x$.\n\n$x^2 + ({{s}} - x)^2 = {{q}}$\n\nSviluppa e porta tutto a sinistra: ${{p1}} = 0$. Dividi per $2$: ${{p2}} = 0$.\n\nIl discriminante è ${{delta}}$. Le soluzioni sono $x = {{x1}}$ e $x = {{x2}}$, i due numeri cercati.\n\nIl maggiore è ${{x1}}$.",
+  "fratta": "Trova tutte le soluzioni. Se sono due, separale con un punto e virgola. $$ {{e}} $$",
+  "fratta.sol": "Condizione: $x \\ne 0$. Moltiplica tutto per $x$: ${{p1}}$.\n\nPorta tutto a sinistra: ${{p2}}$. Scomponi: ${{p3}}$.\n\nLe soluzioni sono $x = {{x1}}$ e $x = {{x2}}$. Sono diverse da zero, quindi vanno bene entrambe.",
+  "lancio": "Un sasso è lanciato verso l’alto. Dopo $t$ secondi la sua altezza in metri è ${{h}}$. Per quanti secondi resta **sopra** i ${{q}}$ metri?",
+  "lancio.sol": "Serve ${{h}} > {{q}}$. Porta tutto a sinistra e dividi per $-5$, invertendo il verso: ${{p1}} < 0$.\n\nIl trinomio vale zero quando $t = {{t1}}$ e quando $t = {{t2}}$. È negativo tra i due valori: ${{t1}} < t < {{t2}}$.\n\nIl tempo sopra i ${{q}}$ metri è ${{t2}} - {{t1}} = {{valore}}$."
+}

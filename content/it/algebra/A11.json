@@ -1,0 +1,14 @@
+{
+  "risolvi": "Risolvi il sistema. Scrivi prima $x$ e poi $y$, separati da un punto e virgola. $$ \\begin{cases} {{e1}} \\\\ {{e2}} \\end{cases} $$",
+  "sostituzione.sol": "La $y$ è già ricavata: mettila nella seconda equazione.\n\n${{p1}}$\n\nTogli la parentesi e somma: ${{p2}}$, quindi $x = {{x}}$.\n\nOra trova $y$: $y = {{p3}} = {{y}}$.",
+  "riduzione.sol": "Fai comparire lo stesso coefficiente per $y$. Moltiplica la prima equazione per ${{m1}}$ e la seconda per ${{m2}}$: ${{p1}}$ e ${{p2}}$.\n\nSottrai la seconda dalla prima: la $y$ sparisce e resta ${{p3}}$, quindi $x = {{x}}$.\n\nMetti $x$ nella prima equazione: ${{p4}}$, quindi $y = {{y}}$.",
+  "bar": "Al bar ${{a}}$ caffè e ${{b}}$ cornetti costano ${{s1}}$ €. Invece ${{c}}$ caffè e ${{d}}$ cornetti costano ${{s2}}$ €. Quanti euro costa un **cornetto**?",
+  "bar.sol": "Chiama $x$ il prezzo di un caffè e $y$ quello di un cornetto, in euro.\n\n${{e1}}$\n\n${{e2}}$\n\nRisolvendo il sistema si trovano $x = {{x}}$ e $y = {{y}}$. Controlla mettendoli nelle due equazioni.\n\nUn cornetto costa ${{y}}$ €.",
+  "quante": "Quante soluzioni ha questo sistema? $$ \\begin{cases} {{e1}} \\\\ {{e2}} \\end{cases} $$",
+  "una": "Una sola",
+  "nessuna": "Nessuna",
+  "infinite": "Infinite",
+  "una.sol": "I coefficienti di $x$ e $y$ non sono in proporzione: ${{a}} \\cdot {{d}}$ è diverso da ${{b}} \\cdot {{c}}$. Il sistema ha una sola soluzione.",
+  "nessuna.sol": "I primi membri sono in proporzione: la seconda equazione ha i coefficienti della prima moltiplicati per ${{k}}$. Però il termine noto dovrebbe essere ${{atteso}}$, non ${{f}}$. Le due richieste si contraddicono: nessuna soluzione.",
+  "infinite.sol": "La seconda equazione è la prima moltiplicata per ${{k}}$. Dice la stessa cosa, quindi le soluzioni sono infinite."
+}

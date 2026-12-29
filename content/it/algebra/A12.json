@@ -1,0 +1,14 @@
+{
+  "risolvi": "Trova tutte le soluzioni. Se sono due, separale con un punto e virgola. $$ {{e}} $$",
+  "pura.sol": "Isola $x^2$: ${{p1}}$.\n\nI numeri che al quadrato danno ${{q}}$ sono due, opposti: $x = {{x1}}$ e $x = {{x2}}$.",
+  "spuria.sol": "Manca il termine noto: raccogli ${{f}}$.\n\n${{p1}}$\n\nUn prodotto è zero quando uno dei fattori è zero: $x = 0$ oppure ${{p2}}$, cioè $x = {{x2}}$.",
+  "completa.sol": "Calcola il discriminante: $b^2 - 4ac$ con $a = {{a}}$, $b = {{b}}$, $c = {{c}}$.\n\n${{delta}}$\n\nLe soluzioni sono ${{f1}}$ e ${{f2}}$.",
+  "quante": "Quante soluzioni reali ha questa equazione? $$ {{e}} $$",
+  "zero": "Nessuna",
+  "una": "Una sola",
+  "due": "Due",
+  "quante.sol": "Il numero di soluzioni dipende dal discriminante $b^2 - 4ac$.\n\n${{delta}}$\n\n{{spiegazione}}",
+  "zero.sol": "È negativo: non ci sono soluzioni reali.",
+  "una.sol": "È zero: c’è una sola soluzione (due coincidenti).",
+  "due.sol": "È positivo: ci sono due soluzioni diverse."
+}

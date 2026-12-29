@@ -1,0 +1,62 @@
+## L’idea
+
+Due incognite hanno bisogno di due informazioni. Se sai solo che due numeri sommati fanno $10$, le possibilità sono infinite. Se sai anche che la loro differenza è $4$, c’è una sola risposta: $7$ e $3$.
+
+Un **sistema** mette insieme le due equazioni. La soluzione è una **coppia** di numeri che le rende vere tutte e due.
+
+L’idea per risolverlo è sempre la stessa: **far sparire un’incognita**. Ci sono due modi.
+
+- **Sostituzione:** ricavi una lettera e la metti nell’altra equazione. Comoda se una lettera è già sola.
+- **Riduzione:** fai comparire lo stesso coefficiente e sottrai le due equazioni.
+
+Ogni equazione è una retta e la soluzione è il punto in cui si incontrano. Se le rette sono parallele non ci sono soluzioni; se coincidono sono infinite.
+
+## Esempi svolti
+
+### Sostituzione
+
+{/* verifica: 3 */}
+
+$$
+\begin{cases} y = 2x - 1 \\ 3x + y = 14 \end{cases}
+$$
+
+Al posto di $y$, nella seconda, scrivi $2x - 1$.
+
+$$
+3x + (2x - 1) = 14
+$$
+
+$$
+5x = 15
+$$
+
+Quindi $x = 3$. Ora trova l’altra: $y = 2 \cdot 3 - 1 = 5$. La soluzione è $x = 3$ e $y = 5$.
+
+### Riduzione
+
+{/* verifica: 2 */}
+
+$$
+\begin{cases} 3x + 2y = 16 \\ 5x + 3y = 25 \end{cases}
+$$
+
+Moltiplica la prima per $3$ e la seconda per $2$: così in entrambe compare $6y$.
+
+$$
+\begin{cases} 9x + 6y = 48 \\ 10x + 6y = 50 \end{cases}
+$$
+
+Sottrai la prima dalla seconda: la $y$ sparisce e resta $x = 2$. Mettilo nella prima equazione: $6 + 2y = 16$, quindi $y = 5$.
+
+### Quante soluzioni?
+
+Confronta i coefficienti. Se la seconda equazione è la prima moltiplicata per un numero, dice la stessa cosa: le soluzioni sono infinite. Se è moltiplicata solo a sinistra dell’uguale, si contraddicono: nessuna soluzione.
+
+## Errori tipici
+
+- **Fermarsi alla prima incognita.** La soluzione è una coppia: manca ancora l’altra lettera.
+- **Dimenticare la parentesi quando si sostituisce.** Con un numero davanti, come in $4y$, tutta l’espressione va moltiplicata per $4$.
+- **Moltiplicare solo il primo membro.** Quando moltiplichi un’equazione, moltiplica anche il numero dopo l’uguale.
+- **Scambiare $x$ e $y$ nella risposta.** Prima $x$, poi $y$.
+- **Controllare una sola equazione.** La coppia deve funzionare in tutte e due.

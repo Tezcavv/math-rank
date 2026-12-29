@@ -1,0 +1,14 @@
+{
+  "risolvi": "Risolvi la disequazione. $$ {{e}} $$",
+  "radici": "Trova quando il primo membro vale zero: ${{zeri}}$, cioè per $x = {{x1}}$ e $x = {{x2}}$.",
+  "cambia": "Conviene avere $x^2$ positivo: cambia tutti i segni **e il verso**. Diventa ${{e}}$.",
+  "interni": "Il coefficiente di $x^2$ è positivo: la parabola è rivolta verso l’alto e sta **sotto** lo zero tra i due valori.\n\n${{valore}}$",
+  "esterni": "Il coefficiente di $x^2$ è positivo: la parabola è rivolta verso l’alto e sta **sopra** lo zero all’esterno dei due valori.\n\n${{valore}}$",
+  "sempre": "Per quali valori di $x$ è vera? $$ {{e}} $$",
+  "tutti": "Per tutti i valori reali",
+  "nessuno": "Per nessun valore",
+  "uno": "Per un solo valore",
+  "tranne": "Per tutti i valori tranne uno",
+  "delta": "Il discriminante è ${{d}}$, negativo: il primo membro non vale mai zero. Il coefficiente di $x^2$ è positivo, quindi il primo membro è **sempre positivo**.",
+  "quadrato": "Il primo membro è un quadrato: ${{q}}$. Un quadrato è sempre maggiore di zero, tranne quando vale zero, cioè per $x = {{x}}$."
+}

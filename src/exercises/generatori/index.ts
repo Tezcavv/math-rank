@@ -5,6 +5,14 @@ import { GENERATORI_A03 } from './A03';
 import { GENERATORI_A04 } from './A04';
 import { GENERATORI_A05 } from './A05';
 import { GENERATORI_A06 } from './A06';
+import { GENERATORI_A07 } from './A07';
+import { GENERATORI_A08 } from './A08';
+import { GENERATORI_A09 } from './A09';
+import { GENERATORI_A10 } from './A10';
+import { GENERATORI_A11 } from './A11';
+import { GENERATORI_A12 } from './A12';
+import { GENERATORI_A13 } from './A13';
+import { GENERATORI_A14 } from './A14';
 import { GENERATORI_N01 } from './N01';
 import { GENERATORI_N02 } from './N02';
 import { GENERATORI_N03 } from './N03';
@@ -24,6 +32,20 @@ import { GENERATORI_N16 } from './N16';
 import { GENERATORI_N17 } from './N17';
 
 export const GENERATORI: readonly Generatore[] = [
+  ...GENERATORI_A01,
+  ...GENERATORI_A02,
+  ...GENERATORI_A03,
+  ...GENERATORI_A04,
+  ...GENERATORI_A05,
+  ...GENERATORI_A06,
+  ...GENERATORI_A07,
+  ...GENERATORI_A08,
+  ...GENERATORI_A09,
+  ...GENERATORI_A10,
+  ...GENERATORI_A11,
+  ...GENERATORI_A12,
+  ...GENERATORI_A13,
+  ...GENERATORI_A14,
   ...GENERATORI_N01,
   ...GENERATORI_N02,
   ...GENERATORI_N03,
@@ -41,10 +63,4 @@ export const GENERATORI: readonly Generatore[] = [
   ...GENERATORI_N15,
   ...GENERATORI_N16,
   ...GENERATORI_N17,
-  ...GENERATORI_A01,
-  ...GENERATORI_A02,
-  ...GENERATORI_A03,
-  ...GENERATORI_A04,
-  ...GENERATORI_A05,
-  ...GENERATORI_A06,
 ];

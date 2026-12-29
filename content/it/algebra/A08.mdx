@@ -1,0 +1,60 @@
+## L’idea
+
+Scomporre un polinomio vuol dire scriverlo come **prodotto**. È il contrario di sviluppare. Serve a semplificare frazioni e a risolvere equazioni, perché un prodotto è zero solo se uno dei fattori è zero.
+
+Segui sempre lo stesso ordine:
+
+1. **Raccogli** quello che tutti i termini hanno in comune.
+2. Conta i termini che restano nella parentesi:
+   - **due**: è una differenza di quadrati?
+   - **tre**: è il quadrato di un binomio? Altrimenti cerca due numeri con la somma e il prodotto giusti.
+3. Controlla se qualche fattore si scompone **ancora**.
+
+Per verificare, moltiplica: devi ritrovare il polinomio di partenza.
+
+## Esempi svolti
+
+### Raccogliere
+
+$6$ e $9$ hanno in comune $3$; $x^3$ e $x^2$ hanno in comune $x^2$.
+
+$$
+6x^3 - 9x^2 = 3x^2(2x - 3)
+$$
+
+### Differenza di quadrati
+
+$$
+4x^2 - 25 = (2x)^2 - 5^2 = (2x + 5)(2x - 5)
+$$
+
+### Quadrato di un binomio
+
+$x^2$ e $36$ sono quadrati, e $12x$ è il doppio prodotto di $x$ e $6$.
+
+$$
+x^2 + 12x + 36 = (x + 6)^2
+$$
+
+### Somma e prodotto
+
+Per $x^2 + 2x - 15$ servono due numeri con somma $2$ e prodotto $-15$. Il prodotto è negativo, quindi hanno segni diversi: sono $5$ e $-3$.
+
+$$
+x^2 + 2x - 15 = (x + 5)(x - 3)
+$$
+
+### Scomporre fino in fondo
+
+$$
+2x^3 - 8x = 2x(x^2 - 4) = 2x(x + 2)(x - 2)
+$$
+
+Dopo il raccoglimento è comparsa una differenza di quadrati.
+
+## Errori tipici
+
+- **Fermarsi troppo presto.** $2x(x^2 - 4)$ non è finito.
+- **Scomporre una somma di quadrati.** $x^2 + 4$ non si scompone con i numeri reali. Solo la **differenza** di quadrati si scompone.
+- **Dimenticare un $1$.** Raccogliendo $x$ da $x^2 + x$ resta $x(x + 1)$, non $x(x)$.
+- **Invertire i segni.** Se somma e prodotto sono $-5$ e $6$, i due numeri sono $-2$ e $-3$, entrambi negativi.

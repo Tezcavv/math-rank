@@ -1,0 +1,10 @@
+{
+  "risolvi": "Risolvi la disequazione. $$ {{e}} $$",
+  "sposta.sol": "Porta il numero a destra cambiando segno: ${{p1}}$.",
+  "raccogli.sol": "Porta le $x$ a sinistra e i numeri a destra: ${{p1}}$.",
+  "parentesi.sol": "Togli le parentesi: ${{p1}}$.",
+  "positivo.sol": "Dividi per ${{a}}$, che è positivo: il verso resta uguale.\n\n${{valore}}$",
+  "negativo.sol": "Dividi per ${{a}}$, che è **negativo**: il verso si inverte.\n\n${{valore}}$",
+  "doppia": "Trova i valori di $x$ che rispettano entrambe le condizioni. $$ {{e}} $$",
+  "doppia.sol": "Lavora sui tre membri insieme. Togli ${{b}}$ da tutti: ${{p1}}$.\n\nDividi tutto per ${{a}}$: ${{valore}}$"
+}

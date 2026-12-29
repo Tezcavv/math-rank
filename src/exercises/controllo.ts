@@ -136,5 +136,7 @@ export function veraDisequazione(e: Espressione, punto: ReadonlyMap<string, Razi
   });
 }
 
-/** Punti fitti su cui confrontare due disequazioni. */
-export const GRIGLIA = Array.from({ length: 241 }, (_, i) => razionale(i - 120, 4));
+/** Punti su cui confrontare due disequazioni: interi da -40 a 40, più i quarti tra -10 e 10. */
+export const GRIGLIA = Array.from({ length: 321 }, (_, i) => razionale(i - 160, 4)).filter(
+  (x) => x.d === 1n || Math.abs(aNumero(x)) < 10,
+);

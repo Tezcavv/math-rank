@@ -1,0 +1,11 @@
+{
+  "semplifica": "Semplifica la frazione algebrica. $$ {{e}} $$",
+  "semplifica.sol": "Scomponi sopra e sotto, poi semplifica il fattore comune ${{comune}}$ (che deve essere diverso da zero).\n\n${{passaggi}}$",
+  "somma": "Calcola e scrivi il risultato come una sola frazione. $$ {{e}} $$",
+  "somma.sol": "Il denominatore comune è ${{d}}$. Moltiplica ogni numeratore per il fattore che manca.\n\n${{passaggi}}$",
+  "risolvi": "Risolvi l’equazione. $$ {{e}} $$",
+  "base.sol": "Condizione: il denominatore non può essere zero, quindi $x \\ne {{vietato}}$.\n\nMoltiplica entrambi i membri per ${{d}}$: ${{p1}}$.\n\nTogli la parentesi e risolvi: ${{p2}}$, quindi $x = {{valore}}$. La condizione è rispettata.",
+  "due.sol": "Condizioni: $x \\ne {{v1}}$ e $x \\ne {{v2}}$.\n\nMoltiplica in croce: ${{p1}}$.\n\nTogli le parentesi: ${{p2}}$.\n\nPorta le $x$ da una parte: ${{p3}}$, quindi $x = {{valore}}$. Rispetta le condizioni.",
+  "scarta": "Risolvi l’equazione. Attenzione alle condizioni di esistenza. $$ {{e}} $$",
+  "scarta.sol": "Condizione: $x \\ne {{a}}$.\n\nI denominatori sono uguali: basta che siano uguali i numeratori, ${{p1}}$.\n\nPorta tutto a sinistra e scomponi: ${{p2}}$.\n\nSi trovano ${{a}}$ e ${{b}}$, ma ${{a}}$ annulla il denominatore e va scartato. Resta $x = {{b}}$."
+}

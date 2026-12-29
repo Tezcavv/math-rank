@@ -1,0 +1,8 @@
+{
+  "scomponi": "Scomponi in fattori il più possibile. $$ {{e}} $$",
+  "raccogli.sol": "Tutti i termini contengono ${{fattore}}$: raccoglilo davanti alla parentesi.\n\n${{passaggi}}$",
+  "differenza.sol": "È una differenza di quadrati: ${{p1}}$ e ${{p2}}$. Diventa somma per differenza.\n\n${{passaggi}}$",
+  "quadrato.sol": "Il primo e l’ultimo termine sono quadrati: ${{p1}}$ e ${{p2}}$. Quello centrale è il doppio prodotto: ${{p3}}$. È il quadrato di un binomio.\n\n${{passaggi}}$",
+  "trinomio.sol": "Cerca due numeri con somma ${{s}}$ e prodotto ${{p}}$: sono ${{a}}$ e ${{b}}$.\n\n${{passaggi}}$",
+  "totale.sol": "Prima raccogli ${{fattore}}$. Poi guarda se la parentesi si scompone ancora.\n\n${{passaggi}}$"
+}
