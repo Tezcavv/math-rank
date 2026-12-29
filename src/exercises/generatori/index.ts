@@ -1,5 +1,10 @@
 import type { Generatore } from '../tipi';
+import { GENERATORI_A01 } from './A01';
+import { GENERATORI_A02 } from './A02';
+import { GENERATORI_A03 } from './A03';
+import { GENERATORI_A04 } from './A04';
 import { GENERATORI_A05 } from './A05';
+import { GENERATORI_A06 } from './A06';
 import { GENERATORI_N01 } from './N01';
 import { GENERATORI_N02 } from './N02';
 import { GENERATORI_N03 } from './N03';
@@ -26,5 +31,10 @@ export const GENERATORI: readonly Generatore[] = [
   ...GENERATORI_N10,
   ...GENERATORI_N11,
   ...GENERATORI_N12,
+  ...GENERATORI_A01,
+  ...GENERATORI_A02,
+  ...GENERATORI_A03,
+  ...GENERATORI_A04,
   ...GENERATORI_A05,
+  ...GENERATORI_A06,
 ];

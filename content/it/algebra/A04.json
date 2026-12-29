@@ -1,0 +1,9 @@
+{
+  "semplifica": "Semplifica, sommando i termini simili. $$ {{e}} $$",
+  "simili.sol": "Sono simili i termini con le stesse lettere. Somma i coefficienti di ogni gruppo: per $x$ fa ${{cx}}$, per $y$ fa ${{cy}}$.\n\n${{passaggi}}$",
+  "moltiplica": "Calcola il prodotto. $$ {{e}} $$",
+  "monomi.sol": "Moltiplica i numeri tra loro. Per ogni lettera somma gli esponenti.\n\n${{passaggi}}$",
+  "togliParentesi": "Togli le parentesi e semplifica. $$ {{e}} $$",
+  "sottrazione.sol": "Il più davanti alla parentesi non cambia niente. Il meno cambia **tutti** i segni che ci sono dentro.\n\n${{passaggi}}$",
+  "distributiva.sol": "Il monomio davanti alla parentesi moltiplica ogni termine. Poi somma i termini simili.\n\n${{passaggi}}$"
+}

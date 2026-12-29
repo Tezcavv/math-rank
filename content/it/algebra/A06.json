@@ -1,0 +1,16 @@
+{
+  "numero.piu": "Il {{volte}} di un numero, aumentato di ${{b}}$, fa ${{c}}$. Qual è il numero?",
+  "numero.meno": "Il {{volte}} di un numero, diminuito di ${{b}}$, fa ${{c}}$. Qual è il numero?",
+  "doppio": "doppio",
+  "triplo": "triplo",
+  "quadruplo": "quadruplo",
+  "numero.sol": "Chiama $x$ il numero e traduci la frase: ${{eq}}$.\n\nPorta ${{b}}$ dall’altra parte: ${{a}}x = {{m}}$.\n\nDividi: $x = {{valore}}$.",
+  "consecutivi": "La somma di tre numeri interi consecutivi è ${{s}}$. Qual è il **più grande**?",
+  "consecutivi.sol": "Chiama $x$ il più piccolo. Gli altri sono $x + 1$ e $x + 2$.\n\n$x + (x + 1) + (x + 2) = {{s}}$\n\n$3x + 3 = {{s}}$, quindi $3x = {{m}}$ e $x = {{x}}$.\n\nIl più grande è ${{x}} + 2 = {{valore}}$.",
+  "eta": "Un genitore ha ${{p}}$ anni e sua figlia ne ha ${{f}}$. Tra quanti anni l’età del genitore sarà ${{k}}$ volte quella della figlia?",
+  "eta.sol": "Chiama $x$ gli anni che devono passare. Entrambe le età aumentano di $x$.\n\n${{p}} + x = {{k}}({{f}} + x)$\n\nTogli la parentesi: ${{p}} + x = {{kf}} + {{k}}x$.\n\nPorta le $x$ da una parte: ${{d}} = {{c}}$.\n\nQuindi $x = {{valore}}$.",
+  "rettangolo": "Un rettangolo ha il perimetro di ${{p}}$ cm. La base è più lunga dell’altezza di ${{d}}$ cm. Quanti cm² misura l’**area**?",
+  "rettangolo.sol": "Chiama $x$ l’altezza. La base è $x + {{d}}$.\n\n$2(x + x + {{d}}) = {{p}}$\n\n$4x + {{dd}} = {{p}}$, quindi $4x = {{m}}$ e $x = {{x}}$.\n\nLa base è ${{x}} + {{d}} = {{b}}$. L’area è ${{b}} \\cdot {{x}} = {{valore}}$.",
+  "biglietti": "Al cinema il biglietto intero costa ${{a}}$ € e il ridotto ${{r}}$ €. Sono entrate ${{n}}$ persone e l’incasso è ${{tot}}$ €. Quanti biglietti **interi** sono stati venduti?",
+  "biglietti.sol": "Chiama $x$ i biglietti interi. I ridotti sono ${{n}} - x$.\n\n${{a}}x + {{r}}({{n}} - x) = {{tot}}$\n\nTogli la parentesi: ${{a}}x + {{rn}} - {{r}}x = {{tot}}$.\n\nSomma i termini simili: ${{d}} = {{m}}$.\n\nQuindi $x = {{valore}}$."
+}

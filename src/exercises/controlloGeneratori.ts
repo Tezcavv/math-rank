@@ -19,6 +19,9 @@ import { valuta } from './verifica/valuta';
 
 const VARIANTI = 300;
 
+/** Traduzioni dal testo: non hanno uguaglianze da ricalcolare e hanno una prova dedicata in algebraSilver.test.ts. */
+const SENZA_CALCOLI = new Set(['A02-frase', 'A02-contesto']);
+
 /** Prove comuni a tutti i generatori di un argomento. Le chiamano i file di test, uno per gruppo di argomenti. */
 export function provaArgomento(id: string) {
   const generatori = GENERATORI.filter(({ argomento }) => argomento === id);
@@ -47,7 +50,7 @@ export function provaArgomento(id: string) {
         verificate += controllaUguaglianze(esercizio.soluzione, soluzioni(esercizio)).verificate;
       }
       // Le formule che il lettore non capisce si saltano: qui si controlla che non siano tutte.
-      if (generatore.adattoAllaSerie) expect(verificate).toBeGreaterThanOrEqual(VARIANTI);
+      if (generatore.adattoAllaSerie && !SENZA_CALCOLI.has(idGeneratore)) expect(verificate).toBeGreaterThanOrEqual(VARIANTI);
       if (generatore.adattoAllaSerie) expect(esercizi.some(({ risposta }) => risposta.modo === 'scelta')).toBe(false);
     });
   });

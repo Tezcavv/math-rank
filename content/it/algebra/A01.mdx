@@ -1,0 +1,70 @@
+## L’idea
+
+Una **sequenza** è una fila di numeri che segue una regola. Trovare la regola vuol dire capire **come si passa da un numero al successivo**.
+
+Le regole più comuni sono due:
+
+- si **aggiunge** (o si toglie) sempre lo stesso numero: $5, 8, 11, 14$;
+- si **moltiplica** sempre per lo stesso numero: $3, 6, 12, 24$.
+
+Per capire quale delle due è, guarda le differenze tra vicini. Se sono tutte uguali, si aggiunge. Se crescono in fretta, prova a dividere un numero per quello prima.
+
+A volte invece manca un numero dentro un calcolo. Lo chiamiamo $x$ e lo troviamo tornando indietro. È il primo passo verso le equazioni.
+
+## Esempi svolti
+
+### Aggiungere sempre lo stesso numero
+
+$4, 11, 18, 25$ e poi?
+
+Le differenze sono $11 - 4 = 7$ e $18 - 11 = 7$. Il prossimo numero è:
+
+$$
+25 + 7 = 32
+$$
+
+### Moltiplicare sempre per lo stesso numero
+
+$2, 6, 18$ e poi?
+
+Le divisioni danno $6 : 2 = 3$ e $18 : 6 = 3$.
+
+$$
+18 \cdot 3 = 54
+$$
+
+### Trovare un numero lontano
+
+La sequenza $4, 11, 18, ...$ aumenta di $7$. Qual è il 20º numero?
+
+Non serve scriverli tutti. Dal primo al ventesimo ci sono $20 - 1 = 19$ passi, ognuno da $7$.
+
+$$
+4 + 19 \cdot 7 = 4 + 133 = 137
+$$
+
+### Il numero mancante
+
+{/* verifica: 6 */}
+
+$$
+x \cdot 3 + 5 = 23
+$$
+
+Torna indietro, partendo dall’ultima operazione. Prima di aggiungere $5$ c’era:
+
+$$
+23 - 5 = 18
+$$
+
+Prima di moltiplicare per $3$ c’era:
+
+$$
+x = 18 : 3 = 6
+$$
+
+## Errori tipici
+
+- **Guardare solo i primi due numeri.** Da $2$ a $4$ si può aggiungere $2$ oppure raddoppiare: controlla la regola anche sui numeri dopo.
+- **Contare un passo in più.** Per arrivare al 20º numero i passi sono $19$, perché il primo c’è già.
+- **Tornare indietro nell’ordine sbagliato.** Si annulla per prima l’**ultima** operazione, come quando ci si toglie prima le scarpe e poi i calzini.

@@ -1,0 +1,22 @@
+{
+  "chiedi": "Traduci in un’espressione con la lettera $n$.\n\n{{frase}}",
+  "poiSomma": "Prendi un numero $n$, moltiplicalo per ${{a}}$ e poi aggiungi ${{b}}$.",
+  "poiTogli": "Prendi un numero $n$, moltiplicalo per ${{a}}$ e poi togli ${{b}}$.",
+  "sommaPrima": "Prendi un numero $n$, aggiungi ${{b}}$ e poi moltiplica **tutto** per ${{a}}$.",
+  "dividi": "Prendi un numero $n$, dividilo per ${{a}}$ e poi aggiungi ${{b}}$.",
+  "ordine.sol": "Scrivi le operazioni nell’ordine in cui vengono dette: {{passo}}. Il risultato è ${{valore}}$.",
+  "passo.poi": "prima ${{primo}}$, poi il resto",
+  "passo.parentesi": "prima ${{primo}}$; per moltiplicare tutto serve la parentesi",
+  "taxi": "Un taxi costa ${{b}}$ € fissi più ${{a}}$ € per ogni chilometro. Scrivi il costo in euro di una corsa di $k$ chilometri.",
+  "palestra": "Una palestra chiede ${{b}}$ € di iscrizione più ${{a}}$ € al mese. Scrivi quanto si spende in euro in $k$ mesi.",
+  "buono": "Compri $k$ magliette da ${{a}}$ € l’una e usi un buono da ${{b}}$ €. Scrivi quanto spendi in euro.",
+  "contesto.sol": "La parte che dipende da $k$ è ${{a}}k$. La parte fissa è ${{b}}$: va {{verbo}}.\n\n${{valore}}$",
+  "aggiunta": "aggiunta",
+  "tolta": "tolta",
+  "rettangolo": "Un rettangolo ha un lato lungo $x$ cm. L’altro lato è {{frase}}. Scrivi il perimetro in centimetri.",
+  "piuLungo": "più lungo di ${{b}}$ cm",
+  "volteLungo": "lungo ${{a}}$ volte il primo",
+  "rettangolo.sol": "L’altro lato è ${{lato}}$.\n\nIl perimetro è il doppio della somma dei lati: $2(x + {{lato}}) = {{valore}}$.",
+  "eta": "Anna ha $n$ anni. Bruno ha ${{a}}$ volte l’età di Anna. Scrivi la somma delle loro età tra ${{b}}$ anni.",
+  "eta.sol": "Oggi la somma è $n + {{a}}n = {{s}}n$.\n\nTra ${{b}}$ anni **ognuno** avrà ${{b}}$ anni in più: in tutto $2 \\cdot {{b}} = {{d}}$.\n\nLa somma sarà ${{s}}n + {{d}}$."
+}

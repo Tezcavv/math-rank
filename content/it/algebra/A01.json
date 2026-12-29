@@ -1,0 +1,16 @@
+{
+  "somma": "Ogni numero si ottiene dal precedente sommando o togliendo sempre lo stesso valore. Quale numero viene dopo? ${{lista}} ;\\; \\ldots$",
+  "somma.sol": "Guarda la differenza tra due numeri vicini: ${{b}} - {{a}} = {{d}}$ e ${{c}} - {{b}} = {{d}}$.\n\nIl prossimo è ${{ultimo}} {{passo}} = {{valore}}$.",
+  "sommaCala.sol": "I numeri diminuiscono sempre di ${{d}}$: ${{a}} - {{b}} = {{d}}$ e ${{b}} - {{c}} = {{d}}$.\n\nIl prossimo è ${{ultimo}} {{passo}} = {{valore}}$.",
+  "prodotto": "Ogni numero si ottiene dal precedente moltiplicando sempre per lo stesso valore. Quale numero viene dopo? ${{lista}} ;\\; \\ldots$",
+  "prodotto.sol": "Dividi un numero per quello prima: ${{b}} : {{a}} = {{r}}$.\n\nSi moltiplica sempre per ${{r}}$. Il prossimo è ${{ultimo}} \\cdot {{r}} = {{valore}}$.",
+  "manca": "Quale numero va al posto di $x$? $$ {{e}} $$",
+  "manca.sol": "Torna indietro, annullando un’operazione alla volta.\n\nPrima di {{ultima}} c’era ${{passo1}} = {{m}}$.\n\nPrima di {{prima}} c’era $x = {{passo2}} = {{valore}}$.",
+  "aggiungere": "aggiungere ${{n}}$",
+  "togliere": "togliere ${{n}}$",
+  "moltiplicare": "moltiplicare per ${{n}}$",
+  "crescente": "Le differenze tra un numero e il successivo aumentano sempre della stessa quantità. Quale numero viene dopo? ${{lista}} ;\\; \\ldots$",
+  "crescente.sol": "Le differenze sono ${{d1}}$, ${{d2}}$, ${{d3}}$: aumentano ogni volta di ${{k}}$.\n\nLa prossima differenza è ${{d3}} + {{k}} = {{d4}}$, quindi il numero è ${{ultimo}} + {{d4}} = {{valore}}$.",
+  "ennesimo": "Una sequenza comincia così: ${{lista}} ;\\; \\ldots$ e prosegue aggiungendo sempre lo stesso valore. Qual è il **{{n}}º** numero?",
+  "ennesimo.sol": "Si aggiunge ogni volta ${{d}}$. Per arrivare al {{n}}º numero partendo dal primo servono ${{n}} - 1 = {{p}}$ passi.\n\n${{a}} + {{p}} \\cdot {{d}} = {{a}} + {{pd}} = {{valore}}$"
+}

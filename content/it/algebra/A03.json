@@ -1,0 +1,9 @@
+{
+  "una": "Calcola il valore dell’espressione per ${{ax}}$. $$ {{e}} $$",
+  "due": "Calcola il valore dell’espressione per ${{ax}}$ e ${{ay}}$. $$ {{e}} $$",
+  "sol": "Metti i numeri al posto delle lettere. Ricorda che tra un numero e una lettera c’è una moltiplicazione.\n\n${{passaggi}}$",
+  "potenze.sol": "Metti i numeri al posto delle lettere. Prima le potenze, poi le moltiplicazioni, infine le somme.\n\n${{passaggi}}$",
+  "trapezio": "L’area di un trapezio è $\\frac{(B + b) \\cdot h}{2}$. Calcolala con $B = {{g}}$, $b = {{p}}$ e $h = {{h}}$.",
+  "velocita": "La distanza percorsa partendo da fermi è $\\frac{a \\cdot t^2}{2}$. Calcolala con $a = {{a}}$ e $t = {{s}}$.",
+  "formula.sol": "Sostituisci ogni lettera con il suo numero, poi calcola.\n\n${{passaggi}}$"
+}
