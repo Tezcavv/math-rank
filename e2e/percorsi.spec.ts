@@ -1,5 +1,6 @@
 import { expect, test, type Page } from '@playwright/test';
-import { importa, leggiProgressi, progressiCon, rispondi, scrivi } from './aiuti';
+import { runnerImport } from 'vite';
+import { domandaAperta, importa, leggiProgressi, progressiCon, rispondi, scrivi } from './aiuti';
 
 test.beforeEach(({ page }) => {
   // Qualsiasi errore JavaScript fa fallire il test.
@@ -47,10 +48,10 @@ test('test iniziale: si interrompe, riprende e assegna il rank; poi la classific
     await expect(page.getByText(`Domanda ${i + 1}, in totale`)).toBeVisible();
     // Dopo due domande si ricarica: il test riprende dalla stessa domanda.
     if (i === 2) {
-      const prima = (await leggiProgressi(page))!.materie.algebra.domanda!.esercizio;
+      const { id } = await domandaAperta(page, 'algebra');
       await page.reload();
       await expect(page.getByText('Domanda 3, in totale')).toBeVisible();
-      expect((await leggiProgressi(page))!.materie.algebra.domanda!.esercizio).toBe(prima);
+      expect((await domandaAperta(page, 'algebra')).id).toBe(id);
     }
     await rispondi(page, 'algebra', i % 2 === 0);
   }
@@ -180,6 +181,20 @@ test('si può rispondere solo con la tastiera', async ({ page }) => {
   await expect(page.getByRole('heading', { name: 'Non è corretta' })).toBeFocused();
   await page.keyboard.press('Tab');
   await expect(page.getByRole('button', { name: 'Un altro esercizio' })).toBeFocused();
+});
+
+test('Invio subito dopo l’ultima cifra valuta la risposta intera', async ({ page }) => {
+  await page.goto('./#/allenamento/N01');
+  const { module } = await runnerImport<typeof import('../src/exercises')>('./src/exercises/index.ts');
+  const id = await page.locator('[data-esercizio]').getAttribute('data-esercizio');
+  const { risposta } = module.esercizioDaId(id!);
+  // Tutti i tasti nello stesso istante: MathLive segnala le modifiche solo dopo, quando Invio è già arrivato.
+  await page.locator('math-field').evaluate((campo, cifre) => {
+    const interno = campo.shadowRoot!.querySelector('[part=keyboard-sink]')!;
+    for (const data of cifre) interno.dispatchEvent(new InputEvent('input', { data, inputType: 'insertText' }));
+    interno.dispatchEvent(new KeyboardEvent('keydown', { key: 'Enter', code: 'Enter', bubbles: true, composed: true }));
+  }, (risposta as { valore: string }).valore);
+  await expect(corretta(page)).toBeVisible();
 });
 
 test('dopo la prima visita funziona senza rete', async ({ page, context }) => {

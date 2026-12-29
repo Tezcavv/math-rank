@@ -41,8 +41,9 @@ export function RiquadroDomanda({ esercizio, onEsito, dopo = 'soluzione', riepil
     onEsito(nuovo);
   }
 
-  function conferma() {
-    const risultato = verifica(esercizio.risposta, risposta);
+  function conferma(data: string) {
+    setRisposta(data);
+    const risultato = verifica(esercizio.risposta, data);
     if (risultato.esito === 'non-interpretabile') {
       setAvviso(t(`risposta.motivo.${risultato.motivo}`));
     } else if (risultato.esito === 'forma-sbagliata' && !formaGiaSegnalata) {
@@ -54,12 +55,14 @@ export function RiquadroDomanda({ esercizio, onEsito, dopo = 'soluzione', riepil
   }
 
   function cambiaRisposta(nuova: string) {
+    // Una segnalazione in ritardo dello stesso testo non deve cancellare l'avviso appena mostrato.
+    if (nuova === risposta) return;
     setRisposta(nuova);
     setAvviso(null);
   }
 
   return (
-    <section className="rounded-riquadro border border-bordo bg-superficie p-4 sm:p-6">
+    <section data-esercizio={esercizio.id} className="rounded-riquadro border border-bordo bg-superficie p-4 sm:p-6">
       <div className="text-lg">
         <TestoConFormule testo={esercizio.testo} />
       </div>
@@ -75,7 +78,7 @@ export function RiquadroDomanda({ esercizio, onEsito, dopo = 'soluzione', riepil
             {avviso}
           </p>
           <div className="flex flex-wrap gap-3">
-            <Pulsante onClick={conferma} className="grow sm:grow-0">
+            <Pulsante onClick={() => conferma(risposta)} className="grow sm:grow-0">
               {t('risposta.conferma')}
             </Pulsante>
             <Pulsante aspetto="secondario" onClick={() => concludi('non-lo-so')} className="grow sm:grow-0">

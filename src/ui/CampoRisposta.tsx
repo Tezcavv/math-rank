@@ -37,7 +37,8 @@ function lettere(attesa: RispostaAttesa): string[] {
 type Props = {
   attesa: RispostaAttesa;
   onCambia: (latex: string) => void;
-  onInvio: () => void;
+  /** Riceve il contenuto attuale: onCambia arriva un attimo dopo il tasto e potrebbe essere ancora indietro. */
+  onInvio: (latex: string) => void;
 };
 
 /** Campo per scrivere formule. MathLive è un componente web, non React: si collega con un ref. */
@@ -73,7 +74,7 @@ export function CampoRisposta({ attesa, onCambia, onInvio }: Props) {
       onKeyDown={(evento) => {
         if (evento.key !== 'Enter') return;
         evento.preventDefault();
-        onInvio();
+        onInvio(evento.currentTarget.value);
       }}
     />
   );

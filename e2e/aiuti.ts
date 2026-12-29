@@ -1,4 +1,4 @@
-import type { Page } from '@playwright/test';
+import { expect, type Page } from '@playwright/test';
 import { runnerImport } from 'vite';
 import type { Esercizio } from '../src/exercises';
 import type { Progressi } from '../src/domain/progressi';
@@ -25,17 +25,14 @@ export function leggiProgressi(page: Page): Promise<Progressi | null> {
   );
 }
 
-/** La domanda aperta di una materia, ricreata dal suo identificativo. */
+/** La domanda mostrata, già salvata e ricreata dal suo identificativo. */
 export async function domandaAperta(page: Page, materia: 'numeri' | 'algebra'): Promise<Esercizio> {
   await page.getByRole('button', { name: 'Conferma' }).waitFor();
+  const id = (await page.locator('[data-esercizio]').getAttribute('data-esercizio'))!;
+  // Il salvataggio finisce un attimo dopo che la domanda è comparsa: qui si aspetta che sia concluso.
+  await expect.poll(async () => (await leggiProgressi(page))?.materie[materia].domanda?.esercizio).toBe(id);
   const { module } = await esercizi;
-  // Il salvataggio finisce un attimo dopo che la domanda è comparsa.
-  for (let i = 0; i < 40; i++) {
-    const id = (await leggiProgressi(page))?.materie[materia].domanda?.esercizio;
-    if (id) return module.esercizioDaId(id);
-    await page.waitForTimeout(50);
-  }
-  throw new Error('Nessuna domanda salvata');
+  return module.esercizioDaId(id);
 }
 
 export async function scrivi(page: Page, tasti: string) {
