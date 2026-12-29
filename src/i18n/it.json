@@ -98,6 +98,8 @@
   "salvataggio.fallito": "Non riesco a salvare i progressi su questo dispositivo. Puoi giocare, ma esporta i dati prima di chiudere la pagina.",
   "salvataggio.altraScheda.titolo": "L’app è aperta in un’altra scheda",
   "salvataggio.altraScheda.testo": "Hai continuato in un’altra scheda. Ricarica questa pagina per riprendere dai progressi più recenti.",
+  "errore.titolo": "Questa pagina non si è caricata",
+  "errore.testo": "Controlla la connessione e ricarica. I tuoi progressi sono salvi su questo dispositivo.",
   "salvataggio.ricarica": "Ricarica",
   "salvataggio.illeggibile.titolo": "Non riesco a leggere i progressi salvati",
   "salvataggio.illeggibile.formato": "I dati sembrano danneggiati. Non li ho modificati: scaricane una copia prima di fare altro.",

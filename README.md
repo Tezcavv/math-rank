@@ -18,6 +18,10 @@ Serve Node.js 24 o successivo. I comandi si lanciano nella cartella del progetto
 
 I tipi TypeScript spariscono durante il build: Vite **non** li controlla, quindi prima di una pull request lancia anche `npm run controlla`.
 
+## Uso senza rete
+
+Dopo la prima visita l'app funziona anche offline e si può installare. Se ne occupa un *service worker*, creato durante il build da [offline.ts](offline.ts): si prova con `npm run build` e `npm run preview`, non con `npm run dev`. Quando pubblichi una versione nuova, chi ha già l'app la riceve dopo aver chiuso tutte le sue schede.
+
 ## Pubblicazione
 
 Su GitHub, in Settings > Pages, scegli **GitHub Actions** come origine. Da quel momento ogni modifica su `main` viene pubblicata, solo se i test passano.

@@ -19,6 +19,7 @@ import { Pulsante, PulsanteLink } from '../../ui/Pulsante';
 import { nomeRank } from '../../ui/rank';
 import { RiquadroDomanda } from '../../ui/RiquadroDomanda';
 import { Stemma } from '../../ui/Stemma';
+import { TitoloConFocus } from '../../ui/TitoloConFocus';
 import { suonaDivisione } from '../animazioni/suoni';
 import { argomentiDi, titoloArgomento } from '../argomenti';
 import type { Aggiorna } from '../useProgressi';
@@ -96,6 +97,8 @@ export default function PaginaGioca({ materia, progressi, aggiorna }: Props) {
       });
     }
     setConclusa(null);
+    // Su telefono la soluzione può essere lunga: la schermata nuova si guarda dall'inizio.
+    scrollTo(0, 0);
   }
 
   if (serieFinita) {
@@ -222,7 +225,7 @@ function InizioTest({ materia, onInizia }: { materia: Materia; onInizia: () => v
 function RisultatoTest({ materia, stato, onContinua }: { materia: Materia; stato: StatoMateria; onContinua: () => void }) {
   return (
     <div className="text-center">
-      <h1 className="text-2xl font-bold">{t('test.risultato')}</h1>
+      <TitoloConFocus className="text-2xl font-bold">{t('test.risultato')}</TitoloConFocus>
       <Stemma divisione={stato.divisione} simbolo={SIMBOLI[materia]} className="appare mx-auto my-6 h-56" />
       <p role="status" className="font-titolo text-6xl">
         {nomeRank(stato.divisione)}
@@ -245,7 +248,9 @@ function InizioSerie({ materia, stato, onInizia }: { materia: Materia; stato: St
   return (
     <div className="text-center">
       <p className="text-tenue">{t(`materia.${materia}`)}</p>
-      <h1 className="font-titolo text-5xl">{t(giocabile ? 'serie.titolo' : 'serie.inArrivo.titolo')}</h1>
+      <TitoloConFocus className="font-titolo text-5xl">
+        {t(giocabile ? 'serie.titolo' : 'serie.inArrivo.titolo')}
+      </TitoloConFocus>
       <Stemma divisione={stato.divisione} simbolo={SIMBOLI[materia]} className="mx-auto my-6 h-44" />
       {giocabile ? (
         <>

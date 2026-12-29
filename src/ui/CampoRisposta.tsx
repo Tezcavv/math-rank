@@ -2,7 +2,7 @@ import { MathfieldElement, type VirtualKeyboardLayout } from 'mathlive';
 import 'mathlive/fonts.css';
 import { useEffect, useRef } from 'react';
 import { incognite, leggi } from '../exercises/verifica/espressione';
-import type { RispostaAttesa } from '../exercises/verifica';
+import { chiedeEsponente, type RispostaAttesa } from '../exercises/verifica';
 import { t } from '../i18n';
 
 // Font e suoni non si cercano in rete: i font arrivano dal CSS importato qui sopra.
@@ -53,6 +53,8 @@ export function CampoRisposta({ attesa, onCambia, onInvio }: Props) {
     const mostraCampo = () => {
       if (pannello.visible) elemento.scrollIntoView({ block: 'center' });
     };
+    // Di solito dopo una cifra il cursore esce dall'esponente: comodo per x²+3, ma impedirebbe di scrivere 2¹².
+    elemento.smartSuperscript = !chiedeEsponente(attesa);
     pannello.layouts = [tastiera(attesa)];
     pannello.addEventListener('geometrychange', mostraCampo);
     elemento.focus();

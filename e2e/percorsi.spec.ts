@@ -1,5 +1,5 @@
-import { expect, test } from '@playwright/test';
-import { rispondi, scrivi } from './aiuti';
+import { expect, test, type Page } from '@playwright/test';
+import { importa, leggiProgressi, progressiCon, rispondi, scrivi } from './aiuti';
 
 test.beforeEach(({ page }) => {
   // Qualsiasi errore JavaScript fa fallire il test.
@@ -8,91 +8,203 @@ test.beforeEach(({ page }) => {
   });
 });
 
-test('dalla home alla lezione, fino alla mini-verifica', async ({ page }) => {
+const corretta = (page: Page) => page.getByRole('heading', { name: 'Corretta', exact: true });
+
+test('dalla home alla mappa, alla lezione e alla mini-verifica', async ({ page }) => {
   await page.goto('./');
-  await page.getByRole('link', { name: 'Lezione' }).click();
+  await page.getByRole('link', { name: 'Argomenti' }).first().click();
+  await expect(page.getByRole('heading', { level: 3 })).toHaveCount(17);
+  await page.getByRole('link', { name: 'Lezione: Percentuali' }).click();
   await expect(page.getByRole('heading', { name: 'Errori tipici' })).toBeVisible();
   await page.getByRole('button', { name: 'Mini-verifica' }).click();
-  for (const corretta of [true, true, false]) {
-    await rispondi(page, corretta);
-    await expect(page.getByRole('heading', { name: corretta ? 'Corretta' : 'Non è corretta', exact: true })).toBeFocused();
+  for (let i = 0; i < 3; i++) {
+    await page.getByRole('button', { name: 'Non lo so' }).click();
+    await expect(page.getByRole('heading', { name: 'Ecco come si fa' })).toBeFocused();
     await page.getByRole('button', { name: 'Avanti' }).click();
   }
-  await expect(page.getByText('Risposte corrette: 2 su 3.')).toBeVisible();
+  await expect(page.getByText('Risposte corrette: 0 su 3.')).toBeVisible();
 });
 
-test('allenamento: risposte dubbie senza errore, tutte le difficoltà', async ({ page }) => {
-  await page.goto('./#/allenamento/A05');
+test('allenamento: una risposta dubbia non è un errore', async ({ page }) => {
+  await page.goto('./#/allenamento/N01');
   await page.getByRole('button', { name: 'Conferma' }).click();
   await expect(page.getByText('Scrivi una risposta prima di confermare.')).toBeVisible();
   await scrivi(page, '1.000');
   await page.getByRole('button', { name: 'Conferma' }).click();
   await expect(page.getByText('Il punto si può leggere in due modi')).toBeVisible();
-  await rispondi(page, true);
-  await expect(page.getByRole('heading', { name: 'Corretta', exact: true })).toBeVisible();
   for (const difficolta of ['Media', 'Difficile']) {
     await page.getByRole('button', { name: difficolta }).click();
-    for (let i = 0; i < 2; i++) {
-      await rispondi(page, true);
-      await expect(page.getByRole('heading', { name: 'Corretta', exact: true })).toBeVisible();
-      await page.getByRole('button', { name: 'Un altro esercizio' }).click();
-    }
+    await page.getByRole('button', { name: 'Non lo so' }).click();
+    await expect(page.getByRole('heading', { name: 'Soluzione' })).toBeVisible();
   }
 });
 
-test('classificata: la domanda resta aperta, l’errore toglie LP e porta alla lezione', async ({ page }) => {
-  await page.goto('./#/classificata');
-  const equazione = page.locator('.katex-display annotation');
-  const testo = await equazione.textContent();
-  await page.getByRole('link', { name: 'Tutti gli argomenti' }).click();
-  await page.getByRole('link', { name: 'Gioca classificata' }).click();
-  await expect(equazione).toHaveText(testo!);
+test('test iniziale: si interrompe, riprende e assegna il rank; poi la classificata', async ({ page }) => {
+  test.setTimeout(60_000);
+  await page.goto('./#/gioca/algebra');
+  await page.getByRole('button', { name: 'Inizia il test' }).click();
+  for (let i = 0; i < 10; i++) {
+    await expect(page.getByText(`Domanda ${i + 1}, in totale`)).toBeVisible();
+    // Dopo due domande si ricarica: il test riprende dalla stessa domanda.
+    if (i === 2) {
+      const prima = (await leggiProgressi(page))!.materie.algebra.domanda!.esercizio;
+      await page.reload();
+      await expect(page.getByText('Domanda 3, in totale')).toBeVisible();
+      expect((await leggiProgressi(page))!.materie.algebra.domanda!.esercizio).toBe(prima);
+    }
+    await rispondi(page, 'algebra', i % 2 === 0);
+  }
+  await expect(page.getByRole('heading', { name: 'Il tuo rank di partenza' })).toBeVisible();
+  await expect(page.getByRole('status')).toHaveText(/^(Bronze|Silver) /);
 
-  await rispondi(page, true);
+  await page.getByRole('button', { name: 'Gioca classificata' }).click();
+  await rispondi(page, 'algebra', true);
+  await expect(corretta(page)).toBeVisible();
   await expect(page.getByText(/^\+\d+ LP$/)).toBeVisible();
   await page.getByRole('button', { name: 'Prossima domanda' }).click();
-  await rispondi(page, false);
+  await rispondi(page, 'algebra', false);
   await expect(page.getByText(/^−\d+ LP$/)).toBeVisible();
-  await page.getByRole('link', { name: 'Equazioni di primo grado' }).click();
-  await expect(page.getByRole('heading', { name: 'L’idea' })).toBeVisible();
+  await expect(page.getByText('Da ripassare')).toBeVisible();
 });
 
-test('classificata: "Non lo so" e, a forza di vincere, la soglia della serie', async ({ page }) => {
-  // Gioca una ventina di domande: serve più tempo dei 30 secondi predefiniti.
-  test.setTimeout(90_000);
-  await page.goto('./#/classificata');
-  await page.getByRole('button', { name: 'Non lo so' }).click();
-  await expect(page.getByRole('heading', { name: 'Ecco come si fa' })).toBeVisible();
+test('serie vinta: 5 crepe, animazione e nuovo rank', async ({ page }) => {
+  await importa(page, progressiCon(1500, 14));
+  await page.goto('./#/gioca/numeri');
+  // Elo alla soglia ma serie non ancora aperta: basta una risposta giusta.
+  await rispondi(page, 'numeri', true);
   await page.getByRole('button', { name: 'Prossima domanda' }).click();
-
-  const serie = page.getByText('Hai raggiunto 100 LP in Silver I.');
-  const conferma = page.getByRole('button', { name: 'Conferma' });
-  for (let i = 0; i < 40; i++) {
-    await expect(serie.or(conferma)).toBeVisible();
-    if (await serie.isVisible()) break;
-    await rispondi(page, true);
-    await page.getByRole('button', { name: 'Prossima domanda' }).click();
+  await page.getByRole('button', { name: 'Inizia la serie' }).click();
+  for (let i = 1; i <= 5; i++) {
+    await expect(page.getByText(`Domanda ${i} di 5`)).toBeVisible();
+    await rispondi(page, 'numeri', true);
+    await expect(corretta(page)).toBeVisible();
+    await expect(page.locator('.crepa-aperta')).toHaveCount(i);
+    await page.getByRole('button', { name: i < 5 ? 'Prossima domanda' : 'Vedi il risultato' }).click();
   }
-  await expect(serie).toBeVisible();
+  const animazione = page.getByRole('dialog', { name: 'Promozione!' });
+  await expect(animazione.getByText('Silver I', { exact: true })).toBeVisible();
+  // Senza saltarla dura circa 5 secondi.
+  await expect(animazione.getByText('Gold V', { exact: true })).toBeVisible({ timeout: 10_000 });
+  await animazione.getByRole('button', { name: 'Continua' }).click({ timeout: 10_000 });
+  await expect(page.getByRole('heading', { name: 'Promozione: Gold V' })).toBeFocused();
+  await expect(page.getByText('Risposte corrette: 5 su 5. Ora sei in Gold V, 45 LP.')).toBeVisible();
 });
 
-test('nessuna pagina scorre in orizzontale e gli indirizzi sbagliati sono gestiti', async ({ page }) => {
-  for (const percorso of ['', '#/lezione/A05', '#/allenamento/A05', '#/classificata']) {
-    await page.goto(`./${percorso}`);
-    await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
-    const eccesso = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth);
-    expect([percorso, eccesso <= 0]).toEqual([percorso, true]);
+test('serie persa: niente animazione, soluzioni e argomenti da ripassare', async ({ page }) => {
+  const progressi = progressiCon(1500, 14, 'ridotti');
+  await importa(page, progressi);
+  await page.goto('./#/gioca/numeri');
+  await rispondi(page, 'numeri', true);
+  await page.getByRole('button', { name: 'Prossima domanda' }).click();
+  await page.getByRole('button', { name: 'Inizia la serie' }).click();
+  for (let i = 1; i <= 5; i++) {
+    await rispondi(page, 'numeri', i > 2);
+    await page.getByRole('button', { name: i < 5 ? 'Prossima domanda' : 'Vedi il risultato' }).click();
   }
+  await expect(page.getByRole('heading', { name: 'Serie non superata' })).toBeVisible();
+  await expect(page.getByText('Risposte corrette: 3 su 5. Ora sei in Silver I, 85 LP.')).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Da ripassare' })).toBeVisible();
+  await expect(page.getByRole('dialog')).toHaveCount(0);
+});
+
+test('Gold I a 100 LP: contenuti in arrivo al posto della serie', async ({ page }) => {
+  await importa(page, progressiCon(1995, 19));
+  await page.goto('./#/gioca/numeri');
+  await rispondi(page, 'numeri', true);
+  await page.getByRole('button', { name: 'Prossima domanda' }).click();
+  await expect(page.getByRole('heading', { name: 'Nuovi contenuti in arrivo' })).toBeVisible();
+});
+
+test('due schede: la seconda si ferma invece di sovrascrivere i progressi', async ({ page, context }) => {
+  await importa(page, progressiCon(1300, 13));
+  await page.goto('./#/gioca/numeri');
+  await rispondi(page, 'numeri', true);
+  await page.getByRole('button', { name: 'Prossima domanda' }).click();
+  await page.getByRole('button', { name: 'Conferma' }).waitFor();
+
+  const altra = await context.newPage();
+  await altra.goto('./#/gioca/numeri');
+  await rispondi(altra, 'numeri', true);
+  await expect(corretta(altra)).toBeVisible();
+  await expect.poll(async () => (await leggiProgressi(altra))!.materie.numeri.registro.length).toBe(2);
+
+  await page.getByRole('button', { name: 'Non lo so' }).click();
+  await expect(page.getByRole('button', { name: 'Ricarica' })).toBeVisible();
+  expect((await leggiProgressi(page))!.materie.numeri.registro).toHaveLength(2);
+});
+
+test('esportazione: il file si può importare di nuovo; un file estraneo non cambia nulla', async ({ page }) => {
+  await importa(page, progressiCon(1234, 12));
+  const scaricato = page.waitForEvent('download');
+  await page.getByRole('button', { name: 'Esporta i progressi' }).click();
+  const percorso = await (await scaricato).path();
+  await importa(page, progressiCon(1700, 17));
+  await expect(page.getByText('Gold III, 0 LP')).toBeVisible();
+  await page.locator('input[type=file]').setInputFiles({ name: 'x.json', mimeType: 'application/json', buffer: Buffer.from('{}') });
+  await expect(page.getByText('Questo file non contiene progressi leggibili.')).toBeVisible();
+  await page.locator('input[type=file]').setInputFiles(percorso);
+  await page.getByRole('button', { name: 'Sostituisci i progressi' }).click();
+  await expect(page.getByText('Silver III, 34 LP')).toBeVisible();
+});
+
+const lezioni = (lettera: string, quante: number) =>
+  Array.from({ length: quante }, (_, i) => `#/lezione/${lettera}${String(i + 1).padStart(2, '0')}`);
+const PAGINE = {
+  'le schermate': ['', '#/profilo', '#/mappa/numeri', '#/mappa/algebra', '#/gioca/numeri', '#/allenamento/A11'],
+  'le lezioni di Numeri': lezioni('N', 17),
+  'le lezioni di Algebra': lezioni('A', 14),
+};
+for (const [nome, percorsi] of Object.entries(PAGINE)) {
+  test(`non scorrono in orizzontale: ${nome}`, async ({ page }) => {
+    const larghe: string[] = [];
+    for (const percorso of percorsi) {
+      await page.goto(`./${percorso}`);
+      await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+      if (percorso.includes('lezione')) await expect(page.getByRole('heading', { name: 'Errori tipici' })).toBeVisible();
+      if ((await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)) > 0) larghe.push(percorso);
+    }
+    expect(larghe).toEqual([]);
+  });
+}
+
+test('un indirizzo sbagliato è gestito', async ({ page }) => {
   await page.goto('./#/lezione/Z99');
   await expect(page.getByText('Questa pagina non esiste.')).toBeVisible();
 });
 
 test('si può rispondere solo con la tastiera', async ({ page }) => {
-  await page.goto('./#/allenamento/A05');
+  await page.goto('./#/allenamento/N01');
   await expect(page.locator('math-field')).toBeFocused();
-  await page.keyboard.type('999');
+  await page.keyboard.type('99999');
   await page.keyboard.press('Enter');
   await expect(page.getByRole('heading', { name: 'Non è corretta' })).toBeFocused();
   await page.keyboard.press('Tab');
   await expect(page.getByRole('button', { name: 'Un altro esercizio' })).toBeFocused();
+});
+
+test('dopo la prima visita funziona senza rete', async ({ page, context }) => {
+  await page.goto('./');
+  await page.evaluate(() => navigator.serviceWorker.ready.then(() => undefined));
+  await page.reload();
+  await context.setOffline(true);
+  await page.goto('./#/lezione/A12');
+  const lezione = page.getByRole('heading', { name: 'Errori tipici' });
+  // Prima di ricaricare si aspetta: un caricamento interrotto a metà darebbe un falso errore.
+  await expect(lezione).toBeVisible();
+  await page.reload();
+  await expect(lezione).toBeVisible();
+  await page.goto('./#/allenamento/N15');
+  await expect(page.locator('math-field')).toBeVisible();
+});
+
+test.describe('senza service worker', () => {
+  test.use({ serviceWorkers: 'block' });
+
+  test('se una pagina non si scarica compare un avviso, non uno schermo vuoto', async ({ page }) => {
+    await page.route('**/assets/PaginaLezione-*.js', (richiesta) => richiesta.abort());
+    await page.goto('./#/lezione/N01');
+    await expect(page.getByRole('heading', { name: 'Questa pagina non si è caricata' })).toBeVisible();
+    await page.getByRole('link', { name: 'Home' }).click();
+    await expect(page.getByRole('link', { name: 'Argomenti' }).first()).toBeVisible();
+  });
 });

@@ -8,6 +8,7 @@ import { indirizzo } from '../../ui/navigazione';
 import { Pulsante, PulsanteLink } from '../../ui/Pulsante';
 import { nomeRank } from '../../ui/rank';
 import { Stemma } from '../../ui/Stemma';
+import { TitoloConFocus } from '../../ui/TitoloConFocus';
 import { TestoConFormule } from '../../ui/TestoConFormule';
 import { AnimazionePromozione } from '../animazioni/AnimazionePromozione';
 import { titoloArgomento } from '../argomenti';
@@ -58,9 +59,10 @@ export function RisultatoSerie(props: Props) {
       )}
       <div className="text-center">
         <Stemma divisione={dopo.divisione} simbolo={SIMBOLI[materia]} crepe={crepe} className="mx-auto mb-4 h-44" />
-        <h1 className="font-titolo text-5xl">
+        {/* La key cambia quando l'animazione si chiude: il titolo si ricrea e riceve il focus. */}
+        <TitoloConFocus key={String(animazione)} className="font-titolo text-5xl">
           {riuscita ? t('serie.riuscita', { rank: nomeRank(dopo.divisione) }) : t('serie.fallita')}
-        </h1>
+        </TitoloConFocus>
         <p className="my-3 text-lg">
           {t('serie.risultato', { corrette, rank: nomeRank(dopo.divisione), lp: lpMostrati(dopo) })}
         </p>

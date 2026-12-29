@@ -28,6 +28,10 @@ export type EsitoVerifica =
  * Con "incognita" si accetta sia "3" sia "x = 3".
  */
 export function verifica(attesa: RispostaAttesa, risposta: string): EsitoVerifica {
+  // "2^12" senza graffe si vede come 2¹2: chi lo scrive intendeva quasi certamente 2 alla 12.
+  if (attesa.modo !== 'scelta' && /\^\s*\d\s*\d/.test(risposta)) {
+    return { esito: 'non-interpretabile', motivo: 'illeggibile' };
+  }
   try {
     return confronta(attesa, risposta);
   } catch (errore) {
@@ -35,6 +39,10 @@ export function verifica(attesa: RispostaAttesa, risposta: string): EsitoVerific
     throw errore;
   }
 }
+
+/** Vero se la risposta finisce con un esponente, che può avere più cifre. */
+export const chiedeEsponente = (attesa: RispostaAttesa) =>
+  attesa.modo === 'forma' && (attesa.forma.tipo === 'potenza' || attesa.forma.tipo === 'scientifica');
 
 function confronta(attesa: RispostaAttesa, risposta: string): EsitoVerifica {
   const esito = (corretta: boolean): EsitoVerifica => ({ esito: corretta ? 'corretta' : 'errata' });

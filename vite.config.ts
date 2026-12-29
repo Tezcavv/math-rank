@@ -4,6 +4,7 @@ import react from '@vitejs/plugin-react';
 import rehypeKatex from 'rehype-katex';
 import remarkMath from 'remark-math';
 import { defineConfig } from 'vitest/config';
+import { offline } from './offline.ts';
 import { NOME_APP } from './src/nome.ts';
 
 /** Percorso del sito su GitHub Pages: deve coincidere con il nome del repository. */
@@ -16,7 +17,10 @@ export default defineConfig({
     { enforce: 'pre', ...mdx({ remarkPlugins: [remarkMath], rehypePlugins: [rehypeKatex] }) },
     react(),
     tailwindcss(),
+    offline(),
     { name: 'nome-app', transformIndexHtml: (html) => html.replaceAll('%NOME_APP%', NOME_APP) },
   ],
+  // Il blocco con MathLive (circa 520 kB compressi) si scarica solo quando compare una domanda.
+  build: { chunkSizeWarningLimit: 1900 },
   test: { include: ['src/**/*.test.ts', 'content/**/*.test.ts'] },
 });

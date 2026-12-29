@@ -8,6 +8,7 @@ import { useProgressi, type Aggiorna, type StatoSalvataggio } from './features/u
 import { t } from './i18n';
 import type { Archivio } from './storage/archivio';
 import { Avviso } from './ui/Avviso';
+import { ConfineErrori } from './ui/ConfineErrori';
 import { indirizzo, leggiPagina, useIndirizzo, type Pagina } from './ui/navigazione';
 import { Pulsante } from './ui/Pulsante';
 import { scaricaFile } from './ui/scaricaFile';
@@ -38,9 +39,12 @@ export function App({ archivio }: { archivio: Archivio }) {
         </a>
       </nav>
       <main>
-        <Suspense fallback={<Caricamento />}>
-          <Contenuto salvataggio={salvataggio} aggiorna={aggiorna} pagina={leggiPagina(hash)} />
-        </Suspense>
+        {/* Con key={hash} l'avviso di errore sparisce quando si passa a un'altra pagina. */}
+        <ConfineErrori key={hash}>
+          <Suspense fallback={<Caricamento />}>
+            <Contenuto salvataggio={salvataggio} aggiorna={aggiorna} pagina={leggiPagina(hash)} />
+          </Suspense>
+        </ConfineErrori>
       </main>
     </div>
   );

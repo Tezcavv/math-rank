@@ -15,7 +15,7 @@
   --color-sfondo: #09181f;
   --color-superficie: #10262e;
   --color-rilievo: #1b3a45;
-  --color-bordo: #41646f;
+  --color-bordo: #5a808c;
   --color-testo: #f3f1ec;
   --color-tenue: #a9c0c7;
   --color-accento: #ffd277;
@@ -94,6 +94,9 @@ body {
   }
   .lezione ul {
     @apply my-3 list-disc space-y-2 pl-6;
+  }
+  .lezione ol {
+    @apply my-3 list-decimal space-y-2 pl-6;
   }
   .crepa {
     fill: none;
