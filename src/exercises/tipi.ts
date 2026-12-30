@@ -1,4 +1,5 @@
 import type { Casuale } from '../domain/casuale';
+import type { Figura } from './figure';
 import type { RispostaAttesa } from './verifica';
 
 export type Esercizio = {
@@ -8,6 +9,8 @@ export type Esercizio = {
   elo: number;
   /** Testo con formule LaTeX: $...$ nella riga, $$...$$ su una riga propria. */
   testo: string;
+  /** Disegno sotto il testo. La domanda si deve poter risolvere anche con il solo testo e la descrizione. */
+  figura?: Figura;
   risposta: RispostaAttesa;
   /** Paragrafi separati da una riga vuota. */
   soluzione: string;
@@ -20,5 +23,5 @@ export type Generatore = {
   argomento: string;
   elo: number;
   adattoAllaSerie: boolean;
-  crea: (casuale: Casuale) => Pick<Esercizio, 'testo' | 'risposta' | 'soluzione'>;
+  crea: (casuale: Casuale) => Pick<Esercizio, 'testo' | 'figura' | 'risposta' | 'soluzione'>;
 };

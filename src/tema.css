@@ -96,6 +96,37 @@ body {
   .lezione ol {
     @apply my-3 list-decimal space-y-2 pl-6;
   }
+  .disegno {
+    fill: none;
+    stroke: var(--color-testo);
+    stroke-width: 2;
+    stroke-linejoin: round;
+    stroke-linecap: round;
+  }
+  .disegno .pieno {
+    fill: color-mix(in srgb, var(--color-bordo) 35%, transparent);
+  }
+  .disegno .tenue {
+    stroke: var(--color-bordo);
+    stroke-width: 1;
+    opacity: 0.6;
+  }
+  .disegno .tratteggio {
+    stroke-dasharray: 5 5;
+  }
+  .disegno .punto {
+    fill: var(--color-accento);
+    stroke: none;
+  }
+  .disegno text {
+    fill: var(--color-accento);
+    /* Il contorno del colore di fondo tiene leggibile una scritta che tocca una linea. */
+    stroke: var(--color-superficie);
+    stroke-width: 4;
+    paint-order: stroke;
+    font-size: 15px;
+    font-weight: 700;
+  }
   .crepa {
     fill: none;
     stroke: var(--stemma-luce);

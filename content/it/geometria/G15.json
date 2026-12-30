@@ -1,0 +1,12 @@
+{
+  "recinzione": "Un campo rettangolare misura ${{b}}$ m per ${{h}}$ m. Una recinzione costa ${{p}}$ € al metro. Quanti euro costa recintarlo tutto?",
+  "recinzione.sol": "La recinzione segue il contorno: $2 \\cdot ({{b}} + {{h}}) = {{per}}$ m.\n\n${{per}} \\cdot {{p}} = {{valore}}$",
+  "confronto": "Un orto quadrato ha il lato di ${{l}}$ m. Un orto rettangolare ha lo **stesso perimetro** e un lato di ${{b}}$ m. Quanti metri quadrati ha in più l’orto quadrato?",
+  "confronto.fig": "Un quadrato con il lato di {{l}} m e un rettangolo con un lato di {{b}} m e l’altro da trovare.",
+  "confronto.sol": "Il perimetro è $4 \\cdot {{l}} = {{p}}$ m. Nel rettangolo i due lati diversi sommano ${{p}} : 2 = {{s}}$, quindi l’altro misura ${{s}} - {{b}} = {{h}}$ m.\n\nLe aree: ${{l}} \\cdot {{l}} = {{a1}}$ e ${{b}} \\cdot {{h}} = {{a2}}$.\n\n${{a1}} - {{a2}} = {{valore}}$",
+  "cornice": "Una foto di ${{b}}$ cm per ${{h}}$ cm ha intorno una cornice larga ${{c}}$ cm su ogni lato. Quanti centimetri quadrati è l’area della sola cornice?",
+  "cornice.fig": "Una foto di {{b}} cm per {{h}} cm con intorno una cornice larga {{c}} cm.",
+  "cornice.sol": "La cornice aggiunge ${{c}}$ cm da **tutte e due** le parti: l’esterno misura ${{b}} + 2 \\cdot {{c}} = {{be}}$ cm per ${{h}} + 2 \\cdot {{c}} = {{he}}$ cm.\n\nTutto: ${{be}} \\cdot {{he}} = {{grande}}$. Solo la foto: ${{b}} \\cdot {{h}} = {{dentro}}$.\n\n${{grande}} - {{dentro}} = {{valore}}$",
+  "vernice": "Vuoi dipingere le pareti di una stanza di ${{a}}$ m per ${{b}}$ m, alta ${{h}}$ m. Porte e finestre occupano ${{porta}}$ metri quadrati e non vanno dipinte. Un barattolo basta per ${{resa}}$ metri quadrati. Quanti barattoli consumi? La risposta può avere la virgola.",
+  "vernice.sol": "Le quattro pareti, una accanto all’altra, formano un rettangolo lungo quanto il giro della stanza: $2 \\cdot ({{a}} + {{b}}) = {{giro}}$ m. Area: ${{giro}} \\cdot {{h}} = {{muri}}$.\n\nTogli porte e finestre: ${{muri}} - {{porta}} = {{netto}}$.\n\n${{netto}} : {{resa}} = {{valore}}$"
+}

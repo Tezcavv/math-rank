@@ -1,0 +1,58 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figura, angolo, angoliVicini, sposta } from '../../../src/exercises/figure';
+
+## L’idea
+
+Un angolo misura **quanto si gira** per passare da una direzione all’altra. La sua ampiezza si misura in **gradi**, con il simbolo °.
+
+- Un giro completo sono $360$°.
+- Mezzo giro sono $180$°.
+- Un quarto di giro è l’angolo **retto**: $90$°.
+
+$$
+360 : 4 = 90
+$$
+
+L’angolo retto serve da confronto: più stretto è **acuto**, più largo (ma meno di mezzo giro) è **ottuso**.
+
+<Disegno figura={figura('Tre angoli: uno acuto, uno retto e uno ottuso.', angolo(45), sposta(angolo(90), 1.5, 0), sposta(angolo(130), 3.6, 0))} />
+
+La lunghezza dei lati disegnati non conta: un angolo di $45$° resta di $45$° anche se allunghi le linee.
+
+## Esempi svolti
+
+### Dividere un angolo retto
+
+<Disegno figura={figura('Un angolo retto diviso in due parti: 35 gradi e una da trovare.', angoliVicini([35, 55], ['35°', '?']))} />
+
+$$
+90 - 35 = 55
+$$
+
+### Contare i quarti di giro
+
+Una ruota fa $3$ giri e mezzo. Ogni giro sono $4$ angoli retti, mezzo giro ne vale $2$.
+
+$$
+3 \cdot 4 + 2 = 14
+$$
+
+### Spicchi uguali
+
+Dividi mezzo giro in $6$ angoli uguali. Quanto misurano $5$ di questi angoli insieme?
+
+$$
+180 : 6 = 30
+$$
+
+$$
+5 \cdot 30 = 150
+$$
+
+È più di $90$° e meno di $180$°: è un angolo ottuso.
+
+## Errori tipici
+
+- **Guardare la lunghezza delle linee.** L’angolo dipende solo dall’apertura.
+- **Confondere mezzo giro e un quarto di giro.** Mezzo giro sono $180$°: ti ritrovi a guardare dalla parte opposta.
+- **Dire «ottuso» per ogni angolo più grande di $90$°.** Oltre i $180$° non si chiama più ottuso.

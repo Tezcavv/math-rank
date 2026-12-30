@@ -1,0 +1,72 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figura, triangolo, parallelogramma, trapezio } from '../../../src/exercises/figure';
+
+## L’idea
+
+Per trovare l’area di una figura nuova, la si trasforma in una che conosci già.
+
+Un **parallelogramma** ha i lati opposti paralleli. Taglia il triangolino a sinistra e spostalo a destra: ottieni un rettangolo con la stessa base e la stessa **altezza**.
+
+<Disegno figura={figura('Un parallelogramma con la base di 9 cm, il lato obliquo di 6 cm e l’altezza di 5 cm.', parallelogramma({ lati: ['9 cm', '6 cm'] }, '5 cm'))} />
+
+$$
+9 \cdot 5 = 45
+$$
+
+L’altezza è la distanza tra le due basi, misurata ad angolo retto. Non è il lato obliquo.
+
+Un **triangolo** è la metà di un parallelogramma con la stessa base e la stessa altezza. Con base $8$ cm e altezza $5$ cm:
+
+$$
+8 \cdot 5 : 2 = 20
+$$
+
+## Esempi svolti
+
+### Il trapezio
+
+<Disegno figura={figura('Un trapezio con le basi di 10 cm e 6 cm e l’altezza di 4 cm.', trapezio({ lati: ['10 cm', '', '6 cm'] }, '4 cm'))} />
+
+Due trapezi uguali, uno capovolto, formano un parallelogramma con la base lunga quanto le due basi insieme.
+
+$$
+10 + 6 = 16
+$$
+
+$$
+16 \cdot 4 : 2 = 32
+$$
+
+### Dall’area all’altezza
+
+Un triangolo ha l’area di $30$ centimetri quadrati e la base di $12$ cm. Il parallelogramma corrispondente ha area doppia.
+
+$$
+2 \cdot 30 = 60
+$$
+
+$$
+60 : 12 = 5
+$$
+
+### Una figura composta
+
+Una facciata è un rettangolo di $8$ m per $5$ m con sopra un triangolo alto $3$ m.
+
+$$
+8 \cdot 5 = 40
+$$
+
+$$
+8 \cdot 3 : 2 = 12
+$$
+
+$$
+40 + 12 = 52
+$$
+
+## Errori tipici
+
+- **Usare il lato obliquo come altezza.** L’altezza forma sempre un angolo retto con la base.
+- **Dimenticare di dividere per $2$** nel triangolo e nel trapezio.
+- **Dimenticare il doppio al contrario.** Per tornare dall’area all’altezza di un triangolo, prima si raddoppia.

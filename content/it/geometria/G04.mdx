@@ -1,0 +1,64 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figura, orologio } from '../../../src/exercises/figure';
+
+## L’idea
+
+Un’ora è fatta di $60$ minuti. La lancetta corta indica le ore, quella lunga i minuti.
+
+La lancetta lunga fa un giro in un’ora. I numeri sull’orologio sono $12$, quindi da uno al successivo passano $60 : 12 = 5$ minuti.
+
+<Disegno figura={figura('Un orologio che segna le 4 e 20: la lancetta lunga è sul 4.', orologio(4, 20))} />
+
+Qui la lancetta lunga è sul $4$:
+
+$$
+4 \cdot 5 = 20
+$$
+
+Sono le 4:20.
+
+Le ore non funzionano come i numeri di sempre: dopo il minuto $59$ si ricomincia da zero e aumenta l’ora.
+
+## Esempi svolti
+
+### Dentro la stessa ora
+
+Dalle 9:10 alle 9:45 basta la differenza tra i minuti.
+
+$$
+45 - 10 = 35
+$$
+
+### Quando l’ora cambia
+
+Dalle 9:40 alle 10:15. Fermati alle 10:00, che è un punto comodo.
+
+$$
+60 - 40 = 20
+$$
+
+Poi mancano altri $15$ minuti.
+
+$$
+20 + 15 = 35
+$$
+
+### Una durata lunga
+
+Dalle 8:50 alle 11:10. Dalle 8:50 alle 9:00 sono $10$ minuti. Dalle 9:00 alle 11:00 sono $2$ ore, cioè:
+
+$$
+2 \cdot 60 = 120
+$$
+
+Poi altri $10$ minuti.
+
+$$
+10 + 120 + 10 = 140
+$$
+
+## Errori tipici
+
+- **Fare la sottrazione con cento minuti.** Dalle 9:40 alle 10:15 non sono $75$ minuti: un’ora ne ha $60$, non $100$.
+- **Leggere il numero sotto la lancetta lunga come minuti.** Sul $4$ sono $20$ minuti, non $4$.
+- **Contare un’ora di troppo.** Dalle 8:50 alle 11:10 le ore intere sono due, non tre.

@@ -1,0 +1,58 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figura, cerchio } from '../../../src/exercises/figure';
+
+## L’idea
+
+Tutti i punti del bordo di un cerchio sono alla stessa distanza dal centro.
+
+- Quella distanza è il **raggio**.
+- Il segmento che attraversa il cerchio passando dal centro è il **diametro**: vale due raggi.
+- La lunghezza del bordo è la **circonferenza**.
+
+<Disegno figura={figura('Un cerchio con il diametro di 10 cm.', cerchio({ diametro: '10 cm' }))} />
+
+Se misuri il bordo di un piatto, di una ruota o di una moneta e dividi per il diametro, ottieni sempre lo stesso numero: poco più di $3$. Si chiama **pi greco** e si scrive $\pi$. Le sue cifre decimali non finiscono mai; di solito basta $3{,}14$.
+
+$$
+10 \cdot 3{,}14 = 31{,}4
+$$
+
+La circonferenza di questo cerchio è circa $31{,}4$ cm.
+
+## Esempi svolti
+
+### Partire dal raggio
+
+Il raggio è $6$ cm. Prima il diametro, poi la circonferenza.
+
+$$
+2 \cdot 6 = 12
+$$
+
+$$
+12 \cdot 3{,}14 = 37{,}68
+$$
+
+### Al contrario
+
+Una circonferenza misura $62{,}8$ cm. Per il diametro si divide.
+
+$$
+62{,}8 : 3{,}14 = 20
+$$
+
+### La ruota che gira
+
+Una ruota ha il diametro di $50$ cm. A ogni giro avanza di una circonferenza.
+
+$$
+50 \cdot 3{,}14 = 157
+$$
+
+In $100$ giri avanza di $157 \cdot 100 = 15700$ cm, cioè $157$ m.
+
+## Errori tipici
+
+- **Usare il raggio al posto del diametro.** Se è dato il raggio, prima raddoppialo.
+- **Scambiare circonferenza e cerchio.** La circonferenza è il bordo, il cerchio è tutta la parte interna.
+- **Dimenticare di cambiare unità.** Se il diametro è in centimetri, anche la circonferenza è in centimetri.

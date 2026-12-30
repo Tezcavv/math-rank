@@ -62,5 +62,20 @@
   {"id":"A11","materia":"algebra","rank":"gold","entra":"V","prerequisiti":["A05"],"classe":"2ª superiore, base"},
   {"id":"A12","materia":"algebra","rank":"gold","entra":"IV","prerequisiti":["A08","N15"],"classe":"2ª superiore, completo"},
   {"id":"A13","materia":"algebra","rank":"gold","entra":"IV","prerequisiti":["A09","A12"],"classe":"2ª superiore, completo"},
-  {"id":"A14","materia":"algebra","rank":"gold","entra":"I","finale":true,"prerequisiti":["A10","A11","A13"],"classe":"Problemi misti"}
+  {"id":"A14","materia":"algebra","rank":"gold","entra":"I","finale":true,"prerequisiti":["A10","A11","A13"],"classe":"Problemi misti"},
+  {"id":"G01","materia":"geometria","rank":"bronze","entra":"V","prerequisiti":["B02","B03"],"classe":"1ª elementare"},
+  {"id":"G02","materia":"geometria","rank":"bronze","entra":"V","prerequisiti":["B02","B03"],"classe":"1ª elementare"},
+  {"id":"G03","materia":"geometria","rank":"bronze","entra":"V","prerequisiti":["B02","B03"],"classe":"1ª elementare"},
+  {"id":"G04","materia":"geometria","rank":"bronze","entra":"IV","prerequisiti":["B07","B08"],"classe":"2ª elementare"},
+  {"id":"G05","materia":"geometria","rank":"bronze","entra":"IV","prerequisiti":["G03","B07","B08"],"classe":"2ª elementare"},
+  {"id":"G06","materia":"geometria","rank":"bronze","entra":"III","prerequisiti":["G05","B11"],"classe":"3ª elementare"},
+  {"id":"G07","materia":"geometria","rank":"bronze","entra":"III","prerequisiti":["G05","B10"],"classe":"3ª elementare"},
+  {"id":"G08","materia":"geometria","rank":"bronze","entra":"III","prerequisiti":["B10","B11"],"classe":"3ª elementare"},
+  {"id":"G09","materia":"geometria","rank":"bronze","entra":"II","prerequisiti":["G06","B15"],"classe":"4ª elementare"},
+  {"id":"G10","materia":"geometria","rank":"bronze","entra":"II","prerequisiti":["G07"],"classe":"4ª elementare"},
+  {"id":"G11","materia":"geometria","rank":"bronze","entra":"II","prerequisiti":["G09"],"classe":"4ª elementare"},
+  {"id":"G12","materia":"geometria","rank":"bronze","entra":"I","prerequisiti":["G09","B18"],"classe":"5ª elementare"},
+  {"id":"G13","materia":"geometria","rank":"bronze","entra":"I","prerequisiti":["G06","B18"],"classe":"5ª elementare"},
+  {"id":"G14","materia":"geometria","rank":"bronze","entra":"I","prerequisiti":["G09","G08"],"classe":"5ª elementare"},
+  {"id":"G15","materia":"geometria","rank":"bronze","entra":"I","finale":true,"prerequisiti":["G12","G13","G14"],"classe":"5ª elementare"}
 ]

@@ -72,5 +72,9 @@ export const senzaPunto = (valore: number) => String(pulito(valore)).replace('.'
 
 export const risultato = (valore: number, extra?: Extra) => inForma(senzaPunto(valore), { tipo: 'numero' }, extra);
 
+/** k volte π, da lasciare scritto così. */
+export const conPi = (k: number): RispostaAttesa => inForma(piGreco(k), { tipo: 'pi-greco' });
+export const piGreco = (k: number) => (k === 1 ? '\\pi' : `${num(k)}\\pi`);
+
 export const ridotta = (valore: Razionale, extra?: Extra) =>
   inForma(frazioneLatex(valore), { tipo: 'frazione-ridotta' }, extra);

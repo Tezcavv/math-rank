@@ -1,0 +1,60 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figura, piano, puntoCon, segmento } from '../../../src/exercises/figure';
+
+## L’idea
+
+Per dire dove si trova un punto su un foglio a quadretti bastano **due numeri**, le coordinate. Il primo dice quanto andare a destra, il secondo quanto salire.
+
+<Disegno figura={figura('Piano a quadretti con il punto P (3 ; 7), una linea verticale sul numero 5 e il punto Q (7 ; 7).', piano(0, 10), segmento([5, 0], [5, 10], true), puntoCon('P', [3, 7]), puntoCon('Q', [7, 7]))} />
+
+Il punto P è (3 ; 7): $3$ a destra e $7$ in su. L’ordine conta: (7 ; 3) è un altro punto.
+
+Se pieghi il foglio lungo la linea tratteggiata, P finisce su Q. I due punti sono **simmetrici**: stanno alla stessa distanza dalla linea, da parti opposte.
+
+## Esempi svolti
+
+### Distanza tra due punti
+
+A (2 ; 4) e B (9 ; 4) sono alla stessa altezza. Guarda il primo numero.
+
+$$
+9 - 2 = 7
+$$
+
+### Il simmetrico
+
+P è (3 ; 7) e la linea verticale passa per $5$. Distanza dalla linea:
+
+$$
+5 - 3 = 2
+$$
+
+Dall’altra parte, alla stessa distanza:
+
+$$
+5 + 2 = 7
+$$
+
+L’altezza non cambia: il simmetrico è (7 ; 7).
+
+### L’area di un rettangolo sui quadretti
+
+Due vertici opposti sono (1 ; 2) e (6 ; 5). Base e altezza:
+
+$$
+6 - 1 = 5
+$$
+
+$$
+5 - 2 = 3
+$$
+
+$$
+5 \cdot 3 = 15
+$$
+
+## Errori tipici
+
+- **Scambiare i due numeri.** Prima a destra, poi in su.
+- **Contare gli incroci invece dei quadretti.** Tra $2$ e $9$ ci sono $7$ quadretti.
+- **Usare la distanza dalla linea come coordinata.** Il simmetrico di (3 ; 7) non è (2 ; 7): la distanza va contata **a partire dalla linea**.

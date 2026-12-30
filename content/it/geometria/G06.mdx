@@ -1,0 +1,60 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figura, rettangolo, poligono } from '../../../src/exercises/figure';
+
+## L’idea
+
+Il **perimetro** è la lunghezza del contorno di una figura. Immagina di camminare lungo il bordo fino a tornare al punto di partenza: i metri percorsi sono il perimetro.
+
+Si trova sommando tutti i lati. Se alcuni lati sono uguali, si può fare più in fretta.
+
+<Disegno figura={figura('Un rettangolo con i lati di 9 cm e 5 cm.', rettangolo(9, 5, { lati: ['9 cm', '5 cm', '9 cm', '5 cm'] }))} />
+
+Nel rettangolo i lati sono uguali a due a due: somma i due diversi, poi raddoppia.
+
+$$
+2 \cdot (9 + 5) = 2 \cdot 14 = 28
+$$
+
+Nei poligoni con tutti i lati uguali basta una moltiplicazione. Un esagono con i lati di $7$ cm ha perimetro:
+
+$$
+6 \cdot 7 = 42
+$$
+
+## Esempi svolti
+
+### Dal perimetro al lato
+
+Un quadrato ha il perimetro di $36$ cm. I quattro lati sono uguali.
+
+$$
+36 : 4 = 9
+$$
+
+### Il lato che manca
+
+Un rettangolo ha il perimetro di $50$ m e un lato di $16$ m. Metà perimetro contiene i due lati diversi.
+
+$$
+50 : 2 = 25
+$$
+
+$$
+25 - 16 = 9
+$$
+
+### Una figura a L
+
+<Disegno figura={figura('Figura a L: un rettangolo di 10 cm per 8 cm senza un angolo di 6 cm per 4 cm.', poligono([[0, 0], [10, 0], [10, 4], [4, 4], [4, 8], [0, 8]], { lati: ['10 cm', '', '6 cm', '4 cm', '', '8 cm'] }))} />
+
+Da un rettangolo di $10$ cm per $8$ cm manca un angolo. I due lati rientranti sono lunghi quanto i pezzi di bordo spariti: il contorno è lungo come quello del rettangolo intero.
+
+$$
+2 \cdot (10 + 8) = 36
+$$
+
+## Errori tipici
+
+- **Sommare solo i numeri scritti sul disegno.** In un rettangolo di solito se ne scrivono due, ma i lati sono quattro.
+- **Dimenticare di dividere per due.** Se conosci perimetro e un lato del rettangolo, prima fai la metà del perimetro.
+- **Pensare che togliendo un pezzo il perimetro diminuisca sempre.** Diminuisce lo spazio occupato, non sempre il contorno.

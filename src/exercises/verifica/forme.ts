@@ -26,6 +26,8 @@ export type Forma =
   | { tipo: 'fattorizzata'; fattori: number }
   /** Una sola frazione, senza fattori comuni sopra e sotto. */
   | { tipo: 'frazione-algebrica' }
+  /** Un numero già calcolato per π: 25π, non 5·5π né 78,5. */
+  | { tipo: 'pi-greco' }
   /** Radicali semplificati, senza radici a denominatore. */
   | { tipo: 'radicale' };
 
@@ -47,6 +49,7 @@ export function haForma(e: Espressione, forma: Forma): boolean {
       return eScientifica(e);
     case 'fattori-primi':
       return fattori(e).every(({ base }) => ePrimo(comeIntero(base)));
+    case 'pi-greco':
     case 'polinomio':
       return ePolinomioRidotto(e);
     case 'fattorizzata':

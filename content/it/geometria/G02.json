@@ -1,0 +1,13 @@
+{
+  "passi": "Su un foglio a quadretti parti da A. Vai di ${{a}}$ quadretti a destra e poi di ${{b}}$ in su, fino a B. Quanti quadretti hai percorso?",
+  "passi.fig": "Percorso sui quadretti da A a B: {{a}} a destra, poi {{b}} in su.",
+  "passi.sol": "Somma i due tratti.\n\n${{a}} + {{b}} = {{valore}}$",
+  "ritorno": "Parti da un punto. Vai avanti di ${{a}}$ passi, poi torna indietro di ${{b}}$ sulla stessa linea. A quanti passi sei dal punto di partenza?",
+  "ritorno.sol": "Tornando indietro ti riavvicini: i passi si tolgono.\n\n${{a}} - {{b}} = {{valore}}$",
+  "corto": "B si trova ${{a}}$ quadretti a destra e ${{b}}$ più in alto di A. Un percorso da A a B è lungo ${{lungo}}$ quadretti. Quanti quadretti ha **in più** del percorso più corto, muovendosi lungo le linee?",
+  "corto.fig": "B è {{a}} quadretti a destra e {{b}} più in alto di A. Il percorso disegnato sale oltre B e poi scende: è lungo {{lungo}}.",
+  "corto.sol": "Il percorso più corto non torna mai indietro: ${{a}} + {{b}} = {{minimo}}$ quadretti.\n\n${{lungo}} - {{minimo}} = {{valore}}$",
+  "tratti": "Sui quadretti parti da A: ${{a}}$ a destra, ${{b}}$ in su, ${{c}}$ a sinistra, e arrivi a B. Quanti quadretti è lungo il percorso **più corto** da B ad A, muovendosi lungo le linee?",
+  "tratti.fig": "Percorso sui quadretti da A a B: {{a}} a destra, {{b}} in su, {{c}} a sinistra.",
+  "tratti.sol": "Destra e sinistra si annullano in parte: resti a ${{a}} - {{c}} = {{d}}$ quadretti a destra di A. Poi c’è la salita di ${{b}}$.\n\n${{d}} + {{b}} = {{valore}}$"
+}

@@ -39,6 +39,20 @@ describe('forme richieste', () => {
   });
 });
 
+test('multipli di π: 25π resta esatto', () => {
+  const attesa: RispostaAttesa = { modo: 'forma', valore: '25\\pi', forma: { tipo: 'pi-greco' } };
+  tutte(attesa, 'corretta', ['25\\pi', '\\pi\\cdot25', '25\\cdot\\pi', '25π']);
+  tutte(attesa, 'forma-sbagliata', ['5\\cdot5\\pi', '5^2\\pi', '78,5', '78,54']);
+  tutte(attesa, 'errata', ['10\\pi', '25', '80', '25\\pi^2']);
+  tutte({ modo: 'forma', valore: '\\pi', forma: { tipo: 'pi-greco' } }, 'corretta', ['\\pi', '1\\pi']);
+});
+
+test('un angolo si può scrivere con il simbolo dei gradi', () => {
+  const attesa: RispostaAttesa = { modo: 'forma', valore: '40', forma: { tipo: 'numero' } };
+  tutte(attesa, 'corretta', ['40', '40°', '40^\\circ', '40^{\\circ}', '40\\degree']);
+  tutte(attesa, 'errata', ['50°']);
+});
+
 test('percentuale: accetta il numero con o senza simbolo', () => {
   const attesa: RispostaAttesa = { modo: 'forma', forma: { tipo: 'numero' }, valore: '20', percentuale: true };
   tutte(attesa, 'corretta', ['20', '20\\%', '20 %', '20,0\\%']);

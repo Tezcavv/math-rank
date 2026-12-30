@@ -1,0 +1,53 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figura, percorso } from '../../../src/exercises/figure';
+
+## L’idea
+
+Sui quadretti ogni spostamento si descrive con due cose: **quanto** ti muovi e **in quale direzione**.
+
+- Due spostamenti nella stessa direzione si sommano.
+- Due spostamenti in direzioni opposte si annullano, del tutto o in parte.
+
+<Disegno figura={figura('Percorso sui quadretti da A a B: 5 a destra, 3 in su, 2 a sinistra.', percorso([[0, 0], [5, 0], [5, 3], [3, 3]], 6, 4))} />
+
+Qui il percorso è lungo $5 + 3 + 2 = 10$ quadretti, ma B non è così lontano da A.
+
+## Esempi svolti
+
+### Avanti e indietro
+
+Vai avanti di $9$ passi e torna indietro di $4$. Dal punto di partenza sei a:
+
+$$
+9 - 4 = 5
+$$
+
+### Il percorso più corto
+
+Nel disegno, dopo $5$ quadretti a destra e $2$ a sinistra sei più a destra di A di $3$ quadretti.
+
+$$
+5 - 2 = 3
+$$
+
+Ci sono poi $3$ quadretti in su. Il percorso più corto da A a B è:
+
+$$
+3 + 3 = 6
+$$
+
+### Quanto è più lungo
+
+Il percorso disegnato è di $10$ quadretti, il più corto di $6$.
+
+$$
+10 - 6 = 4
+$$
+
+Sono i $2$ quadretti di troppo a destra, fatti una volta all’andata e una al ritorno.
+
+## Errori tipici
+
+- **Contare i punti invece dei quadretti.** Si conta quante volte ti sposti, non quanti incroci tocchi.
+- **Sommare spostamenti opposti per sapere dove sei.** Destra e sinistra si tolgono. Si sommano solo se vuoi la **lunghezza** del cammino.
+- **Pensare che ci sia un solo percorso più corto.** Prima in su e poi a destra, o il contrario: se non torni mai indietro, la lunghezza è la stessa.

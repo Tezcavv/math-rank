@@ -1,0 +1,14 @@
+{
+  "distanza": "I punti sono A {{a}} e B {{b}}. Quanti quadretti è lungo il segmento AB?",
+  "distanza.fig": "Piano a quadretti con i punti A {{a}} e B {{b}} uniti da un segmento.",
+  "distanzaO.sol": "Il secondo numero è uguale: i punti sono alla stessa altezza. Conta di quanto cambia il primo.\n\n${{x2}} - {{x1}} = {{valore}}$",
+  "distanzaV.sol": "Il primo numero è uguale: i punti sono uno sopra l’altro. Conta di quanto cambia il secondo.\n\n${{x2}} - {{x1}} = {{valore}}$",
+  "simmetrico": "Il punto P è ({{x}} ; {{y}}). Pieghi il foglio lungo la linea verticale che passa per il numero ${{asse}}$. Su quale punto finisce P? Scrivi le due coordinate separate da un punto e virgola.",
+  "simmetrico.fig": "Piano a quadretti con il punto P ({{x}} ; {{y}}) e una linea verticale tratteggiata sul numero {{asse}}.",
+  "simmetrico.sol": "P è a ${{asse}} - {{x}} = {{d}}$ quadretti dalla linea. Dopo la piega è alla stessa distanza, dall’altra parte: ${{asse}} + {{d}} = {{valore}}$. L’altezza non cambia.\n\nIl punto è $({{valore}} ; {{y}})$",
+  "quarto": "Tre vertici di un rettangolo sono A {{a}}, B {{b}} e C {{c}}, in quest’ordine. Quali sono le coordinate del quarto vertice? Separale con un punto e virgola.",
+  "quarto.fig": "Piano a quadretti con i punti A {{a}}, B {{b}} e C {{c}}.",
+  "quarto.sol": "Il quarto vertice è sopra A e alla stessa altezza di C. Il primo numero è quello di A, ${{x}}$. Il secondo è ${{y}} + {{h}} = {{valore}}$.\n\nIl punto è $({{x}} ; {{valore}})$",
+  "area": "Un rettangolo ha i lati lungo le linee dei quadretti. Due vertici opposti sono A {{a}} e C {{c}}. Quanti quadretti è la sua area?",
+  "area.sol": "La base: ${{x2}} - {{x1}} = {{b}}$. L’altezza: ${{y2}} - {{y1}} = {{h}}$.\n\n${{b}} \\cdot {{h}} = {{valore}}$"
+}

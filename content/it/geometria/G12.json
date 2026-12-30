@@ -1,0 +1,16 @@
+{
+  "triangolo": "Un triangolo ha la base di ${{b}}$ cm e l’altezza di ${{h}}$ cm. Quanti centimetri quadrati è la sua area?",
+  "triangolo.fig": "Un triangolo con la base di {{b}} cm e l’altezza di {{h}} cm.",
+  "triangolo.sol": "Due triangoli uguali formano un parallelogramma con la stessa base e la stessa altezza: ${{b}} \\cdot {{h}} = {{p}}$. Il triangolo è la metà.\n\n${{p}} : 2 = {{valore}}$",
+  "parallelogramma": "Un parallelogramma ha la base di ${{b}}$ cm, il lato obliquo di ${{l}}$ cm e l’altezza di ${{h}}$ cm. Quanti centimetri quadrati è la sua area?",
+  "parallelogramma.fig": "Un parallelogramma con la base di {{b}} cm, il lato obliquo di {{l}} cm e l’altezza di {{h}} cm.",
+  "parallelogramma.sol": "Spostando un triangolino da un lato all’altro diventa un rettangolo: conta l’**altezza**, non il lato obliquo.\n\n${{b}} \\cdot {{h}} = {{valore}}$",
+  "trapezio": "Un trapezio ha le basi di ${{b}}$ cm e ${{c}}$ cm e l’altezza di ${{h}}$ cm. Quanti centimetri quadrati è la sua area?",
+  "trapezio.fig": "Un trapezio con le basi di {{b}} cm e {{c}} cm e l’altezza di {{h}} cm.",
+  "trapezio.sol": "Due trapezi uguali formano un parallelogramma. La sua base è la somma delle basi: ${{b}} + {{c}} = {{s}}$. La sua area è ${{s}} \\cdot {{h}} = {{p}}$. Il trapezio è la metà.\n\n${{p}} : 2 = {{valore}}$",
+  "altezza": "Un triangolo ha l’area di ${{area}}$ centimetri quadrati e la base di ${{b}}$ cm. Quanti centimetri misura l’altezza?",
+  "altezza.sol": "Il triangolo è metà del parallelogramma, che quindi ha area $2 \\cdot {{area}} = {{p}}$.\n\n${{p}} : {{b}} = {{valore}}$",
+  "casa": "La facciata di una casa è un rettangolo largo ${{b}}$ m e alto ${{h}}$ m, con sopra un triangolo alto ${{k}}$ m. Quanti metri quadrati è in tutto?",
+  "casa.fig": "Una facciata: rettangolo largo {{b}} m e alto {{h}} m, con sopra un triangolo alto {{k}} m.",
+  "casa.sol": "Il rettangolo: ${{b}} \\cdot {{h}} = {{r}}$. Il triangolo ha la stessa base: ${{b}} \\cdot {{k}} : 2 = {{tr}}$.\n\n${{r}} + {{tr}} = {{valore}}$"
+}

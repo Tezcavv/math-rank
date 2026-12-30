@@ -35,6 +35,7 @@ type SerieFinita = { stato: StatoMateria; domande: string[]; esiti: boolean[] };
 const CATALOGHI: Record<Materia, Catalogo> = {
   numeri: creaCatalogo('numeri'),
   algebra: creaCatalogo('algebra'),
+  geometria: creaCatalogo('geometria'),
 };
 
 type Props = { materia: Materia; progressi: Progressi; aggiorna: Aggiorna };

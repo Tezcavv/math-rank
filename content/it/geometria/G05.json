@@ -1,0 +1,14 @@
+{
+  "spezzata": "Una linea spezzata è fatta di tre segmenti: ${{a}}$ cm, ${{b}}$ cm e ${{c}}$ cm. Quanti centimetri è lunga?",
+  "spezzata.fig": "Una linea spezzata di tre segmenti: {{a}} cm, {{b}} cm e {{c}} cm.",
+  "spezzata.sol": "La lunghezza della spezzata è la somma dei segmenti.\n\n${{a}} + {{b}} + {{c}} = {{s}} + {{c}} = {{valore}}$",
+  "punti": "Su una retta segni ${{n}}$ punti, ognuno a ${{d}}$ cm dal precedente. Quanti centimetri ci sono tra il primo e l’ultimo?",
+  "punti.fig": "{{n}} punti in fila su una retta, a {{d}} cm uno dall’altro.",
+  "punti.sol": "Conta gli **spazi**, non i punti: sono uno in meno, ${{n}} - 1 = {{s}}$.\n\n${{s}} \\cdot {{d}} = {{valore}}$",
+  "retti": "Disegni ${{r}}$ rettangoli e ${{tr}}$ triangoli rettangoli, tutti staccati. Quanti angoli **retti** ci sono in tutto?",
+  "retti.fig": "Un rettangolo, con quattro angoli retti, e un triangolo rettangolo, con uno.",
+  "retti.sol": "Ogni rettangolo ha $4$ angoli retti: ${{r}} \\cdot 4 = {{p}}$. Ogni triangolo rettangolo ne ha uno solo.\n\n${{p}} + {{tr}} = {{valore}}$",
+  "medio": "Il segmento AB è lungo ${{tot}}$ cm e M è il suo punto a metà. C sta tra M e B, a ${{d}}$ cm da M. Quanti centimetri è lungo il segmento AC?",
+  "medio.fig": "Un segmento AB di {{tot}} cm con il punto a metà M; C è tra M e B, a {{d}} cm da M.",
+  "medio.sol": "M divide AB in due parti uguali: AM misura ${{tot}} : 2 = {{m}}$ cm.\n\nPer arrivare a C ne servono altri ${{d}}$: ${{m}} + {{d}} = {{valore}}$"
+}
