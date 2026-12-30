@@ -1,0 +1,18 @@
+{
+  "destra": "${{n}}$ verso destra",
+  "sinistra": "${{n}}$ verso sinistra",
+  "alto": "${{n}}$ verso l’alto",
+  "basso": "${{n}}$ verso il basso",
+  "su": "l’alto",
+  "giu": "il basso",
+  "punta": "Il grafico di $y = {{base}}$ ha il punto più basso nell’origine. Quali sono le coordinate $x$ e $y$ del punto **più basso** del grafico di $y = {{f}}$?",
+  "punta.sol": "È lo stesso grafico, spostato. Il punto più basso si ha quando la parte tra parentesi o tra le barre vale $0$, cioè quando ${{dentro}}$ è zero. Il numero fuori lo sposta in verticale.\n\n$x = {{a}}$ e $y = {{b}}$",
+  "formula": "Il grafico di $y = x^2$ viene spostato di {{orizzontale}} e di {{verticale}}. Scrivi la nuova formula (solo la parte dopo «$y =$»).",
+  "formula.sol": "Lo spostamento orizzontale va **dentro** la parentesi con il segno contrario: spostandosi di {{orizzontale}} si ha ${{dentro}}$. Infatti lo zero ora è in ${{a}}$: ${{prova}}$.\n\nLo spostamento verticale va fuori, con il suo segno.\n\n${{formula}}$",
+  "punto": "Il punto {{p}} sta sul grafico di $y = f(x)$. In quale punto arriva sul grafico di $y = {{g}}$? Scrivi le coordinate $x$ e $y$.",
+  "punto.sol": "Il meno davanti riflette il grafico rispetto all’asse orizzontale: l’altezza cambia segno. Poi il numero fuori la sposta di ${{b}}$.\n\nDentro la parentesi c’è ${{dentro}}$: in orizzontale lo spostamento è di ${{a}}$.\n\n${{cx}}$\n\n${{cy}}$",
+  "disegno": "Il disegno mostra il grafico di $y = x^2$ dopo uno spostamento e, forse, una riflessione. Il vertice è {{v}} e un altro punto è {{p}}. Scrivi la formula (solo la parte dopo «$y =$»).",
+  "disegno.fig": "Parabola rivolta verso {{verso}}, con vertice {{v}}. Passa per {{p}}.",
+  "disegnoSu.sol": "La parabola è rivolta verso l’alto, come $x^2$: davanti non c’è il meno.\n\nIl vertice ha $x$ uguale a ${{a}}$, quindi dentro la parentesi c’è ${{dentro}}$. Fuori si aggiunge ${{b}}$.\n\nControllo con l’altro punto: ${{prova}}$.\n\n${{formula}}$",
+  "disegnoGiu.sol": "La parabola è rivolta verso il basso, quindi è stata riflessa: davanti c’è il **meno**.\n\nIl vertice ha $x$ uguale a ${{a}}$, quindi dentro la parentesi c’è ${{dentro}}$. Fuori si aggiunge ${{b}}$.\n\nControllo con l’altro punto: ${{prova}}$.\n\n${{formula}}$"
+}

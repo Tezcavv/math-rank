@@ -1,0 +1,12 @@
+{
+  "lancio": "Una palla lanciata verso l’alto si trova, dopo $t$ secondi, all’altezza di ${{h}}$ metri. Per quanti secondi resta **sopra ${{k}}$ metri**?",
+  "lancio.sol": "Cerca quando la palla è esattamente a ${{k}}$ metri: ${{h}}$ deve valere ${{k}}$. Porta tutto da una parte e dividi per $-5$: ${{e}}$ deve valere zero.\n\nLe soluzioni sono ${{t1}}$ e ${{t2}}$: la palla ci passa una volta salendo e una scendendo.\n\n${{t2}} - {{t1}} = {{valore}}$",
+  "duePunti": "La parabola $y = x^2 + bx + c$ passa per {{p}} e {{r}}. Qual è l’**altezza del suo vertice**?",
+  "duePunti.sol": "Togli da ogni $y$ la parte $x^2$. Resta la funzione lineare $bx + c$. Per $x$ uguale a ${{p}}$ vale ${{senzaP}}$, per $x$ uguale a ${{r}}$ vale ${{senzaR}}$.\n\nIl suo tasso di variazione è $b$: la variazione è ${{conto}}$ e ${{coefficiente}}$. Poi $c$ vale ${{cConto}}$.\n\nLa $x$ del vertice è ${{vertice}}$. La sua altezza è:\n\n${{finale}}$",
+  "guadagno": "Produrre una lampada costa ${{costo}}$ euro. Vendendola a $x$ euro, se ne vendono ${{vendite}}$. Qual è il **guadagno massimo**, in euro?",
+  "guadagno.sol": "Su ogni lampada si guadagnano $x - {{costo}}$ euro. In tutto: $(x - {{costo}})({{vendite}})$, una parabola rivolta verso il basso.\n\nGli zeri sono ${{costo}}$ e ${{zero}}$. Il prezzo migliore è a metà: ${{conto}}$.\n\nA quel prezzo si guadagnano ${{unita}}$ euro a lampada e se ne vendono ${{venduti}}$.\n\n${{valore}}$",
+  "dominio": "Sono date $f(x) = {{f}}$ e $g(x) = {{g}}$. Trova il **dominio** di $\\sqrt{f(x) - g(x)}$. Scrivi una disequazione.",
+  "dominioMeno": "Sono date $f(x) = {{f}}$ e $g(x) = {{g}}$. Trova il **dominio** di $\\sqrt{g(x) - f(x)}$. Scrivi una disequazione.",
+  "dominio.sol": "La radice esiste dove il grafico di $f$ **non** sta sotto quello di $g$. Calcola la differenza tra le due formule.\n\n${{e}}$\n\nI grafici si incontrano in ${{p}}$ e in ${{q}}$. La parabola è rivolta verso l’alto, quindi sta sopra all’esterno.\n\n${{valore}}$",
+  "dominioMeno.sol": "La radice esiste dove il grafico di $f$ **non** sta sopra quello di $g$. Calcola la differenza tra le due formule.\n\n${{e}}$\n\nI grafici si incontrano in ${{p}}$ e in ${{q}}$. La parabola è rivolta verso l’alto, quindi sta sotto tra i due punti.\n\n${{valore}}$"
+}

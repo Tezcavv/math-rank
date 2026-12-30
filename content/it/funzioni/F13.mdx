@@ -1,0 +1,72 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figuraLarga } from '../../../src/exercises/figure';
+import { assi } from '../../../src/exercises/grafici';
+
+## L’idea
+
+Il **tasso di variazione medio** dice di quanto cambia il risultato, in media, quando $x$ aumenta di $1$.
+
+$$
+\text{tasso} = \frac{\text{variazione di } y}{\text{variazione di } x}
+$$
+
+Una funzione è **lineare** quando il tasso è sempre lo stesso, tra qualunque coppia di punti. Il grafico è una retta e la formula ha la forma $mx + q$:
+
+- $m$ è il tasso di variazione;
+- $q$ è il valore di partenza, per $x$ uguale a $0$.
+
+<Disegno figura={figuraLarga('Retta che scende: parte da 60 litri e arriva a 0 dopo 12 minuti. Passa per (4 ; 40).', assi({ nome: 'minuti', massimo: 12, passo: 2 }, { nome: 'litri', massimo: 60, passo: 10 }, { spezzate: [[[0, 60], [12, 0]]], punti: [[0, 60], [4, 40], [12, 0]] }))} />
+
+Questa vasca si svuota in modo lineare. In $4$ minuti passa da $60$ a $40$ litri: il tasso è negativo, perché i litri diminuiscono.
+
+$$
+(40 - 60) : 4 = -5
+$$
+
+## Esempi svolti
+
+### Trovare il valore di partenza
+
+Una candela si consuma in modo lineare. Dopo $2$ ore è alta $17$ cm, dopo $5$ ore $11$ cm. Quanto era alta all’inizio? In $5 - 2 = 3$ ore cambia di $11 - 17 = -6$ cm.
+
+$$
+-6 : 3 = -2
+$$
+
+Perde $2$ cm all’ora. Nelle prime $2$ ore ne ha persi $2 \cdot 2 = 4$, quindi all’inizio era alta $17 + 4 = 21$ cm.
+
+### Quando raggiunge un valore
+
+{/* verifica: 8 */}
+
+La stessa candela ha formula $21 - 2x$. Quando è alta $5$ cm?
+
+$$
+21 - 2x = 5
+$$
+
+$$
+x = 8
+$$
+
+### Una funzione che non è lineare
+
+Per $x^2$, tra $1$ e $3$ il tasso medio è:
+
+$$
+\frac{3^2 - 1^2}{3 - 1} = 4
+$$
+
+Tra $3$ e $5$ invece è:
+
+$$
+\frac{5^2 - 3^2}{5 - 3} = 8
+$$
+
+Il tasso cambia: il grafico non è una retta.
+
+## Errori tipici
+
+- **Dividere al contrario.** Sopra va la variazione del risultato, sotto quella di $x$.
+- **Perdere il segno.** Si fa sempre «dopo meno prima», sopra e sotto. Se il risultato cala, il tasso è negativo.
+- **Dividere un solo valore per $x$.** $17 : 2$ non è il tasso della candela: servono due variazioni, non un punto solo.

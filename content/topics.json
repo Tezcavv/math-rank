@@ -130,7 +130,7 @@
   {"id":"D28","materia":"dati","rank":"gold","entra":"IV","prerequisiti":["D20","N15"],"classe":"1ª superiore"},
   {"id":"D29","materia":"dati","rank":"gold","entra":"IV","prerequisiti":["D26"],"classe":"2ª superiore"},
   {"id":"D30","materia":"dati","rank":"gold","entra":"IV","prerequisiti":["D21","D26"],"classe":"2ª superiore"},
-  {"id":"D31","materia":"dati","rank":"gold","entra":"IV","prerequisiti":["D24"],"classe":"2ª superiore"},
+  {"id":"D31","materia":"dati","rank":"gold","entra":"IV","prerequisiti":["D24","F13"],"classe":"2ª superiore"},
   {"id":"D32","materia":"dati","rank":"gold","entra":"IV","prerequisiti":["D19","D27"],"classe":"2ª superiore"},
   {"id":"D33","materia":"dati","rank":"gold","entra":"I","finale":true,"prerequisiti":["D25","D28","D29","D30","D31","D32"],"classe":"2ª superiore"},
   {"id":"F01","materia":"funzioni","rank":"silver","entra":"V","prerequisiti":["G11","B20"],"classe":"1ª media"},
@@ -142,5 +142,16 @@
   {"id":"F07","materia":"funzioni","rank":"silver","entra":"IV","prerequisiti":["F05"],"classe":"3ª media"},
   {"id":"F08","materia":"funzioni","rank":"silver","entra":"IV","prerequisiti":["F03","F05"],"classe":"3ª media"},
   {"id":"F09","materia":"funzioni","rank":"silver","entra":"IV","prerequisiti":["F07","A05"],"classe":"3ª media"},
-  {"id":"F10","materia":"funzioni","rank":"silver","entra":"I","finale":true,"prerequisiti":["F06","F08","F09"],"classe":"3ª media"}
+  {"id":"F10","materia":"funzioni","rank":"silver","entra":"I","finale":true,"prerequisiti":["F06","F08","F09"],"classe":"3ª media"},
+  {"id":"F11","materia":"funzioni","rank":"gold","entra":"V","prerequisiti":["F04","N13"],"classe":"1ª superiore"},
+  {"id":"F12","materia":"funzioni","rank":"gold","entra":"V","prerequisiti":["F03","F11"],"classe":"1ª superiore"},
+  {"id":"F13","materia":"funzioni","rank":"gold","entra":"V","prerequisiti":["F07","F11"],"classe":"1ª superiore"},
+  {"id":"F14","materia":"funzioni","rank":"gold","entra":"V","prerequisiti":["F06","F11","N14"],"classe":"1ª superiore"},
+  {"id":"F15","materia":"funzioni","rank":"gold","entra":"IV","prerequisiti":["F13","F14"],"classe":"1ª superiore"},
+  {"id":"F16","materia":"funzioni","rank":"gold","entra":"IV","prerequisiti":["F14"],"classe":"2ª superiore"},
+  {"id":"F17","materia":"funzioni","rank":"gold","entra":"IV","prerequisiti":["F16","A12"],"classe":"2ª superiore"},
+  {"id":"F18","materia":"funzioni","rank":"gold","entra":"IV","prerequisiti":["F11","A10","A13"],"classe":"2ª superiore"},
+  {"id":"F19","materia":"funzioni","rank":"gold","entra":"IV","prerequisiti":["F12","F17"],"classe":"2ª superiore"},
+  {"id":"F20","materia":"funzioni","rank":"gold","entra":"IV","prerequisiti":["F17"],"classe":"2ª superiore"},
+  {"id":"F21","materia":"funzioni","rank":"gold","entra":"I","finale":true,"prerequisiti":["F13","F15","F18","F19","F20"],"classe":"2ª superiore"}
 ]

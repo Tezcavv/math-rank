@@ -1,0 +1,56 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figura, piano, puntoCon } from '../../../src/exercises/figure';
+
+## L’idea
+
+Una **funzione** è una regola che a ogni valore di partenza associa **un solo** risultato. Puoi pensarla come una macchina: entra $x$, esce un numero.
+
+{/* da non verificare: f(x) = x^2 + 1 | f(3) = 10 */}
+
+La regola si scrive così: $f(x) = x^2 + 1$. Si legge «effe di $x$». Per $x$ uguale a $3$ il risultato è $3^2 + 1 = 10$, e si scrive $f(3) = 10$. Le parentesi qui non indicano una moltiplicazione: dicono quale numero è entrato.
+
+Due insiemi descrivono una funzione:
+
+- **Dominio**: i valori di $x$ che possono entrare.
+- **Immagine**: i risultati che escono davvero.
+
+Due valori di partenza possono dare lo stesso risultato: $2^2 + 1 = 5$ e anche $(-2)^2 + 1 = 5$. Non può succedere il contrario: da un valore di partenza non escono mai due risultati.
+
+## Esempi svolti
+
+### Calcolare un valore
+
+Quanto vale la funzione $2x^2 - 3x$ per $x$ uguale a $-2$? Metti $-2$ al posto di ogni $x$, tra parentesi.
+
+$$
+2 \cdot (-2)^2 - 3 \cdot (-2) = 8 + 6 = 14
+$$
+
+### Tornare indietro
+
+{/* verifica: 4; -4 */}
+
+Per quali $x$ la funzione $x^2 + 1$ vale $17$? Adesso il risultato è noto e si cerca $x$.
+
+$$
+x^2 + 1 = 17
+$$
+
+$$
+x^2 = 16
+$$
+
+Le risposte sono due: $4$ e $-4$.
+
+### L’immagine letta dal grafico
+
+<Disegno figura={figura('Grafico formato da tratti dritti tra i punti (−5 ; 1), (−2 ; 4), (2 ; −3), (5 ; 0).', piano(-6, 6), { tipo: 'linea', punti: [[-5, 1], [-2, 4], [2, -3], [5, 0]] }, puntoCon('', [-2, 4]), puntoCon('', [2, -3]))} />
+
+- Il **dominio** si legge in orizzontale: il grafico va da $-5$ a $5$.
+- L’**immagine** si legge in verticale: il punto più basso è all’altezza $-3$, il più alto all’altezza $4$. L’immagine va da $-3$ a $4$.
+
+## Errori tipici
+
+- **Dimenticare le parentesi con i negativi.** $(-2)^2$ fa $4$, mentre $-2^2$ fa $-4$.
+- **Scambiare le due domande.** «Quanto vale $f(5)$?» chiede un risultato. «Quando $f(x)$ vale $5$?» chiede $x$.
+- **Prendere l’immagine agli estremi del grafico.** Il punto più alto o più basso può stare nel mezzo.

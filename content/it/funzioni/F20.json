@@ -1,0 +1,18 @@
+{
+  "minimo": "Qual è il **valore minimo** della funzione $f(x) = {{f}}$?",
+  "massimo": "Qual è il **valore massimo** della funzione $f(x) = {{f}}$?",
+  "minimo.sol": "La parabola è rivolta verso l’alto: il punto più basso è il vertice. La sua $x$ è $-\\frac{b}{2a}$.\n\n${{conto}}$\n\nIl valore minimo è l’altezza del vertice, non la sua $x$.\n\n${{sostituisci}} = {{y}}$",
+  "massimo.sol": "La parabola è rivolta verso il basso: il punto più alto è il vertice. La sua $x$ è $-\\frac{b}{2a}$.\n\n${{conto}}$\n\nIl valore massimo è l’altezza del vertice, non la sua $x$.\n\n${{sostituisci}} = {{y}}$",
+  "recinto": "Con ${{rete}}$ metri di rete si recinta un orto rettangolare. Qual è l’**area massima**, in metri quadrati?",
+  "recinto.sol": "Base e altezza insieme fanno metà della rete: ${{rete}} : 2 = {{meta}}$. Se la base è $x$, l’area è $x({{meta}} - x)$: una parabola rivolta verso il basso, con zeri in $0$ e in ${{meta}}$.\n\nIl massimo è a metà tra gli zeri: ${{meta}} : 2 = {{x}}$. L’altro lato è ${{meta}} - {{x}} = {{y}}$, quindi è un quadrato.\n\n${{x}} \\cdot {{y}} = {{valore}}$",
+  "muro": "Con ${{rete}}$ metri di rete si recinta un orto rettangolare lungo un muro: la rete serve solo su **tre lati**. Qual è l’**area massima**, in metri quadrati?",
+  "muro.sol": "Chiama $x$ i due lati che partono dal muro. Quello parallelo al muro è ${{rete}} - 2x$, e l’area è $x({{rete}} - 2x)$: una parabola rivolta verso il basso, con zeri in $0$ e in ${{meta}}$.\n\nIl massimo è a metà tra gli zeri: ${{meta}} : 2 = {{x}}$. L’altro lato è ${{rete}} - 2 \\cdot {{x}} = {{y}}$.\n\n${{x}} \\cdot {{y}} = {{valore}}$",
+  "prezzo": "Se un biglietto costa $x$ euro, se ne vendono ${{n}} - {{k}}x$. Quale prezzo, in euro, dà l’**incasso massimo**?",
+  "incasso": "Se un biglietto costa $x$ euro, se ne vendono ${{n}} - {{k}}x$. Qual è l’**incasso massimo**, in euro?",
+  "prezzo.sol": "L’incasso è prezzo per biglietti venduti: $x({{n}} - {{k}}x)$. È una parabola rivolta verso il basso.\n\nVale zero per $x$ uguale a $0$ e per $x$ uguale a ${{n}} : {{k}} = {{zero}}$. Il massimo è a metà.\n\n${{zero}} : 2 = {{prezzo}}$",
+  "incasso.sol": "L’incasso è prezzo per biglietti venduti: $x({{n}} - {{k}}x)$. È una parabola rivolta verso il basso.\n\nVale zero per $x$ uguale a $0$ e per $x$ uguale a ${{n}} : {{k}} = {{zero}}$. Il massimo è a metà: ${{zero}} : 2 = {{prezzo}}$ euro.\n\nA quel prezzo si vendono ${{n}} - {{k}} \\cdot {{prezzo}} = {{venduti}}$ biglietti.\n\n${{prezzo}} \\cdot {{venduti}} = {{valore}}$",
+  "quadrati": "Due numeri hanno somma ${{s}}$. Qual è il valore **più piccolo** che può avere la somma dei loro **quadrati**?",
+  "quadrati.sol": "Se un numero è $x$, l’altro è ${{s}} - x$. La somma dei quadrati è $x^2 + ({{s}} - x)^2$: una parabola rivolta verso l’alto.\n\nScambiando i due numeri il risultato non cambia, quindi il vertice è dove sono uguali: ${{s}} : 2 = {{m}}$.\n\n${{m}}^2 + {{m}}^2 = {{q}} + {{q}} = {{valore}}$",
+  "triangolo": "Un triangolo rettangolo ha i cateti di ${{b}}$ cm e ${{h}}$ cm. Dentro si ritaglia un rettangolo con due lati sui cateti e un vertice sull’ipotenusa. Qual è la sua **area massima**, in centimetri quadrati?",
+  "triangolo.sol": "Se il lato sul primo cateto è $x$, l’altro lato cala in modo lineare: vale ${{h}}$ quando $x$ è $0$ e $0$ quando $x$ è ${{b}}$.\n\nL’area è il prodotto dei due lati: una parabola con zeri in $0$ e in ${{b}}$. Il massimo è a metà: ${{b}} : 2 = {{x}}$. L’altro lato è la metà del suo cateto: ${{h}} : 2 = {{y}}$.\n\n${{x}} \\cdot {{y}} = {{valore}}$"
+}

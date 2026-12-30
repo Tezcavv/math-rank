@@ -1,0 +1,12 @@
+{
+  "se": "se",
+  "calcola": "È data la funzione $f(x) = {{f}}$\n\nQuanto vale $f({{x1}}) + f({{x2}})$?",
+  "calcola.sol": "Per ogni numero scegli **una sola** formula, guardando da che parte sta rispetto a ${{p}}$.\n\n${{x1}}$ è minore di ${{p}}$: si usa la prima, ${{primo}}$.\n\n${{x2}}$ non è minore di ${{p}}$: si usa la seconda, ${{secondo}}$.\n\n${{somma}}$",
+  "scaglioni": "L’acqua costa ${{m1}}$ euro al metro cubo per i primi ${{soglia}}$ metri cubi. Quelli **oltre** questa soglia costano ${{m2}}$ euro l’uno. Quanto si spende, in euro, per ${{x}}$ metri cubi?",
+  "scaglioni.sol": "Il prezzo più alto vale solo per la parte oltre la soglia, non per tutto.\n\nFino alla soglia: ${{m1}} \\cdot {{soglia}} = {{parte}}$. Oltre: ${{x}} - {{soglia}} = {{oltre}}$ metri cubi, cioè ${{m2}} \\cdot {{oltre}} = {{resto}}$.\n\n${{parte}} + {{resto}} = {{valore}}$",
+  "salto": "È data la funzione $f(x) = {{f}}$\n\nPer quale valore di $k$ il grafico **non ha salti**?",
+  "salto.sol": "I due tratti devono arrivare alla stessa altezza in ${{p}}$.\n\nIl primo tratto arriva a ${{primo}}$.\n\nIl secondo parte da: ${{equazione}}$\n\n$k = {{k}}$",
+  "equazione": "È data la funzione $f(x) = {{f}}$\n\nPer quali $x$ si ha $f(x)$ uguale a ${{k}}$? Se sono più di uno, separali con un punto e virgola.",
+  "equazioneDue.sol": "Risolvi un’equazione per ogni tratto e controlla che la soluzione appartenga a quel tratto.\n\nDal primo tratto si ottiene ${{x1}}$, che è minore di ${{p}}$: va bene.\n\nDal secondo si ottiene ${{x2}}$, che non è minore di ${{p}}$: va bene.\n\nLe soluzioni sono $x = {{x1}}$ e $x = {{x2}}$",
+  "equazioneUna.sol": "Risolvi un’equazione per ogni tratto e controlla che la soluzione appartenga a quel tratto.\n\nDal primo tratto si ottiene ${{x1}}$, che è minore di ${{p}}$: va bene.\n\nDal secondo si ottiene ${{x2}}$, ma la seconda formula vale solo da ${{p}}$ in poi: va **scartata**.\n\nLa soluzione è $x = {{x1}}$"
+}

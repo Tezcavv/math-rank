@@ -1,0 +1,69 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figuraLarga, piano } from '../../../src/exercises/figure';
+import { curva } from '../../../src/exercises/grafici';
+
+## L’idea
+
+Molte funzioni nascono da tre forme di base. Conviene riconoscerle subito.
+
+**Il quadrato**, $x^2$. È una parabola: scende, tocca lo zero, poi risale sempre più in fretta. Non è mai negativo.
+
+<Disegno figura={figuraLarga('Parabola rivolta verso l’alto con il punto più basso nell’origine.', piano(-6, 6), curva((x) => x * x, -6, 6))} />
+
+**Il valore assoluto**, $|x|$. È la distanza da zero: lascia com’è un numero positivo e toglie il meno a uno negativo. Il grafico è una punta.
+
+<Disegno figura={figuraLarga('Grafico a forma di V con la punta nell’origine.', piano(-6, 6), curva((x) => Math.abs(x), -6, 6))} />
+
+**Il reciproco**, $\frac{1}{x}$. Ha due rami e non esiste per $x$ uguale a $0$, perché non si può dividere per zero. Più $x$ si allontana da zero, più il risultato si avvicina a zero, senza raggiungerlo.
+
+<Disegno figura={figuraLarga('Curva con due rami: uno in alto a destra e uno in basso a sinistra. Non tocca gli assi.', piano(-6, 6), curva((x) => 1 / x, -6, 6, -6, -0.05), curva((x) => 1 / x, -6, 6, 0.05, 6))} />
+
+## Esempi svolti
+
+### Calcolare con il valore assoluto
+
+Quanto vale $|2x - 7| + 3$ per $x$ uguale a $1$? Prima si calcola dentro le barre: $2 \cdot 1 - 7 = -5$. Poi si prende il valore assoluto, $5$. Infine si aggiunge il resto.
+
+$$
+|2 \cdot 1 - 7| + 3 = 5 + 3 = 8
+$$
+
+### Un’equazione con due soluzioni
+
+{/* verifica: 6; -2 */}
+
+$$
+|x - 2| = 4
+$$
+
+$|x - 2|$ è la distanza tra $x$ e $2$. I numeri a distanza $4$ da $2$ sono $2 + 4 = 6$ e $2 - 4 = -2$.
+
+### Disequazioni
+
+$|x| < 3$ chiede i numeri che distano da zero **meno** di $3$: stanno in mezzo.
+
+$$
+-3 < x < 3
+$$
+
+$|x| > 3$ chiede quelli più lontani: stanno all’esterno.
+
+$$
+x < -3 \lor x > 3
+$$
+
+### Confrontare due grafici
+
+{/* verifica: 0; 3 */}
+
+Quando $x^2$ è minore di $3x$? I grafici si incontrano dove $x^2 = 3x$, cioè in $0$ e in $3$. Prova un numero in mezzo, $1$: il quadrato è $1$, l’altro è $3$. Tra i due incontri il quadrato è più piccolo.
+
+$$
+0 < x < 3
+$$
+
+## Errori tipici
+
+- **Togliere il meno prima di calcolare.** $|2 - 7|$ non è $2 + 7$: prima si fa la sottrazione.
+- **Fermarsi a una soluzione** in un’equazione con il valore assoluto.
+- **Dividere per $x$** in $x^2 < 3x$. Se $x$ è negativo il verso cambia: meglio confrontare i grafici.

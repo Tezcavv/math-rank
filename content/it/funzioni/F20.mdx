@@ -1,0 +1,56 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figuraLarga } from '../../../src/exercises/figure';
+import { assi } from '../../../src/exercises/grafici';
+
+## L’idea
+
+«Qual è l’area più grande?» «Quale prezzo rende di più?» Sono problemi di **massimo**. Se la quantità da studiare è un trinomio di secondo grado, la risposta è nel **vertice** della parabola.
+
+Il metodo ha quattro passi.
+
+1. Chiama $x$ la quantità che puoi scegliere.
+2. Scrivi con $x$ la quantità da rendere massima o minima.
+3. Trova la $x$ del vertice. Se conosci i due zeri, sta a **metà**.
+4. Rileggi la domanda: chiede $x$ oppure il valore massimo?
+
+<Disegno figura={figuraLarga('Parabola rivolta verso il basso: l’area vale 0 per base 0 e per base 10, ed è massima, 25, per base 5.', assi({ nome: 'base', massimo: 10, passo: 1 }, { nome: 'area', massimo: 30, passo: 5 }, { spezzate: [[[0, 0], [0.5, 4.75], [1, 9], [1.5, 12.75], [2, 16], [2.5, 18.75], [3, 21], [3.5, 22.75], [4, 24], [4.5, 24.75], [5, 25], [5.5, 24.75], [6, 24], [6.5, 22.75], [7, 21], [7.5, 18.75], [8, 16], [8.5, 12.75], [9, 9], [9.5, 4.75], [10, 0]]], punti: [[5, 25]] }))} />
+
+## Esempi svolti
+
+### Il recinto
+
+Con $20$ metri di rete si recinta un orto rettangolare. Base e altezza insieme fanno $20 : 2 = 10$ metri. Se la base è $x$, l’altezza è $10 - x$ e l’area è:
+
+$$
+x(10 - x)
+$$
+
+Vale zero per $x$ uguale a $0$ e a $10$. Il massimo è a metà: $10 : 2 = 5$. L’area massima è:
+
+$$
+5 \cdot (10 - 5) = 25
+$$
+
+A parità di perimetro, il rettangolo più grande è il quadrato.
+
+### Il prezzo migliore
+
+Se una tazza costa $x$ euro, se ne vendono $80 - 4x$. L’incasso è prezzo per quantità, $x(80 - 4x)$. Gli zeri sono $0$ e $80 : 4 = 20$: il prezzo migliore è $20 : 2 = 10$ euro.
+
+A quel prezzo si vendono $80 - 4 \cdot 10 = 40$ tazze. L’incasso è $10 \cdot 40 = 400$ euro.
+
+### Un minimo
+
+Qual è il valore più piccolo di $x^2 - 8x + 21$? La parabola è rivolta verso l’alto. La $x$ del vertice è $-\frac{-8}{2} = 4$.
+
+$$
+4^2 - 8 \cdot 4 + 21 = 5
+$$
+
+Il valore minimo è $5$, e si ottiene per $x$ uguale a $4$.
+
+## Errori tipici
+
+- **Rispondere con $x$ quando è chiesto il valore massimo**, o il contrario.
+- **Credere che il prezzo più alto dia l’incasso più alto.** Aumentando il prezzo si vende di meno.
+- **Dimenticare un vincolo.** Se il recinto è lungo un muro, la rete copre tre lati e la formula cambia.
