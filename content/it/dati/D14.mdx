@@ -1,0 +1,45 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figuraLarga } from '../../../src/exercises/figure';
+import { barre } from '../../../src/exercises/grafici';
+
+## L’idea
+
+In questi problemi si mescolano grafici, medie, combinazioni e probabilità. Conviene procedere così:
+
+1. leggi la domanda e chiediti **che cosa** vuole: un totale, una differenza, una media, una probabilità;
+2. prendi dal grafico o dalla tabella **solo** i numeri che servono;
+3. fai un calcolo alla volta e scrivi che cosa hai trovato.
+
+## Esempi svolti
+
+### Un grafico e una media
+
+<Disegno figura={figuraLarga('Grafico a barre con le pagine lette. Lunedì 8, martedì 4, mercoledì 10, giovedì 6.', barre(['lun', 'mar', 'mer', 'gio'], [8, 4, 10, 6], 2))} />
+
+Quante pagine servono venerdì per avere una media di $8$? In cinque giorni devono essere $5 \cdot 8 = 40$. Finora sono $8 + 4 + 10 + 6 = 28$.
+
+$$
+40 - 28 = 12
+$$
+
+### Percentuali da confrontare
+
+Su $300$ persone, il $45\%$ sceglie il mare e il $25\%$ i monti. Quante in più scelgono il mare? La differenza è $45 - 25 = 20$ punti percentuali.
+
+$$
+300 \cdot 20 : 100 = 60
+$$
+
+### Combinazioni e probabilità
+
+Hai $4$ magliette, una bianca, e $5$ pantaloni, $2$ neri. Ti vesti al buio. Gli abbinamenti sono $4 \cdot 5 = 20$. Quelli con la maglietta bianca e i pantaloni neri sono $2$. La probabilità è:
+
+$$
+\frac{2}{20} = \frac{1}{10}
+$$
+
+## Errori tipici
+
+- **Calcolare prima di aver capito la domanda.** Un numero giusto può rispondere a una domanda diversa.
+- **Dimenticare un passaggio.** Se hai trovato il totale, chiediti se era quello che volevi.
+- **Non controllare se il risultato è possibile.** Una probabilità più grande di $1$ o una media fuori dai dati sono segnali di errore.

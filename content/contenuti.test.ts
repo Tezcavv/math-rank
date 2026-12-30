@@ -22,8 +22,8 @@ describe('mappa degli argomenti', () => {
   });
 
   test('ogni rank di una materia ha almeno 5 argomenti e uno per la domanda finale', () => {
-    for (const materia of ['numeri', 'algebra', 'geometria']) {
-      for (const rank of ['bronze', 'silver', 'gold']) {
+    for (const materia of ['numeri', 'algebra', 'geometria', 'dati']) {
+      for (const rank of materia === 'dati' ? ['bronze'] : ['bronze', 'silver', 'gold']) {
         const gruppo = argomenti.filter((argomento) => argomento.materia === materia && argomento.rank === rank);
         expect(gruppo.length).toBeGreaterThanOrEqual(5);
         expect(gruppo.filter(({ finale }) => finale)).toHaveLength(1);
@@ -53,7 +53,7 @@ describe('mappa degli argomenti', () => {
   });
 });
 
-const lezioni = ['algebra', 'numeri', 'geometria'].flatMap((materia) => {
+const lezioni = ['algebra', 'numeri', 'geometria', 'dati'].flatMap((materia) => {
   const cartella = new URL(`./it/${materia}/`, import.meta.url);
   try {
     return readdirSync(cartella).filter((nome) => nome.endsWith('.mdx')).map((nome) => ({ nome, testo: readFileSync(new URL(nome, cartella), 'utf8') }));

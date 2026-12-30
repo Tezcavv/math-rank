@@ -1,0 +1,12 @@
+{
+  "rossa": "In un sacchetto ci sono ${{a}}$ palline rosse e ${{b}}$ blu. Ne prendi una senza guardare. Qual è la **probabilità** che sia rossa? Scrivi una frazione ridotta ai minimi termini.",
+  "unaRossa": "In un sacchetto ci sono $1$ pallina rossa e ${{b}}$ blu. Ne prendi una senza guardare. Qual è la **probabilità** che sia rossa? Scrivi una frazione ridotta ai minimi termini.",
+  "rossa.sol": "Sopra vanno i casi favorevoli, le ${{a}}$ rosse. Sotto vanno **tutte** le palline: ${{a}} + {{b}} = {{n}}$.\n\n${{passaggi}}$",
+  "ruota": "Una ruota ha ${{n}}$ settori uguali, numerati da $1$ a ${{n}}$. Qual è la **probabilità** che esca un numero più grande di ${{k}}$? Scrivi una frazione ridotta ai minimi termini.",
+  "ruota.sol": "I numeri che vanno bene sono ${{n}} - {{k}} = {{f}}$, su ${{n}}$ in tutto.\n\n${{passaggi}}$",
+  "quante": "In un sacchetto ci sono ${{n}}$ palline. La probabilità di prenderne una rossa è ${{f}}$. Quante sono le palline **rosse**?",
+  "quante.sol": "Le rosse sono ${{f}}$ di ${{n}}$. Una parte vale ${{n}} : {{b}} = {{k}}$.\n\n${{k}} \\cdot {{a}} = {{valore}}$",
+  "aggiungi": "In un sacchetto ci sono ${{n}}$ palline e ${{a}}$ sono rosse. Quante palline **rosse** devi aggiungere perché la probabilità di prenderne una rossa diventi $\\frac{1}{2}$?",
+  "aggiungiUna": "In un sacchetto ci sono ${{n}}$ palline e una sola è rossa. Quante palline **rosse** devi aggiungere perché la probabilità di prenderne una rossa diventi $\\frac{1}{2}$?",
+  "aggiungi.sol": "La probabilità è $\\frac{1}{2}$ quando le rosse sono tante quante le altre. Le altre sono ${{n}} - {{a}} = {{b}}$.\n\n${{b}} - {{a}} = {{valore}}$"
+}

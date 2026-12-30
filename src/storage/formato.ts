@@ -9,7 +9,10 @@ import type {
 import { ELO_MINIMO, GRANDMASTER, type StatoMateria } from '../domain/rank';
 import type { StatoTest } from '../domain/testIniziale';
 
-const VERSIONE = 3;
+const VERSIONE = 4;
+
+/** Una materia aggiunta da un aggiornamento, ancora da iniziare. */
+const MATERIA_NUOVA = { stato: null, test: null, domanda: null, registro: [] };
 
 /** Contenuto del file esportato. L'intestazione serve a riconoscere i file di quest'app. */
 const TIPO_FILE = 'studio-matematica-progressi';
@@ -54,10 +57,9 @@ const MIGRAZIONI: Record<number, (dati: Grezzo) => Grezzo> = {
     return { ...dati, materie: Object.fromEntries(materie) };
   },
   // Si aggiunge Geometria, ancora da iniziare.
-  2: (dati) => ({
-    ...dati,
-    materie: { ...oggetto(dati['materie'], 'materie'), geometria: { stato: null, test: null, domanda: null, registro: [] } },
-  }),
+  2: (dati) => ({ ...dati, materie: { ...oggetto(dati['materie'], 'materie'), geometria: MATERIA_NUOVA } }),
+  // Si aggiunge Dati e Probabilità.
+  3: (dati) => ({ ...dati, materie: { ...oggetto(dati['materie'], 'materie'), dati: MATERIA_NUOVA } }),
 };
 
 export function migra(dati: Grezzo, migrazioni = MIGRAZIONI, versioneAttuale = VERSIONE): Grezzo {
@@ -86,6 +88,7 @@ export function leggiFormato(dati: unknown): Progressi {
       numeri: leggiMateria(oggetto(materie['numeri'], 'numeri')),
       algebra: leggiMateria(oggetto(materie['algebra'], 'algebra')),
       geometria: leggiMateria(oggetto(materie['geometria'], 'geometria')),
+      dati: leggiMateria(oggetto(materie['dati'], 'dati')),
     },
     padronanza: Object.fromEntries(
       Object.entries(oggetto(radice['padronanza'], 'padronanza')).map(([id, valore]) => [

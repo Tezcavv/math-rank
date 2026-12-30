@@ -99,5 +99,19 @@
   {"id":"G34","materia":"geometria","rank":"gold","entra":"IV","prerequisiti":["G32"],"classe":"2ª superiore, completo"},
   {"id":"G35","materia":"geometria","rank":"gold","entra":"IV","prerequisiti":["G20","N15"],"classe":"2ª superiore, completo"},
   {"id":"G36","materia":"geometria","rank":"gold","entra":"IV","prerequisiti":["G23"],"classe":"2ª superiore, completo"},
-  {"id":"G37","materia":"geometria","rank":"gold","entra":"I","finale":true,"prerequisiti":["G30","G31","G33","G34","G35","G36"],"classe":"Problemi misti"}
+  {"id":"G37","materia":"geometria","rank":"gold","entra":"I","finale":true,"prerequisiti":["G30","G31","G33","G34","G35","G36"],"classe":"Problemi misti"},
+  {"id":"D01","materia":"dati","rank":"bronze","entra":"V","prerequisiti":["B01"],"classe":"1ª elementare"},
+  {"id":"D02","materia":"dati","rank":"bronze","entra":"V","prerequisiti":["D01"],"classe":"1ª elementare"},
+  {"id":"D03","materia":"dati","rank":"bronze","entra":"V","prerequisiti":[],"classe":"1ª elementare"},
+  {"id":"D04","materia":"dati","rank":"bronze","entra":"IV","prerequisiti":["D01","B07"],"classe":"2ª elementare"},
+  {"id":"D05","materia":"dati","rank":"bronze","entra":"IV","prerequisiti":["D02","B07"],"classe":"2ª elementare"},
+  {"id":"D06","materia":"dati","rank":"bronze","entra":"III","prerequisiti":["D04"],"classe":"3ª elementare"},
+  {"id":"D07","materia":"dati","rank":"bronze","entra":"III","prerequisiti":["D05","B08"],"classe":"3ª elementare"},
+  {"id":"D08","materia":"dati","rank":"bronze","entra":"III","prerequisiti":["D03"],"classe":"3ª elementare"},
+  {"id":"D09","materia":"dati","rank":"bronze","entra":"II","prerequisiti":["D07","B11"],"classe":"4ª elementare"},
+  {"id":"D10","materia":"dati","rank":"bronze","entra":"II","prerequisiti":["D04","B08"],"classe":"4ª elementare"},
+  {"id":"D11","materia":"dati","rank":"bronze","entra":"I","prerequisiti":["D07"],"classe":"5ª elementare"},
+  {"id":"D12","materia":"dati","rank":"bronze","entra":"I","prerequisiti":["D08","B16"],"classe":"5ª elementare"},
+  {"id":"D13","materia":"dati","rank":"bronze","entra":"I","prerequisiti":["D07","B19"],"classe":"5ª elementare"},
+  {"id":"D14","materia":"dati","rank":"bronze","entra":"I","finale":true,"prerequisiti":["D09","D10","D11","D12","D13"],"classe":"5ª elementare"}
 ]

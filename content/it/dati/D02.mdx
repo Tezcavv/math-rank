@@ -1,0 +1,51 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figuraLarga } from '../../../src/exercises/figure';
+import { simboli } from '../../../src/exercises/grafici';
+
+## L’idea
+
+Un grafico con i simboli mostra quante cose ci sono in ogni gruppo. Ogni gruppo ha la sua riga. Più la riga è lunga, più cose ci sono.
+
+<Disegno figura={figuraLarga('Grafico con i dischetti, ognuno vale 1. Mele 6, pere 4, kiwi 2.', simboli(['mele', 'pere', 'kiwi'], [6, 4, 2]))} />
+
+Prima di leggere controlla sempre **quanto vale un simbolo**. Qui ogni dischetto vale $1$: ci sono $6$ mele, $4$ pere e $2$ kiwi.
+
+## Esempi svolti
+
+### Due gruppi insieme
+
+Quanto fanno mele e pere?
+
+$$
+6 + 4 = 10
+$$
+
+### Quanto è più lunga una riga
+
+Di quanto le mele superano i kiwi? Puoi contare i dischetti in più, oppure fare la differenza.
+
+$$
+6 - 2 = 4
+$$
+
+### Tutto il grafico
+
+$$
+6 + 4 + 2 = 12
+$$
+
+### Quando un simbolo vale di più
+
+Se nello stesso grafico ogni dischetto valesse $5$, le mele sarebbero:
+
+$$
+6 \cdot 5 = 30
+$$
+
+I kiwi sarebbero $2 \cdot 5 = 10$. Il disegno è lo stesso, i numeri no.
+
+## Errori tipici
+
+- **Non guardare quanto vale un simbolo.** Contare i dischetti basta solo se ognuno vale $1$.
+- **Sommare quando si chiede la differenza.** «Di quanto supera» vuol dire «quanti in più».
+- **Leggere la riga sbagliata.** Segui il nome con il dito fino alla fine della riga.

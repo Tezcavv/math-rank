@@ -1,0 +1,14 @@
+{
+  "colori": "rosso;blu;verde",
+  "colore": "In un sacchetto ci sono ${{a}}$ palline rosse, ${{b}}$ blu e ${{c}}$ verdi. Ne prendi una senza guardare. Quale colore è **più probabile**?",
+  "colore.sol": "È più probabile il colore con più palline: qui sono ${{massimo}}$, di colore **{{colore}}**.",
+  "pari": "In un sacchetto ci sono ${{a}}$ palline rosse e ${{b}}$ blu. Quante palline **rosse** devi aggiungere perché rosso e blu siano ugualmente probabili?",
+  "pari.sol": "Sono ugualmente probabili quando le palline dei due colori sono tante uguali.\n\n${{b}} - {{a}} = {{valore}}$",
+  "supera": "In un sacchetto ci sono ${{a}}$ palline rosse e ${{b}}$ blu. Qual è il numero più piccolo di palline **blu** da aggiungere perché il blu diventi **più probabile** del rosso?",
+  "supera.sol": "Per avere tante blu quante rosse ne servono ${{a}} - {{b}} = {{d}}$. A quel punto i colori sono pari: ne serve ancora una.\n\n${{d}} + 1 = {{valore}}$",
+  "sacchetti": "Nel primo sacchetto ci sono ${{a}}$ palline rosse e ${{b}}$ blu. Nel secondo le rosse sono ${{ka}}$. Quante blu devono esserci nel secondo perché la rossa sia ugualmente probabile **nei due sacchetti**?",
+  "sacchettiUna": "Nel primo sacchetto ci sono $1$ pallina rossa e ${{b}}$ blu. Nel secondo le rosse sono ${{ka}}$. Quante blu devono esserci nel secondo perché la rossa sia ugualmente probabile **nei due sacchetti**?",
+  "sacchetti.sol": "Le rosse passano da ${{a}}$ a ${{ka}}$: sono ${{ka}} : {{a}} = {{k}}$ volte tanto. Anche le blu devono essere ${{k}}$ volte tanto.\n\n${{b}} \\cdot {{k}} = {{valore}}$",
+  "altri": "In un sacchetto ci sono ${{a}}$ palline rosse, ${{b}}$ blu e ${{c}}$ verdi. Quante **rosse** devi aggiungere perché prendere una rossa sia probabile quanto **non** prenderla?",
+  "altri.sol": "Le rosse devono essere tante quante tutte le altre insieme: ${{b}} + {{c}} = {{p}}$.\n\n${{p}} - {{a}} = {{valore}}$"
+}

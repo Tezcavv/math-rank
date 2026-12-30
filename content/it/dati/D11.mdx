@@ -1,0 +1,53 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figuraLarga } from '../../../src/exercises/figure';
+import { linee } from '../../../src/exercises/grafici';
+
+## L’idea
+
+Un **grafico a linee** mostra come una cosa **cambia nel tempo**. In basso c’è il tempo, a sinistra il valore.
+
+<Disegno figura={figuraLarga('Grafico a linee con i visitatori. Lunedì 10, martedì 25, mercoledì 20, giovedì 35, venerdì 30.', linee(['lun', 'mar', 'mer', 'gio', 'ven'], [10, 25, 20, 35, 30], 5))} />
+
+- Se la linea **sale**, il valore aumenta.
+- Se **scende**, diminuisce.
+- Più è **ripida**, più il cambiamento è veloce.
+
+## Esempi svolti
+
+### Confrontare due giorni
+
+Da lunedì a giovedì i visitatori passano da $10$ a $35$.
+
+$$
+35 - 10 = 25
+$$
+
+Quello che è successo in mezzo non cambia il risultato.
+
+### L’aumento più grande
+
+Confronta un giorno con il successivo. Da lunedì a martedì: $25 - 10 = 15$. Da mercoledì a giovedì: $35 - 20 = 15$. Sono uguali, quindi i due tratti sono ripidi allo stesso modo.
+
+### La media
+
+$$
+10 + 25 + 20 + 35 + 30 = 120
+$$
+
+$$
+120 : 5 = 24
+$$
+
+### In mezzo a due punti
+
+Alle $8$ ci sono $12$ gradi, alle $10$ ce ne sono $18$. Se la temperatura sale in modo regolare, alle $9$ è a metà strada. Sale di $18 - 12 = 6$ gradi in tutto, quindi di $3$ nella prima ora.
+
+$$
+12 + 3 = 15
+$$
+
+## Errori tipici
+
+- **Confondere «in alto» con «in aumento».** Un punto può essere in alto anche se la linea sta scendendo.
+- **Fidarsi troppo della linea tra due punti.** Il valore in mezzo è sicuro solo se il cambiamento è regolare.
+- **Non guardare la scala.** Le linee possono andare di $5$ in $5$ o di $100$ in $100$.

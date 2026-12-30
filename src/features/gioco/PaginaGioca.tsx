@@ -36,6 +36,7 @@ const CATALOGHI: Record<Materia, Catalogo> = {
   numeri: creaCatalogo('numeri'),
   algebra: creaCatalogo('algebra'),
   geometria: creaCatalogo('geometria'),
+  dati: creaCatalogo('dati'),
 };
 
 type Props = { materia: Materia; progressi: Progressi; aggiorna: Aggiorna };

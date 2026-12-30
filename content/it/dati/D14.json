@@ -1,0 +1,14 @@
+{
+  "giorni": "lun;mar;mer;gio;ven",
+  "nomi": "Anna;Luca;Sara;Marco;Elena;Paolo",
+  "media": "{{chi}} legge ogni giorno, da lunedì a venerdì. Il grafico mostra le pagine lette nei primi quattro giorni. Quante pagine deve leggere **venerdì** perché la media dei cinque giorni sia ${{media}}$?",
+  "media.fig": "Grafico a barre con le pagine lette: {{dati}}.",
+  "media.sol": "Con una media di ${{media}}$, in cinque giorni le pagine sono $5 \\cdot {{media}} = {{tutto}}$.\n\nNei primi quattro ne ha lette ${{a}} + {{b}} + {{c}} + {{d}} = {{p}}$.\n\n${{tutto}} - {{p}} = {{valore}}$",
+  "torta": "Il grafico a torta mostra {{cosa}}. Hanno risposto ${{n}}$ persone. Quante persone **in più** hanno scelto **{{x}}** rispetto a **{{y}}**?",
+  "torta.sol": "Tra le due fette ci sono ${{p}} - {{q}} = {{d}}$ punti percentuali. Basta calcolare il ${{d}}\\%$ del totale.\n\n${{n}} \\cdot {{d}} : 100 = {{valore}}$",
+  "vestiti": "Hai ${{a}}$ magliette, una sola è bianca, e ${{b}}$ pantaloni, ${{k}}$ sono neri. Ti vesti al buio, prendendo a caso una maglietta e un paio di pantaloni. Qual è la **probabilità** di avere la maglietta bianca **e** i pantaloni neri? Riduci ai minimi termini.",
+  "vestiti.sol": "Gli abbinamenti possibili sono ${{a}} \\cdot {{b}} = {{n}}$. Quelli che vanno bene hanno la maglietta bianca e uno dei ${{k}}$ pantaloni neri: sono ${{k}}$.\n\n${{passaggi}}$",
+  "tabella": "Tutte le cose finiscono in un sacco e se ne prende una a caso. Qual è la **probabilità** che venga dalla colonna **{{cosa}}**? Riduci ai minimi termini.",
+  "tabella.fig": "Tabella con le cose raccolte. {{dati}}.",
+  "tabella.sol": "Nella colonna {{cosa}} ci sono ${{x}} + {{y}} = {{p}}$ cose. In tutto sono ${{somma}} = {{n}}$.\n\n${{passaggi}}$"
+}

@@ -9,10 +9,7 @@ import { PulsanteLink } from '../../ui/Pulsante';
 import { nomeRank } from '../../ui/rank';
 import { Stemma } from '../../ui/Stemma';
 
-const IN_ARRIVO = [
-  { nome: 'funzioni', simbolo: '∫' },
-  { nome: 'dati', simbolo: 'σ' },
-] as const;
+const IN_ARRIVO = [{ nome: 'funzioni', simbolo: '∫' }] as const;
 
 export function PaginaHome({ progressi }: { progressi: Progressi }) {
   return (

@@ -1,0 +1,49 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figuraLarga } from '../../../src/exercises/figure';
+import { tabella } from '../../../src/exercises/grafici';
+
+## L’idea
+
+Hai $3$ magliette e $2$ pantaloni. In quanti modi ti puoi vestire? Ogni maglietta si può mettere con ogni paio di pantaloni.
+
+<Disegno figura={figuraLarga('Tabella degli abbinamenti: tre magliette, rossa, blu e verde, con pantaloni neri o grigi. Sei caselle numerate.', tabella([['', 'rossa', 'blu', 'verde'], ['neri', '1', '2', '3'], ['grigi', '4', '5', '6']]))} />
+
+Non serve elencarli tutti: basta **moltiplicare** le scelte.
+
+$$
+3 \cdot 2 = 6
+$$
+
+## Esempi svolti
+
+### Tre scelte
+
+Con $3$ magliette, $2$ pantaloni e $4$ cappelli:
+
+$$
+3 \cdot 2 \cdot 4 = 24
+$$
+
+### Senza ripetere
+
+Con le cifre $2$, $5$ e $8$, quanti numeri di due cifre diverse puoi scrivere? Per la prima hai $3$ scelte. Per la seconda ne restano $2$.
+
+$$
+3 \cdot 2 = 6
+$$
+
+Sono $25$, $28$, $52$, $58$, $82$ e $85$.
+
+### Le strette di mano
+
+Si incontrano $5$ persone e ognuna stringe la mano a tutte le altre. Ognuna fa $4$ strette: $5 \cdot 4 = 20$. Ma la stretta tra Anna e Luca è la stessa di quella tra Luca e Anna: così è contata due volte.
+
+$$
+20 : 2 = 10
+$$
+
+## Errori tipici
+
+- **Sommare invece di moltiplicare.** $3 + 2$ conta i vestiti nell’armadio, non gli abbinamenti.
+- **Dimenticare di dividere per due** quando l’ordine non conta, come nelle strette di mano.
+- **Dividere quando l’ordine conta.** $25$ e $52$ sono due numeri diversi.

@@ -4,7 +4,7 @@ import type { StatoMateria } from './rank';
 import type { StatoTest } from './testIniziale';
 
 /** Materie con contenuti giocabili. Le altre compaiono solo come "In arrivo". */
-export const MATERIE = ['numeri', 'algebra', 'geometria'] as const;
+export const MATERIE = ['numeri', 'algebra', 'geometria', 'dati'] as const;
 export type Materia = (typeof MATERIE)[number];
 
 /** Domanda aperta: resta la stessa anche ricaricando la pagina, così non si può evitare. */
@@ -32,7 +32,7 @@ export type Preferenze = { audio: boolean; effetti: 'sistema' | 'completi' | 'ri
 
 /** Tutto ciò che si salva sul dispositivo. Se cambia forma, serve una migrazione in src/storage/formato.ts. */
 export type Progressi = {
-  versione: 3;
+  versione: 4;
   materie: Record<Materia, ProgressiMateria>;
   /** Da 0 a 100 per argomento; assente significa 0. */
   padronanza: Record<string, number>;
@@ -42,8 +42,8 @@ export type Progressi = {
 export function nuoviProgressi(): Progressi {
   const vuota = (): ProgressiMateria => ({ stato: null, test: null, domanda: null, registro: [] });
   return {
-    versione: 3,
-    materie: { numeri: vuota(), algebra: vuota(), geometria: vuota() },
+    versione: 4,
+    materie: { numeri: vuota(), algebra: vuota(), geometria: vuota(), dati: vuota() },
     padronanza: {},
     preferenze: { audio: true, effetti: 'sistema' },
   };

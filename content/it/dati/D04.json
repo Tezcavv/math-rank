@@ -1,0 +1,16 @@
+{
+  "nomi": "Anna;Luca;Sara;Marco;Elena;Paolo",
+  "spiaggia": "sassi;vetri;perle",
+  "bosco": "foglie;pigne;funghi",
+  "orto": "fave;zucche;rape",
+  "base": "{{a}} e {{b}} raccolgono {{x}}, {{y}} e {{z}}. La tabella dice quanti ne ha ciascuno.",
+  "fig": "Tabella con le cose raccolte. {{dati}}.",
+  "riga": "Quante cose ha raccolto **in tutto {{chi}}**?",
+  "riga.sol": "Segui la riga di {{chi}} e somma i tre numeri: ${{a}} + {{b}} = {{p}}$.\n\n${{p}} + {{c}} = {{valore}}$",
+  "colonna": "Quanto fa il totale della colonna **{{cosa}}**?",
+  "colonna.sol": "Scendi lungo la colonna {{cosa}} e somma i due numeri.\n\n${{a}} + {{b}} = {{valore}}$",
+  "vuota": "In tutto {{chi}} ha ${{n}}$ cose. Quale numero va al posto del punto interrogativo, sotto **{{cosa}}**?",
+  "vuota.sol": "Nella riga di {{chi}} conosci due numeri: ${{a}} + {{b}} = {{p}}$.\n\nQuello che manca per arrivare al totale è il numero cercato.\n\n${{n}} - {{p}} = {{valore}}$",
+  "totali": "Insieme hanno ${{n}}$ cose, ma la riga di {{altro}} si è cancellata. Quante cose ha **{{altro}}** in tutto?",
+  "totali.sol": "{{chi}} ha ${{a}} + {{b}} + {{c}} = {{p}}$ cose.\n\nIl resto del totale è di chi manca.\n\n${{n}} - {{p}} = {{valore}}$"
+}

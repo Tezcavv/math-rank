@@ -251,5 +251,5 @@ test('un vecchio salvataggio con il rank Iron riparte da Bronze V', async ({ pag
   await rispondi(page, 'numeri', false);
   await expect(page.getByText(/LP$/).first()).toBeVisible();
   const progressi = await leggiProgressi(page);
-  expect(progressi).toMatchObject({ versione: 3, materie: { numeri: { stato: { elo: 500, divisione: 5 } } } });
+  expect(progressi).toMatchObject({ versione: 4, materie: { numeri: { stato: { elo: 500, divisione: 5 } } } });
 });

@@ -1,0 +1,13 @@
+{
+  "dischettiLibri": "In un grafico ogni dischetto vale ${{k}}$ libri. Quanti dischetti servono per rappresentare ${{tot}}$ libri?",
+  "dischettiAlberi": "In un grafico ogni dischetto vale ${{k}}$ alberi. Quanti dischetti servono per rappresentare ${{tot}}$ alberi?",
+  "dischetti.sol": "Devi vedere quante volte il ${{k}}$ sta nel ${{tot}}$.\n\n${{tot}} : {{k}} = {{valore}}$",
+  "mezzo": "Il grafico mostra {{cosa}}. Ogni dischetto vale ${{k}}$ e mezzo dischetto vale la metà. Quanto vale la riga **{{x}}**?",
+  "mezzo.fig": "Grafico con i dischetti, ognuno vale {{k}}. Dischetti per riga: {{dati}}.",
+  "mezzo.sol": "I dischetti interi sono ${{n}}$: ${{n}} \\cdot {{k}} = {{p}}$. Il mezzo dischetto vale ${{k}} : 2 = {{meta}}$.\n\n${{p}} + {{meta}} = {{valore}}$",
+  "linee": "Il grafico a barre mostra {{cosa}}: {{nomi}}. La cima della barra **{{x}}** sta a metà tra due linee. Quanto vale?",
+  "linee.fig": "Grafico a barre con una linea ogni {{passo}}. Altezza delle barre: {{dati}}.",
+  "linee.sol": "La barra {{x}} finisce tra ${{sotto}}$ e ${{sopra}}$. Tra una linea e l’altra ci sono ${{passo}}$, quindi a metà sono ${{meta}}$.\n\n${{sotto}} + {{meta}} = {{valore}}$",
+  "coperta": "Il grafico a barre mostra {{cosa}}. Manca la barra **{{x}}**. In tutto dovrebbero essere ${{n}}$. Quanto vale la barra che manca?",
+  "coperta.sol": "Leggi le tre barre e sommale: ${{a}} + {{b}} + {{c}} = {{p}}$.\n\n${{n}} - {{p}} = {{valore}}$"
+}
