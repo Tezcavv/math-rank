@@ -151,14 +151,18 @@ test('esportazione: il file si può importare di nuovo; un file estraneo non cam
 const lezioni = (lettera: string, quante: number) =>
   Array.from({ length: quante }, (_, i) => `#/lezione/${lettera}${String(i + 1).padStart(2, '0')}`);
 const PAGINE = {
-  'le schermate': ['', '#/profilo', '#/mappa/numeri', '#/mappa/algebra', '#/mappa/geometria', '#/gioca/numeri', '#/allenamento/A11'],
+  'le schermate': ['', '#/profilo', '#/mappa/numeri', '#/mappa/algebra', '#/mappa/geometria', '#/mappa/dati', '#/mappa/funzioni', '#/gioca/numeri', '#/allenamento/A11'],
   'gli esercizi con un disegno': ['G02', 'G06', 'G11', 'G23', 'G25', 'G28', 'G30', 'G33'].map((id) => `#/allenamento/${id}`),
+  'gli esercizi con un grafico': ['D02', 'D05', 'D07', 'D13', 'D17', 'D21', 'D24', 'D27', 'D30', 'F05', 'F11', 'F12', 'F15', 'F19'].map((id) => `#/allenamento/${id}`),
   'le lezioni di Numeri, Bronze': lezioni('B', 21),
   'le lezioni di Numeri': lezioni('N', 17),
   'le lezioni di Algebra, Bronze': lezioni('C', 12),
   'le lezioni di Algebra': lezioni('A', 14),
   'le lezioni di Geometria, prima parte': lezioni('G', 37).slice(0, 18),
   'le lezioni di Geometria, seconda parte': lezioni('G', 37).slice(18),
+  'le lezioni di Dati, prima parte': lezioni('D', 33).slice(0, 17),
+  'le lezioni di Dati, seconda parte': lezioni('D', 33).slice(17),
+  'le lezioni di Funzioni': lezioni('F', 21),
 };
 for (const [nome, percorsi] of Object.entries(PAGINE)) {
   test(`non scorrono in orizzontale: ${nome}`, async ({ page }) => {
