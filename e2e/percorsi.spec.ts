@@ -14,7 +14,7 @@ const corretta = (page: Page) => page.getByRole('heading', { name: 'Corretta', e
 test('dalla home alla mappa, alla lezione e alla mini-verifica', async ({ page }) => {
   await page.goto('./');
   await page.getByRole('link', { name: 'Argomenti' }).first().click();
-  await expect(page.getByRole('heading', { level: 3 })).toHaveCount(17);
+  await expect(page.getByRole('heading', { level: 3 })).toHaveCount(38);
   await page.getByRole('link', { name: 'Lezione: Percentuali' }).click();
   await expect(page.getByRole('heading', { name: 'Errori tipici' })).toBeVisible();
   await page.getByRole('button', { name: 'Mini-verifica' }).click();
@@ -152,6 +152,7 @@ const lezioni = (lettera: string, quante: number) =>
   Array.from({ length: quante }, (_, i) => `#/lezione/${lettera}${String(i + 1).padStart(2, '0')}`);
 const PAGINE = {
   'le schermate': ['', '#/profilo', '#/mappa/numeri', '#/mappa/algebra', '#/gioca/numeri', '#/allenamento/A11'],
+  'le lezioni di Numeri, Bronze': lezioni('B', 21),
   'le lezioni di Numeri': lezioni('N', 17),
   'le lezioni di Algebra': lezioni('A', 14),
 };

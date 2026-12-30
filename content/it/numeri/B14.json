@@ -1,0 +1,19 @@
+{
+  "cifra": "Nel numero ${{n}}$, quanto **vale** la cifra ${{cifra}}$?",
+  "cifra.sol": "La cifra ${{cifra}}$ sta al posto delle {{nome}}: ognuna vale ${{peso}}$.\n\n${{cifra}} \\cdot {{peso}} = {{valore}}$",
+  "posto.1": "decine",
+  "posto.2": "centinaia",
+  "posto.3": "migliaia",
+  "posto.4": "decine di migliaia",
+  "posto.5": "centinaia di migliaia",
+  "arrotonda": "Arrotonda ${{n}}$ {{nome}}.",
+  "a.10": "alle decine",
+  "a.100": "alle centinaia",
+  "a.1000": "alle migliaia",
+  "arrotonda.sol": "${{n}}$ sta tra ${{basso}}$ e ${{alto}}$. Guarda quale è più vicino: ${{n}} - {{basso}} = {{sotto}}$ e ${{alto}} - {{n}} = {{sopra}}$.\n\nIl più vicino è ${{valore}}$",
+  "calcola": "Calcola. $$ {{e}} $$",
+  "per.sol": "Moltiplicare per ${{p}}$ sposta ogni cifra a sinistra: aggiungi in fondo tanti zeri quanti sono quelli di ${{p}}$.\n\n${{passaggi}}$",
+  "diviso.sol": "Dividere per ${{p}}$ sposta ogni cifra a destra: togli in fondo tanti zeri quanti sono quelli di ${{p}}$.\n\n${{passaggi}}$",
+  "stima": "Vuoi stimare ${{a}} \\cdot {{b}}$ a mente. Arrotonda i due numeri alle decine e moltiplica. Che stima ottieni?",
+  "stima.sol": "${{a}}$ si arrotonda a ${{p}}$, ${{b}}$ si arrotonda a ${{q}}$. Moltiplica le cifre e poi rimetti gli zeri.\n\n${{passaggi}}$"
+}

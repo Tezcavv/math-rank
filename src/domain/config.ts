@@ -20,6 +20,8 @@ export const GIOCO = {
     /** Le domande sono centrate 150 punti sotto la soglia, con scarto massimo di 50. */
     distanzaDallaSoglia: 150,
     scartoLivello: 50,
+    /** Entrano nella serie gli argomenti che hanno un esercizio entro questa distanza dal livello delle domande. */
+    distanzaMassimaArgomento: 100,
     /** L'ultima domanda combina più argomenti ed è più difficile: divisione I. */
     distanzaFinaleDallaSoglia: 50,
   },

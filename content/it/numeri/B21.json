@@ -1,0 +1,10 @@
+{
+  "spesa": "Compri ${{w}}$ kg di frutta a ${{p}}$ € al chilo e ${{k}}$ bottiglie da ${{q}}$ € l’una. Paghi con $30$ €. Quanti euro ricevi di resto?",
+  "spesa.sol": "La frutta: ${{p1}}$ €.\n\nLe bottiglie: ${{p2}}$ €.\n\nIn tutto: ${{p3}}$ €.\n\nIl resto: ${{p4}}$",
+  "magliette": "Compri ${{k}}$ magliette da ${{n}}$ € l’una. Alla cassa ti fanno uno sconto del ${{p}}\\%$ sul totale. Quanti euro paghi?",
+  "magliette.sol": "Senza sconto: ${{k}} \\cdot {{n}} = {{tot}}$ €.\n\nIl ${{p}}\\%$ corrisponde a ${{f}}$: lo sconto è ${{tot}} : {{b}} = {{s}}$ €.\n\nPaghi ${{tot}} - {{s}} = {{valore}}$",
+  "viaggio": "La tua auto percorre ${{r}}$ km con un litro di benzina. La benzina costa ${{p}}$ € al litro. Quanti euro spendi per un viaggio di ${{d}}$ km?",
+  "viaggio.sol": "Prima trova i litri: ${{d}} : {{r}} = {{l}}$.\n\nPoi il costo: ${{l}} \\cdot {{p}} = {{valore}}$",
+  "stipendio": "Hai uno stipendio di ${{n}}$ €. Ne usi ${{f}}$ per la casa. Poi, **di quello che resta**, usi il ${{q}}\\%$ per la spesa. Quanti euro ti rimangono?",
+  "stipendio.sol": "Per la casa: ${{p1}}$ €. Restano ${{p2}}$ €.\n\nIl ${{q}}\\%$ va calcolato su quello che resta: ${{p3}}$ €.\n\nTi rimangono ${{p4}}$"
+}

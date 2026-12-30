@@ -1,0 +1,17 @@
+{
+  "farina": "Una ricetta richiede ${{n}}$ g di farina. Ne hai solo ${{f}}$. Quanti grammi hai?",
+  "strada": "Un percorso è lungo ${{n}}$ km e ne hai fatti ${{f}}$. Quanti chilometri hai percorso?",
+  "soldi": "Hai ${{n}}$ € e ne spendi ${{f}}$. Quanti euro spendi?",
+  "quantita.sol": "Il denominatore dice in quante parti dividere, il numeratore quante prenderne.\n\n${{n}} : {{b}} = {{parte}}$\n\n${{parte}} \\cdot {{a}} = {{valore}}$",
+  "quanteParti": "Quante fette grandi ${{f}}$ di pizza si ricavano da ${{k}}$ pizze intere?",
+  "quanteParti.sol": "Da ogni pizza si ricavano ${{b}}$ fette.\n\n${{k}} \\cdot {{b}} = {{valore}}$",
+  "confronto": "Quale di queste due frazioni è la più grande? Scrivila. ${{f1}}$ ; ${{f2}}$",
+  "stessoSotto.sol": "Le parti sono grandi uguali, perché il denominatore è lo stesso: vince chi ne ha di più.\n\n${{grande}} > {{piccola}}$\n\nLa più grande è ${{grande}}$",
+  "stessoSopra.sol": "Il numero di parti è lo stesso. Se l’intero è diviso in **meno** parti, ognuna è più grande.\n\n${{grande}} > {{piccola}}$\n\nLa più grande è ${{grande}}$",
+  "altri": "In un’azienda lavorano ${{n}}$ persone. ${{f}}$ vengono in auto, le altre a piedi. Quante vengono **a piedi**?",
+  "altri.sol": "In auto: ${{n}} : {{b}} \\cdot {{a}} = {{parte}} \\cdot {{a}} = {{presi}}$.\n\nTutte le altre a piedi: ${{n}} - {{presi}} = {{valore}}$",
+  "dueSpese": "Hai ${{n}}$ €. Ne spendi ${{f}}$ per un regalo e poi altri ${{c}}$ € per il pranzo. Quanti euro ti restano?",
+  "dueSpese.sol": "Il regalo costa ${{n}} : {{b}} \\cdot {{a}} = {{parte}} \\cdot {{a}} = {{spesi}}$ €. Restano ${{n}} - {{spesi}} = {{resto}}$ €.\n\nTogli il pranzo: ${{resto}} - {{c}} = {{valore}}$",
+  "contrario": "I ${{f}}$ di un numero valgono ${{p}}$. Qual è il numero?",
+  "contrario.sol": "${{p}}$ è fatto di ${{a}}$ parti: una vale ${{p}} : {{a}} = {{parte}}$.\n\nL’intero ha ${{b}}$ parti: ${{parte}} \\cdot {{b}} = {{valore}}$"
+}

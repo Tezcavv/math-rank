@@ -1,0 +1,13 @@
+{
+  "scrivi": "Scrivi in cifre il numero formato da ${{u}}$ unità, ${{d}}$ decimi e ${{c}}$ centesimi.",
+  "scrivi.sol": "La prima cifra dopo la virgola indica i decimi, la seconda i centesimi.\n\n${{u}} + {{decimi}} + {{centesimi}} = {{valore}}$",
+  "senzaDecimi": "Scrivi in cifre il numero formato da ${{u}}$ unità e ${{c}}$ centesimi.",
+  "senzaDecimi.sol": "Non ci sono decimi: subito dopo la virgola va uno $0$. I centesimi stanno al secondo posto.\n\n${{u}} + {{centesimi}} = {{valore}}$",
+  "confronto": "Quale di questi numeri è il più grande? Scrivilo. ${{n1}}$ ; ${{n2}}$ ; ${{n3}}$",
+  "confronto.sol": "Scrivili tutti con due cifre dopo la virgola, aggiungendo uno zero se serve. Ora il confronto è facile: ${{ordine}}$.\n\nIl più grande è ${{valore}}$",
+  "calcola": "Calcola. $$ {{e}} $$",
+  "somma.sol": "Metti in colonna le virgole, una sotto l’altra, e completa con gli zeri.\n\n${{passaggi}}$",
+  "differenza.sol": "Metti in colonna le virgole e completa con gli zeri: senza, è facile sbagliare i prestiti.\n\n${{passaggi}}$",
+  "manca": "Quale numero va al posto di $x$? $$ {{e}} $$",
+  "manca.sol": "Togli dal totale la parte che conosci, con le virgole in colonna.\n\n$x = {{totale}} - {{b}} = {{valore}}$"
+}

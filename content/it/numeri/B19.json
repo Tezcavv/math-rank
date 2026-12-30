@@ -1,0 +1,14 @@
+{
+  "inPercentuale": "Scrivi ${{d}}$ come percentuale.",
+  "inPercentuale.sol": "Per passare alla percentuale moltiplica per $100$, cioè sposta la virgola di due posti a destra.\n\n${{d}} \\cdot 100 = {{p}}$",
+  "inDecimale": "Scrivi il ${{p}}\\%$ come numero decimale.",
+  "inDecimale.sol": "Il ${{p}}\\%$ vuol dire ${{p}}$ parti su $100$: dividi per $100$.\n\n${{p}} : 100 = {{d}}$",
+  "aMente": "Quanto vale il ${{p}}\\%$ di ${{n}}$?",
+  "unaParte.sol": "Il ${{p}}\\%$ corrisponde a ${{f}}$: basta dividere per ${{b}}$.\n\n${{n}} : {{b}} = {{valore}}$",
+  "treParti.sol": "Il ${{p}}\\%$ corrisponde a ${{f}}$: dividi per ${{b}}$ e prendi ${{a}}$ parti.\n\n${{n}} : {{b}} \\cdot {{a}} = {{parte}} \\cdot {{a}} = {{valore}}$",
+  "frazione": "Scrivi il ${{p}}\\%$ come frazione ridotta ai minimi termini.",
+  "frazione.sol": "Il ${{p}}\\%$ vuol dire ${{p}}$ parti su $100$. Dividi sopra e sotto per ${{m}}$.\n\n${{passaggi}}$",
+  "scarpe": "Un paio di scarpe costa ${{n}}$ €. C’è uno sconto del ${{p}}\\%$. Quanti euro paghi?",
+  "libreria": "Una libreria costa ${{n}}$ € ed è scontata del ${{p}}\\%$. Quanti euro costa adesso?",
+  "sconto.sol": "Il ${{p}}\\%$ corrisponde a ${{f}}$: lo sconto è ${{n}} : {{b}} = {{s}}$ €.\n\nTogli lo sconto dal prezzo: ${{n}} - {{s}} = {{valore}}$"
+}

@@ -1,0 +1,8 @@
+{
+  "calcola": "Calcola. $$ {{e}} $$",
+  "base.sol": "Parti da ${{a}}$ e conta all’indietro di ${{b}}$. Puoi controllare con l’addizione: ${{valore}} + {{b}} = {{a}}$.\n\n${{a}} - {{b}} = {{valore}}$",
+  "dieci.sol": "Fermati prima a $10$: dei ${{b}}$ da togliere, togline subito ${{u}}$, poi il resto.\n\n${{passaggi}}$",
+  "libri": "Sara ha letto ${{a}}$ libri, Luca ne ha letti ${{b}}$. Quanti libri ha letto Sara **in più** di Luca?",
+  "nastri": "Un nastro rosso è lungo ${{a}}$ metri, uno blu ${{b}}$ metri. Di quanti metri il rosso è più lungo del blu?",
+  "differenza.sol": "«Quanti in più» chiede la differenza tra i due numeri: si trova con la sottrazione.\n\n${{a}} - {{b}} = {{valore}}$"
+}

@@ -1,0 +1,16 @@
+{
+  "ricevi": "Hai ${{a}}$ € e ne ricevi altri ${{b}}$. Quanti euro hai adesso?",
+  "piatti": "In tavola ci sono ${{a}}$ piatti e ne aggiungi ${{b}}$. Quanti piatti ci sono ora?",
+  "passi": "Hai camminato ${{a}}$ minuti al mattino e ${{b}}$ la sera. Quanti minuti in tutto?",
+  "insieme.sol": "Le due quantità si mettono insieme: serve un’addizione.\n\n${{a}} + {{b}} = {{valore}}$",
+  "spendi": "Hai ${{a}}$ € e ne spendi ${{b}}$. Quanti euro ti restano?",
+  "uova": "In frigo ci sono ${{a}}$ uova. Ne usi ${{b}}$ per una ricetta. Quante uova restano?",
+  "pagine": "Un opuscolo ha ${{a}}$ pagine. Ne hai già lette ${{b}}$. Quante pagine ti restano da leggere?",
+  "togli.sol": "Da una quantità se ne toglie una parte: serve una sottrazione.\n\n${{a}} - {{b}} = {{valore}}$",
+  "mancano": "Un libro costa ${{b}}$ €. Tu hai ${{a}}$ €. Quanti euro ti mancano per comprarlo?",
+  "mancano.sol": "Cerchi quanto manca per arrivare da ${{a}}$ a ${{b}}$: è una differenza, quindi una sottrazione.\n\n${{b}} - {{a}} = {{valore}}$",
+  "autobus": "Su un autobus ci sono ${{a}}$ persone. Alla fermata ne salgono ${{b}}$ e ne scendono ${{c}}$. Quante persone ci sono adesso?",
+  "autobus.sol": "Fai un passaggio alla volta. Prima chi sale: ${{a}} + {{b}} = {{somma}}$.\n\nPoi chi scende: ${{somma}} - {{c}} = {{valore}}$",
+  "contrario": "Hai speso ${{b}}$ € e adesso te ne restano ${{c}}$. Quanti euro avevi prima?",
+  "contrario.sol": "La parola «speso» fa pensare a una sottrazione, ma qui devi tornare indietro: rimetti insieme quello che hai speso e quello che resta.\n\n${{b}} + {{c}} = {{valore}}$"
+}

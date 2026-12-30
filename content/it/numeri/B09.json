@@ -1,0 +1,15 @@
+{
+  "calcola": "Calcola. $$ {{e}} $$",
+  "dividi.sol": "Cerca il numero che, moltiplicato per ${{a}}$, dà ${{p}}$: è ${{q}} \\cdot {{a}} = {{p}}$.\n\n${{p}} : {{a}} = {{q}}$",
+  "doppio": "Qual è il doppio di ${{n}}$?",
+  "doppio.sol": "Il doppio è due volte il numero.\n\n$2 \\cdot {{n}} = {{valore}}$",
+  "meta": "Qual è la metà di ${{n}}$?",
+  "meta.sol": "La metà si trova dividendo in due parti uguali.\n\n${{n}} : 2 = {{valore}}$",
+  "conto": "${{a}}$ amici dividono in parti uguali un conto di ${{p}}$ €. Quanti euro paga ognuno?",
+  "squadre": "${{p}}$ persone si dividono in ${{a}}$ squadre uguali. Quante persone ci sono in ogni squadra?",
+  "mensole": "Vuoi sistemare ${{p}}$ libri su ${{a}}$ mensole, con lo stesso numero di libri su ognuna. Quanti libri metti su ogni mensola?",
+  "problema.sol": "Una quantità va divisa in ${{a}}$ parti uguali: serve una divisione.\n\n${{p}} : {{a}} = {{q}}$",
+  "manca": "Quale numero va al posto di $x$? $$ {{e}} $$",
+  "fattore.sol": "Divisione e moltiplicazione sono una il contrario dell’altra: per tornare indietro dividi.\n\n$x = {{p}} : {{a}} = {{q}}$",
+  "dividendo.sol": "Il numero è stato diviso per ${{a}}$: per tornare indietro moltiplica.\n\n$x = {{q}} \\cdot {{a}} = {{p}}$"
+}

@@ -1,0 +1,11 @@
+{
+  "scrivi": "Scrivi con la virgola, in euro: ${{e}}$ euro e ${{c}}$ centesimi.",
+  "scrivi.sol": "Dopo la virgola ci sono sempre due cifre per i centesimi: ${{c}}$ centesimi sono ${{cent}}$ €.\n\n${{e}} + {{cent}} = {{valore}}$",
+  "bar": "Al bar prendi un succo da ${{a}}$ € e un panino da ${{b}}$ €. Quanti euro spendi?",
+  "mercato": "Al mercato compri mele per ${{a}}$ € e pomodori per ${{b}}$ €. Quanti euro spendi?",
+  "spesa.sol": "Somma euro con euro e centesimi con centesimi. Ogni $100$ centesimi diventano $1$ €.\n\n${{a}} + {{b}} = {{valore}}$",
+  "resto": "Paghi un oggetto da ${{p}}$ € con una banconota da ${{banconota}}$ €. Quanti euro ricevi di resto?",
+  "resto.sol": "Il resto è quello che manca per arrivare da ${{p}}$ alla banconota. Puoi passare prima dall’euro intero successivo.\n\n${{passaggi}}$",
+  "dueAcquisti": "Hai $10$ €. Compri un quaderno da ${{a}}$ € e una penna da ${{b}}$ €. Quanti euro ti restano?",
+  "dueAcquisti.sol": "Prima trova la spesa totale: ${{a}} + {{b}} = {{s}}$ €.\n\nPoi toglila da quello che hai: $10 - {{s}} = {{valore}}$"
+}

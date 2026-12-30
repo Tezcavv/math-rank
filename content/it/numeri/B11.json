@@ -1,0 +1,10 @@
+{
+  "calcola": "Calcola. $$ {{e}} $$",
+  "moltiplica.sol": "Dividi ${{a}}$ in ${{d}}$ e ${{u}}$, moltiplica entrambi i pezzi e somma.\n\n${{passaggi}}$",
+  "dividi.sol": "Dividi ${{n}}$ in due pezzi facili, ${{p}}$ e ${{r}}$.\n\n${{passaggi}}$",
+  "resto": "Qual è il **resto** della divisione ${{n}} : {{a}}$?",
+  "resto.sol": "Il multiplo di ${{a}}$ più vicino a ${{n}}$, senza superarlo, è ${{q}} \\cdot {{a}} = {{p}}$.\n\nIl resto è quello che avanza: ${{n}} - {{p}} = {{r}}$",
+  "confezioni": "Devi mettere ${{n}}$ bottiglie in cassette da ${{a}}$ posti. Quante cassette servono per sistemarle **tutte**?",
+  "viaggi": "Un ascensore porta ${{a}}$ persone alla volta. Quanti viaggi servono per far salire ${{n}}$ persone?",
+  "confezioni.sol": "Con ${{q}}$ gruppi pieni arrivi a ${{q}} \\cdot {{a}} = {{p}}$. Avanzano ${{n}} - {{p}} = {{r}}$.\n\nAnche quelli che avanzano hanno bisogno di un posto: serve un gruppo in più.\n\n${{q}} + 1 = {{valore}}$"
+}

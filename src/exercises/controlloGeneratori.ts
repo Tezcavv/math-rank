@@ -27,13 +27,17 @@ const TEMPO_MASSIMO = 30_000;
 
 /** Ogni argomento deve avere esercizi adatti a tutte le divisioni in cui può uscire. */
 export function provaLivelli(id: string): void {
-  test('esercizi per ogni divisione del rank, da quella in cui l’argomento entra fino alla I', () => {
+  test('esercizi per le divisioni in cui l’argomento può uscire', () => {
     const suoi = GENERATORI.filter(({ argomento }) => argomento === id);
     const ingresso = ingressoDi(argomenti.find((argomento) => argomento.id === id)!);
     const ultima = indiceDivisione(rankDi(ingresso), 'I');
     const perSerie = suoi.filter(({ adattoAllaSerie }) => adattoAllaSerie);
     const coperte = [...new Set(perSerie.map(({ elo }) => divisioneDaElo(elo)))].sort((a, b) => a - b);
-    expect(coperte).toEqual(daA(ingresso, ultima));
+    if (rankDi(ingresso) === 'bronze') {
+      // In Bronze ogni divisione è una classe: l'argomento vive nella sua, con qualche esercizio più difficile.
+      expect(perSerie.filter(({ elo }) => divisioneDaElo(elo) === ingresso).length).toBeGreaterThanOrEqual(3);
+      expect(Math.max(...coperte)).toBeLessThanOrEqual(Math.min(ingresso + 1, ultima));
+    } else expect(coperte).toEqual(daA(ingresso, ultima));
     if (ingresso === ultima) expect(perSerie.length).toBeGreaterThanOrEqual(3);
     for (const { elo } of suoi) expect([ingresso, elo >= inizioDivisione(ingresso)]).toEqual([ingresso, true]);
   });

@@ -1,0 +1,6 @@
+{
+  "calcola": "Calcola. $$ {{e}} $$",
+  "base.sol": "Parti dal numero più grande e conta in avanti di ${{piccolo}}$.\n\n${{grande}} + {{piccolo}} = {{valore}}$",
+  "dieci.sol": "Fermati prima a $10$. A ${{a}}$ manca ${{manca}}$ per arrivare a $10$: prendilo da ${{b}}$.\n\n${{passaggi}}$",
+  "tre.sol": "L’ordine non conta: cerca due numeri che insieme fanno $10$. Qui sono ${{a}}$ e ${{b}}$.\n\n${{a}} + {{b}} + {{c}} = 10 + {{c}} = {{valore}}$"
+}

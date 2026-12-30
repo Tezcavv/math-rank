@@ -3,7 +3,7 @@ import { scegli, type Casuale } from '../../domain/casuale';
 import { GIOCO } from '../../domain/config';
 import type { Esito } from '../../domain/elo';
 import type { ProgressiMateria, RispostaRegistrata } from '../../domain/progressi';
-import { applicaRisposta, divisioneDaElo, rankDi } from '../../domain/rank';
+import { applicaRisposta, divisioneDaElo, inizioDivisione, rankDi } from '../../domain/rank';
 import {
   scegliPerLivello,
   selettorePredefinito,
@@ -120,9 +120,18 @@ function domandeSerie(
   recenti: readonly string[],
   casuale: Casuale,
 ): string[] {
+  const livello = inizioDivisione(divisione + 1) - GIOCO.serie.distanzaDallaSoglia;
   const conEsercizi = argomenti.filter(({ id }) => candidatiSerie.some(({ argomento }) => argomento === id));
-  const delRank = conEsercizi.filter(({ ingresso }) => rankDi(ingresso) === rankDi(divisione));
-  // Nei rank ancora senza contenuti (Bronze) si usano gli argomenti più vicini.
+  // In Bronze gli argomenti delle prime classi sono troppo facili per la serie: servono quelli vicini al livello.
+  const delRank = conEsercizi.filter(
+    ({ id, ingresso }) =>
+      rankDi(ingresso) === rankDi(divisione) &&
+      candidatiSerie.some(
+        ({ argomento, elo }) =>
+          argomento === id && Math.abs(elo - livello) <= GIOCO.serie.distanzaMassimaArgomento,
+      ),
+  );
+  // Nelle materie senza contenuti in Bronze si usano gli argomenti più vicini.
   const distanza = ({ ingresso }: ArgomentoLivello) => Math.abs(ingresso - divisione);
   const scelti =
     delRank.length >= GIOCO.serie.domande

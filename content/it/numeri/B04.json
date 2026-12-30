@@ -1,0 +1,6 @@
+{
+  "manca": "Quale numero va al posto di $x$? $$ {{e}} $$",
+  "somma.sol": "Conosci il totale e una delle due parti. Togli dal totale la parte che conosci.\n\n$x = {{totale}} - {{a}} = {{valore}}$",
+  "primo.sol": "Dopo aver tolto ${{a}}$ resta ${{b}}$. Per tornare al numero di partenza rimetti quello che era stato tolto.\n\n$x = {{b}} + {{a}} = {{valore}}$",
+  "secondo.sol": "Da ${{totale}}$ si è tolto qualcosa e resta ${{b}}$. Quello che manca è la differenza.\n\n$x = {{totale}} - {{b}} = {{valore}}$"
+}

@@ -1,0 +1,8 @@
+{
+  "calcola": "Calcola. $$ {{e}} $$",
+  "somma.sol": "Dividi ${{b}}$ in decine e unità, ${{d}}$ e ${{u}}$, e aggiungi un pezzo alla volta.\n\n${{passaggi}}$",
+  "differenza.sol": "Dividi ${{b}}$ in decine e unità, ${{d}}$ e ${{u}}$, e togli un pezzo alla volta.\n\n${{passaggi}}$",
+  "libro": "Un libro ha ${{n}}$ pagine. Ieri ne hai lette ${{a}}$ e oggi ${{b}}$. Quante pagine mancano alla fine?",
+  "posti": "In una sala ci sono ${{n}}$ posti. Ne sono occupati ${{a}}$ in platea e ${{b}}$ in galleria. Quanti posti sono liberi?",
+  "problema.sol": "Prima metti insieme le due parti: ${{a}} + {{b}} = {{somma}}$.\n\nPoi togli dal totale: ${{n}} - {{somma}} = {{valore}}$"
+}

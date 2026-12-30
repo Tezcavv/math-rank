@@ -1,0 +1,73 @@
+## L’idea
+
+A volte conosci il risultato, ma ti manca uno dei numeri. Per esempio: hai $5$ €, te ne servono $12$. Quanti ne mancano?
+
+Il numero che non conosci si indica con una lettera, di solito $x$. È solo un modo per dire «il numero da trovare».
+
+{/* verifica: 7 */}
+
+$$
+5 + x = 12
+$$
+
+Per trovarlo si **torna indietro**, usando l’operazione contraria: addizione e sottrazione si annullano a vicenda.
+
+$$
+12 - 5 = 7
+$$
+
+## Esempi svolti
+
+### Manca una parte
+
+{/* verifica: 6 */}
+
+$$
+9 + x = 15
+$$
+
+Il totale è $15$ e una parte è $9$. L’altra parte è quello che resta togliendo $9$.
+
+$$
+x = 15 - 9 = 6
+$$
+
+Controlla mettendo $6$ al posto di $x$: $9 + 6 = 15$. Torna.
+
+### Manca il numero di partenza
+
+{/* verifica: 11 */}
+
+$$
+x - 4 = 7
+$$
+
+Da un numero sono stati tolti $4$ e ne restano $7$. Per tornare al numero di partenza, rimetti i $4$.
+
+$$
+x = 7 + 4 = 11
+$$
+
+Controlla: $11 - 4 = 7$.
+
+### Manca quello che è stato tolto
+
+{/* verifica: 5 */}
+
+$$
+13 - x = 8
+$$
+
+Da $13$ si arriva a $8$. Quello che è stato tolto è la differenza.
+
+$$
+x = 13 - 8 = 5
+$$
+
+Controlla: $13 - 5 = 8$.
+
+## Errori tipici
+
+- **Sommare i due numeri che si vedono.** In $9 + x = 15$ il $15$ è già il totale: si sottrae.
+- **Usare sempre la sottrazione.** In $x - 4 = 7$ il numero cercato è il più grande di tutti: qui si somma.
+- **Non fare la prova.** Metti il risultato al posto di $x$: se l’uguaglianza è vera, hai finito.

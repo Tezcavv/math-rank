@@ -1,0 +1,68 @@
+## L’idea
+
+Per moltiplicare per un numero di due cifre, **dividi quel numero in decine e unità** e fai due moltiplicazioni più semplici.
+
+$$
+23 \cdot 14 = 23 \cdot 10 + 23 \cdot 4 = 230 + 92 = 322
+$$
+
+È quello che succede nel calcolo in colonna. Ogni riga è una delle due moltiplicazioni, e la seconda riga è spostata di un posto perché moltiplica per le decine.
+
+La divisione funziona al contrario: si tolgono gruppi, cominciando dai più grandi.
+
+## Esempi svolti
+
+### Moltiplicare
+
+$$
+46 \cdot 32 = 46 \cdot 30 + 46 \cdot 2 = 1380 + 92 = 1472
+$$
+
+Controlla con una stima: $50 \cdot 30 = 1500$. Il risultato è credibile.
+
+### Dividere
+
+Quanto fa $368 : 16$? Prova con $20$ gruppi.
+
+$$
+20 \cdot 16 = 320
+$$
+
+$$
+368 - 320 = 48
+$$
+
+Il $16$ nel $48$ sta $3$ volte. In tutto i gruppi sono $20 + 3 = 23$.
+
+$$
+368 : 16 = 23
+$$
+
+### Ricostruire il numero di partenza
+
+Dividendo un numero per $12$ ottieni $15$ con resto $7$. Qual è il numero? Sono $15$ gruppi da $12$, più i $7$ avanzati.
+
+$$
+15 \cdot 12 + 7 = 180 + 7 = 187
+$$
+
+### Confrontare due offerte
+
+$12$ bicchieri costano $36$ €, $20$ bicchieri dello stesso tipo costano $40$ €. Quale offerta conviene? Trova il prezzo di **uno**.
+
+$$
+36 : 12 = 3
+$$
+
+$$
+40 : 20 = 2
+$$
+
+Conviene la seconda: risparmi $1$ € per ogni bicchiere.
+
+## Errori tipici
+
+- **Dimenticare lo spostamento.** Nella seconda riga si moltiplica per $30$, non per $3$.
+- **Saltare uno zero nel risultato.** $832 : 8$ fa $104$, non $14$. Una stima lo fa vedere subito.
+- **Dimenticare il resto.** Tornando indietro da una divisione, il resto va aggiunto alla fine.
+- **Confrontare i totali.** Se le quantità sono diverse, bisogna confrontare il prezzo di un solo pezzo.

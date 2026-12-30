@@ -1,0 +1,13 @@
+{
+  "sale": "All’alba ci sono ${{a}}$ °C. Poi la temperatura **sale** di ${{b}}$ gradi. Quanti gradi ci sono?",
+  "sale.sol": "Salendo ti sposti verso i numeri più grandi. Parti da ${{a}}$ e vai avanti di ${{b}}$.\n\n${{a}} + {{b}} = {{valore}}$",
+  "scende": "Alla sera ci sono ${{a}}$ °C. Di notte la temperatura **scende** di ${{c}}$ gradi. Quanti gradi ci sono?",
+  "scende.sol": "Con ${{a}}$ gradi arrivi a zero. Ne restano altri ${{c}} - {{a}} = {{resto}}$ da scendere **sotto** lo zero.\n\n${{a}} - {{c}} = {{valore}}$",
+  "bassa": "Qual è la temperatura più **bassa**? ${{n1}}$ °C ; ${{n2}}$ °C ; ${{n3}}$ °C",
+  "alta": "Qual è la temperatura più **alta**? ${{n1}}$ °C ; ${{n2}}$ °C ; ${{n3}}$ °C",
+  "confronto.sol": "Sotto lo zero, più il numero è lontano da zero e più è freddo.\n\n${{ordine}}$\n\nLa risposta è ${{valore}}$",
+  "differenza": "Di notte c’erano ${{a}}$ °C, a mezzogiorno ce ne sono ${{b}}$. Di quanti gradi è salita la temperatura?",
+  "differenza.sol": "Servono ${{a}}$ gradi per arrivare a zero e altri ${{b}}$ per arrivare alla temperatura di mezzogiorno.\n\n${{a}} + {{b}} = {{valore}}$",
+  "conto": "Il saldo del tuo conto è ${{a}}$ €. Versi ${{b}}$ € e poi paghi una bolletta da ${{c}}$ €. Qual è il nuovo saldo, in euro?",
+  "conto.sol": "Versare fa salire il saldo: ${{p1}}$.\n\nPagare lo fa scendere: ${{p2}}$"
+}

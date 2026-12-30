@@ -1,0 +1,16 @@
+{
+  "dopo": "Quale numero viene subito **dopo** ${{n}}$?",
+  "prima": "Quale numero viene subito **prima** di ${{n}}$?",
+  "dopo.sol": "Andare avanti di un posto vuol dire aggiungere $1$.\n\n${{n}} + 1 = {{valore}}$",
+  "prima.sol": "Tornare indietro di un posto vuol dire togliere $1$.\n\n${{n}} - 1 = {{valore}}$",
+  "grande": "Quale di questi numeri è il più **grande**? Scrivilo. ${{n1}}$ ; ${{n2}}$ ; ${{n3}}$",
+  "piccolo": "Quale di questi numeri è il più **piccolo**? Scrivilo. ${{n1}}$ ; ${{n2}}$ ; ${{n3}}$",
+  "confronto.sol": "Mettili in ordine, come li incontri contando: ${{a}} < {{b}} < {{c}}$.\n\nServe {{quale}}: ${{valore}}$",
+  "primo": "il primo",
+  "ultimo": "l’ultimo",
+  "conta": "Quale numero viene dopo? ${{lista}} ;\\; \\ldots$",
+  "avanti.sol": "I numeri aumentano ogni volta di ${{d}}$.\n\n${{c}} + {{d}} = {{valore}}$",
+  "indietro.sol": "I numeri diminuiscono ogni volta di ${{d}}$.\n\n${{c}} - {{d}} = {{valore}}$",
+  "fila": "Sei in fila alla posta. Davanti a te ci sono ${{a}}$ persone e dietro di te ce ne sono ${{b}}$. Quante persone ci sono in tutto nella fila?",
+  "fila.sol": "Conta chi sta davanti, chi sta dietro e anche **te**.\n\n${{a}} + {{b}} + 1 = {{valore}}$"
+}

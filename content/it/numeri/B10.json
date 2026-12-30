@@ -1,0 +1,12 @@
+{
+  "componi": "Quale numero è formato da ${{c}}$ centinaia, ${{d}}$ decine e ${{u}}$ unità?",
+  "senzaDecine": "Quale numero è formato da ${{c}}$ centinaia e ${{u}}$ unità?",
+  "componi.sol": "Somma il valore di ogni cifra.\n\n${{cc}} + {{dd}} + {{u}} = {{valore}}$",
+  "senzaDecine.sol": "Non ci sono decine: al loro posto va scritto uno $0$.\n\n${{cc}} + {{u}} = {{valore}}$",
+  "calcola": "Calcola. $$ {{e}} $$",
+  "somma.sol": "Aggiungi ${{b}}$ a pezzi: prima le centinaia, poi le decine, poi le unità.\n\n${{passaggi}}$",
+  "differenza.sol": "Togli ${{b}}$ a pezzi: prima le centinaia, poi le decine, poi le unità.\n\n${{passaggi}}$",
+  "teatro": "Un teatro ha ${{n}}$ posti. ${{a}}$ sono già prenotati e ${{b}}$ sono venduti alla cassa. Quanti posti restano liberi?",
+  "viaggio": "Un viaggio è lungo ${{n}}$ km. Il primo giorno ne percorri ${{a}}$, il secondo ${{b}}$. Quanti chilometri restano?",
+  "problema.sol": "Prima somma le due parti: ${{a}} + {{b}} = {{somma}}$.\n\nPoi togli dal totale: ${{n}} - {{somma}} = {{valore}}$"
+}

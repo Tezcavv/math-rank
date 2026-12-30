@@ -1,0 +1,12 @@
+{
+  "torta": "Una torta è tagliata in ${{b}}$ fette uguali. Ne prendi ${{a}}$. Quale frazione della torta hai preso?",
+  "cioccolata": "Una tavoletta di cioccolata ha ${{b}}$ quadretti uguali. Ne mangi ${{a}}$. Quale frazione della tavoletta hai mangiato?",
+  "parte.sol": "L’intero è diviso in ${{b}}$ parti uguali: ognuna è ${{uno}}$. Ne hai ${{a}}$.\n\n${{passaggi}}$",
+  "percorso": "Hai percorso ${{f}}$ di un sentiero. Quale frazione del sentiero ti resta?",
+  "resta.sol": "Il sentiero intero è fatto di ${{b}}$ parti su ${{b}}$: ${{intero}}$. Togli quelle già percorse.\n\n${{passaggi}}$",
+  "minuti": "Un allenamento dura ${{n}}$ minuti. ${{f}}$ del tempo è riscaldamento. Quanti minuti dura il riscaldamento?",
+  "soldi": "Hai ${{n}}$ € e ne metti da parte ${{f}}$. Quanti euro metti da parte?",
+  "numero.sol": "${{f}}$ è una parte su ${{b}}$ uguali: dividi per ${{b}}$.\n\n${{n}} : {{b}} = {{q}}$",
+  "contrario": "${{f}}$ di un numero vale ${{q}}$. Qual è il numero?",
+  "contrario.sol": "Una parte vale ${{q}}$ e l’intero è fatto di ${{b}}$ parti uguali.\n\n${{b}} \\cdot {{q}} = {{valore}}$"
+}

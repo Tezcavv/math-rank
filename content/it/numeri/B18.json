@@ -1,0 +1,12 @@
+{
+  "calcola": "Calcola. $$ {{e}} $$",
+  "per.sol": "Moltiplicare per ${{p}}$ sposta la virgola a **destra** di {{posti}}.\n\n${{passaggi}}$",
+  "diviso.sol": "Dividere per ${{p}}$ sposta la virgola a **sinistra** di {{posti}}.\n\n${{passaggi}}$",
+  "unPosto": "un posto",
+  "duePosti": "due posti",
+  "prodotto.sol": "Moltiplica come se la virgola non ci fosse: ${{interi}}$.\n\nIn tutto i due numeri hanno $2$ cifre dopo la virgola: anche il risultato deve averne $2$ (gli zeri finali si possono togliere).\n\n${{passaggi}}$",
+  "quoziente.sol": "Dividi come se la virgola non ci fosse: ${{interi}}$.\n\nIl numero di partenza ha una cifra dopo la virgola, quindi anche il risultato.\n\n${{passaggi}}$",
+  "mele": "Le mele costano ${{p}}$ € al chilo. Quanti euro costano ${{w}}$ kg di mele?",
+  "formaggio": "Un formaggio costa ${{p}}$ € al chilo. Ne compri ${{w}}$ kg. Quanti euro spendi?",
+  "chilo.sol": "Moltiplica il peso per il prezzo di un chilo. Se il peso è meno di $1$ kg, spendi meno del prezzo al chilo.\n\n${{passaggi}}$"
+}

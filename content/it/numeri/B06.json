@@ -1,0 +1,12 @@
+{
+  "componi": "Quale numero è formato da ${{d}}$ decine e ${{u}}$ unità?",
+  "componi.sol": "Ogni decina vale $10$: ${{d}}$ decine sono ${{decine}}$. Aggiungi le unità.\n\n${{decine}} + {{u}} = {{valore}}$",
+  "conta": "Quale numero viene dopo? ${{lista}} ;\\; \\ldots$",
+  "avanti.sol": "Si aggiunge ogni volta una decina: cambia solo la cifra delle decine.\n\n${{c}} + 10 = {{valore}}$",
+  "indietro.sol": "Si toglie ogni volta una decina: cambia solo la cifra delle decine.\n\n${{c}} - 10 = {{valore}}$",
+  "inPiu": "Un numero di due cifre ha ${{d}}$ come cifra delle decine. La cifra delle unità è più grande di quella delle decine, di ${{k}}$. Qual è il numero?",
+  "inMeno": "Un numero di due cifre ha ${{d}}$ come cifra delle decine. La cifra delle unità è più piccola di quella delle decine, di ${{k}}$. Qual è il numero?",
+  "indovina.sol": "Trova la cifra delle unità: ${{conto}}$.\n\nOra metti insieme decine e unità: ${{decine}} + {{u}} = {{valore}}$",
+  "cambio": "Hai ${{d}}$ banconote da $10$ € e ${{u}}$ monete da $1$ €. Quanti euro hai in tutto?",
+  "cambio.sol": "Le banconote valgono ${{decine}}$ €. Le monete sono più di $10$, quindi formano almeno un’altra decina: non basta scrivere i due numeri vicini.\n\n${{decine}} + {{u}} = {{valore}}$"
+}

@@ -1,0 +1,12 @@
+{
+  "calcola": "Calcola. $$ {{e}} $$",
+  "moltiplica.sol": "Dividi ${{b}}$ in ${{d}}$ e ${{u}}$: è quello che fai anche con il calcolo in colonna.\n\n${{passaggi}}$",
+  "dividi.sol": "Togli prima un gruppo di decine: ${{d}} \\cdot {{b}} = {{p}}$. Restano ${{n}} - {{p}} = {{r}}$.\n\nIl ${{b}}$ sta nel ${{r}}$ esattamente ${{r}} : {{b}} = {{u}}$ volte.\n\nIn tutto: ${{d}} + {{u}} = {{valore}}$",
+  "cinema": "Un cinema ha ${{a}}$ file da ${{b}}$ posti. Sono vuoti ${{c}}$ posti. Quante persone ci sono in sala?",
+  "magazzino": "In magazzino ci sono ${{a}}$ scatole da ${{b}}$ lampadine. ${{c}}$ lampadine sono rotte. Quante lampadine funzionano?",
+  "posti.sol": "Prima il totale: ${{a}} \\cdot {{b}} = {{tot}}$.\n\nPoi togli quelli che non contano: ${{tot}} - {{c}} = {{valore}}$",
+  "contrario": "Dividendo un numero per ${{b}}$ ottieni ${{q}}$ con resto ${{r}}$. Qual è il numero?",
+  "contrario.sol": "Torna indietro: ${{q}}$ gruppi da ${{b}}$ sono ${{q}} \\cdot {{b}} = {{p}}$.\n\nPoi aggiungi quello che era avanzato: ${{p}} + {{r}} = {{valore}}$",
+  "offerta": "Un negozio vende ${{a}}$ sedie uguali a ${{ta}}$ € in tutto. Un altro ne vende ${{b}}$ dello stesso modello a ${{tb}}$ € in tutto. Quanti euro risparmi su **ogni sedia** nel negozio più conveniente?",
+  "offerta.sol": "I totali non si possono confrontare, perché le sedie non sono lo stesso numero. Trova il prezzo di una sola sedia.\n\n${{ta}} : {{a}} = {{pa}}$ e ${{tb}} : {{b}} = {{pb}}$.\n\nLa differenza: ${{pa}} - {{pb}} = {{valore}}$"
+}

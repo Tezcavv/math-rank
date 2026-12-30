@@ -1,0 +1,11 @@
+{
+  "calcola": "Calcola. $$ {{e}} $$",
+  "prime.sol": "Moltiplicare per ${{a}}$ vuol dire prendere ${{b}}$ per ${{a}}$ volte.\n\n${{passaggi}}$",
+  "difficili.sol": "Se non ricordi la tabellina, dividi ${{a}}$ in $5$ e ${{r}}$: quella del $5$ è più facile.\n\n${{passaggi}}$",
+  "scatole": "Hai ${{a}}$ scatole con ${{b}}$ uova ciascuna. Quante uova hai?",
+  "tavoli": "In un ristorante ci sono ${{a}}$ tavoli da ${{b}}$ posti. Quanti posti ci sono in tutto?",
+  "biglietti": "Un biglietto costa ${{b}}$ €. Quanti euro costano ${{a}}$ biglietti?",
+  "problema.sol": "La stessa quantità si ripete ${{a}}$ volte: invece di sommare, moltiplica.\n\n${{a}} \\cdot {{b}} = {{valore}}$",
+  "avanzano": "Compri ${{a}}$ confezioni da ${{b}}$ bicchieri. Per una festa ne usi ${{c}}$. Quanti bicchieri restano?",
+  "avanzano.sol": "Prima trova quanti bicchieri hai: ${{a}} \\cdot {{b}} = {{tot}}$.\n\nPoi togli quelli usati: ${{tot}} - {{c}} = {{valore}}$"
+}
