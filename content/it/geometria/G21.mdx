@@ -1,0 +1,66 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figura, cerchio, corona, settore } from '../../../src/exercises/figure';
+
+## L’idea
+
+Per il cerchio bastano due formule, tutte e due con il raggio $r$:
+
+- **circonferenza**: $2\pi r$;
+- **area**: $\pi r^2$.
+
+L’area si capisce tagliando il cerchio in tanti spicchi sottili e affiancandoli, uno in su e uno in giù: si ottiene quasi un rettangolo, alto quanto il raggio e lungo mezza circonferenza.
+
+<Disegno figura={figura('Un cerchio con il raggio di 5 cm.', cerchio({ raggio: '5 cm' }))} />
+
+$$
+2\pi \cdot 5 = 10\pi
+$$
+
+$$
+\pi \cdot 5^2 = 25\pi
+$$
+
+Lasciare $\pi$ nel risultato è un modo per restare **esatti**: $25\pi$ è un numero preciso, $78{,}5$ è un’approssimazione.
+
+## Esempi svolti
+
+### Dall’area alla circonferenza
+
+L’area è $49\pi$ centimetri quadrati. Il quadrato del raggio è $49$.
+
+$$
+\sqrt{49} = 7
+$$
+
+$$
+2\pi \cdot 7 = 14\pi
+$$
+
+### Tra due cerchi
+
+<Disegno figura={figura('Due cerchi con lo stesso centro, di raggio 3 cm e 6 cm.', corona(3, 6))} />
+
+Con i raggi di $3$ cm e $6$ cm, la parte compresa tra i due bordi si trova togliendo un’area dall’altra.
+
+$$
+\pi \cdot 6^2 - \pi \cdot 3^2 = 36\pi - 9\pi = 27\pi
+$$
+
+### Uno spicchio
+
+<Disegno figura={figura('Uno spicchio di cerchio con l’angolo di 60 gradi e il raggio di 6 cm.', settore(60, '6 cm'))} />
+
+L’angolo di $60$° sta $360 : 60 = 6$ volte in un giro: lo spicchio è un sesto del cerchio.
+
+$$
+36\pi : 6 = 6\pi
+$$
+
+L’arco è un sesto della circonferenza: $12\pi : 6 = 2\pi$ cm.
+
+## Errori tipici
+
+- **Scambiare le due formule.** L’area ha il raggio **al quadrato**, perché si misura in quadrati.
+- **Usare il diametro nell’area.** Prima si dimezza.
+- **Raddoppiare invece di elevare al quadrato.** $5^2$ è $25$, non $10$.
+- **Sottrarre i raggi nella corona.** $6 - 3 = 3$, ma l’area non è $9\pi$.

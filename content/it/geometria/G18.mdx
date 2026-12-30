@@ -1,0 +1,64 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figura, regolare, segmento, verso, sposta, parallelogramma } from '../../../src/exercises/figure';
+
+## L’idea
+
+Un poligono con tanti lati si può **dividere in triangoli** tracciando le diagonali da un solo vertice.
+
+<Disegno figura={figura('Un esagono diviso in quattro triangoli da tre diagonali che partono dallo stesso vertice.', regolare(6), segmento(verso([0, 0], -120, 1), verso([0, 0], 0, 1)), segmento(verso([0, 0], -120, 1), verso([0, 0], 60, 1)), segmento(verso([0, 0], -120, 1), verso([0, 0], 120, 1)))} />
+
+Un esagono si divide in $6 - 2 = 4$ triangoli. Ognuno porta $180$°.
+
+$$
+4 \cdot 180 = 720
+$$
+
+In generale un poligono con $n$ lati si divide in $n - 2$ triangoli.
+
+Per gli **angoli esterni** è ancora più semplice: camminando lungo il bordo e girando a ogni vertice, alla fine hai fatto un giro completo. In tutto sono sempre $360$°, qualunque sia il numero dei lati.
+
+## Esempi svolti
+
+### L’angolo di un poligono regolare
+
+Un poligono **regolare** ha lati uguali e angoli uguali. In un ottagono regolare ogni angolo esterno è:
+
+$$
+360 : 8 = 45
+$$
+
+Quello interno lo completa a $180$°.
+
+$$
+180 - 45 = 135
+$$
+
+### Dall’angolo ai lati
+
+Un poligono regolare ha gli angoli interni di $150$°. Gli esterni sono di $180 - 150 = 30$ gradi.
+
+$$
+360 : 30 = 12
+$$
+
+Ha $12$ lati.
+
+### Quante diagonali
+
+In un ettagono da ogni vertice partono $7 - 3 = 4$ diagonali: non si va verso sé stessi né verso i due vicini. Ogni diagonale ha due estremi, quindi così la si conta due volte.
+
+$$
+7 \cdot 4 : 2 = 14
+$$
+
+### Il parallelogramma
+
+<Disegno figura={figura('Un parallelogramma con angoli di 63 e 117 gradi, uguali a due a due.', parallelogramma({ angoli: ['63°', '117°', '63°', '117°'] }))} />
+
+Gli angoli opposti sono uguali, quelli vicini sono supplementari: $63 + 117 = 180$.
+
+## Errori tipici
+
+- **Moltiplicare $180$° per il numero dei lati.** I triangoli sono due in meno dei lati.
+- **Contare le diagonali due volte.** Alla fine si divide per $2$.
+- **Usare le regole dei poligoni regolari per tutti.** Se angoli e lati non sono uguali, si conosce solo la somma.

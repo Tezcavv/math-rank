@@ -1,0 +1,16 @@
+{
+  "rombo": "Un rombo ha le diagonali di ${{d1}}$ cm e ${{d2}}$ cm. Quanti centimetri quadrati è la sua area?",
+  "rombo.fig": "Un rombo con le diagonali di {{d1}} cm e {{d2}} cm.",
+  "rombo.sol": "Il rombo è metà del rettangolo che ha per lati le due diagonali: ${{d1}} \\cdot {{d2}} = {{p}}$.\n\n${{p}} : 2 = {{valore}}$",
+  "trapezio": "Un trapezio ha l’area di ${{area}}$ centimetri quadrati e le basi di ${{b}}$ cm e ${{c}}$ cm. Quanti centimetri misura l’altezza?",
+  "trapezio.fig": "Un trapezio di area {{area}} centimetri quadrati, con le basi di {{b}} cm e {{c}} cm e l’altezza da trovare.",
+  "trapezio.sol": "L’area è metà del prodotto tra la somma delle basi e l’altezza. Raddoppiala: $2 \\cdot {{area}} = {{doppia}}$. La somma delle basi è ${{b}} + {{c}} = {{s}}$.\n\n${{doppia}} : {{s}} = {{valore}}$",
+  "multiplo": "Un rettangolo ha il perimetro di ${{p}}$ cm e la base è ${{k}}$ volte l’altezza. Quanti centimetri quadrati è la sua area?",
+  "multiplo.sol": "Base e altezza insieme fanno ${{p}} : 2 = {{meta}}$ cm, divisi in $1 + {{k}} = {{parti}}$ parti uguali. L’altezza è ${{meta}} : {{parti}} = {{h}}$ cm, la base ${{k}} \\cdot {{h}} = {{b}}$ cm.\n\n${{b}} \\cdot {{h}} = {{valore}}$",
+  "ipotenusa": "Un triangolo rettangolo ha i cateti di ${{x}}$ cm e ${{y}}$ cm e l’ipotenusa di ${{c}}$ cm. Quanti centimetri misura l’altezza relativa all’**ipotenusa**?",
+  "ipotenusa.fig": "Un triangolo rettangolo appoggiato sull’ipotenusa di {{c}} cm, con i cateti di {{x}} cm e {{y}} cm e l’altezza tratteggiata da trovare.",
+  "ipotenusa.sol": "La stessa area si può calcolare in due modi: con i cateti, oppure con l’ipotenusa e la sua altezza. Il doppio dell’area è ${{x}} \\cdot {{y}} = {{p}}$ in tutti e due i casi.\n\n${{p}} : {{c}} = {{valore}}$",
+  "viale": "In un parco rettangolare di ${{b}}$ m per ${{h}}$ m ci sono due viali dritti larghi ${{l}}$ m, uno parallelo a un lato e uno parallelo all’altro, che si incrociano. Quanti metri quadrati occupano in tutto i due viali?",
+  "viale.fig": "Un parco rettangolare di {{b}} m per {{h}} m attraversato da due viali larghi {{l}} m che si incrociano.",
+  "viale.sol": "I due viali: ${{b}} \\cdot {{l}} = {{uno}}$ e ${{h}} \\cdot {{l}} = {{due}}$. L’incrocio, ${{l}} \\cdot {{l}} = {{inc}}$, è stato contato due volte: va tolto una volta.\n\n${{uno}} + {{due}} - {{inc}} = {{valore}}$"
+}

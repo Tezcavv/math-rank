@@ -1,0 +1,70 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figura, piramide, cono, sfera } from '../../../src/exercises/figure';
+
+## L’idea
+
+Una **piramide** e un **cono** partono da una base e si restringono fino a una punta. Quanto contengono, rispetto al prisma o al cilindro con la stessa base e la stessa altezza? Esattamente **un terzo**. Con un cono e un cilindro di carta si può provare: servono tre coni pieni di riso per riempire il cilindro.
+
+<Disegno figura={figura('Una piramide a base quadrata con il lato di 6 cm e l’altezza di 7 cm.', piramide('6 cm', '7 cm'))} />
+
+$$
+6^2 \cdot 7 : 3 = 84
+$$
+
+Per il cono con raggio $4$ cm e altezza $9$ cm:
+
+$$
+\pi \cdot 4^2 \cdot 9 : 3 = 48\pi
+$$
+
+Per la **sfera** di raggio $r$:
+
+- superficie: $4\pi r^2$, quattro volte il cerchio con lo stesso raggio;
+- volume: $\frac{4}{3}\pi r^3$.
+
+## Esempi svolti
+
+### Una sfera
+
+<Disegno figura={figura('Una sfera con il raggio di 6 cm.', sfera('6 cm'))} />
+
+$$
+4\pi \cdot 6^2 = 144\pi
+$$
+
+$$
+\frac{4}{3}\pi \cdot 6^3 = 288\pi
+$$
+
+### L’apotema
+
+Per la superficie laterale serve l’**apotema**, cioè l’altezza misurata lungo la faccia inclinata, non quella verticale.
+
+<Disegno figura={figura('Un cono con il raggio di 5 cm, l’altezza di 12 cm e l’apotema di 13 cm.', cono('5 cm', '12 cm', '13 cm'))} />
+
+Raggio, altezza e apotema formano un triangolo rettangolo.
+
+$$
+\sqrt{5^2 + 12^2} = \sqrt{169} = 13
+$$
+
+La superficie laterale del cono è $\pi$ per raggio per apotema.
+
+$$
+\pi \cdot 5 \cdot 13 = 65\pi
+$$
+
+### Le facce di una piramide
+
+Base quadrata con il lato di $6$ cm, apotema di $5$ cm. Ogni faccia è un triangolo di area $6 \cdot 5 : 2 = 15$. Le facce sono quattro.
+
+$$
+4 \cdot 15 = 60
+$$
+
+## Errori tipici
+
+- **Dimenticare di dividere per tre.** Succede con piramidi e coni, non con prismi e cilindri.
+- **Usare l’altezza al posto dell’apotema.** L’altezza serve per il volume, l’apotema per la superficie laterale.
+- **Nel triangolo della piramide, usare il lato intero.** Il cateto è **metà** lato.
+- **Scambiare quadrato e cubo nella sfera.** La superficie ha $r^2$, il volume $r^3$.

@@ -1,0 +1,11 @@
+{
+  "rombo": "Un rombo ha il perimetro di ${{p}}$ cm e una diagonale di ${{d}}$ cm. Quanti centimetri quadrati è la sua area?",
+  "rombo.sol": "Il lato è ${{p}} : 4 = {{c}}$ cm. Le diagonali si tagliano a metà ad angolo retto: lato e mezze diagonali formano un triangolo rettangolo. Una metà è ${{d}} : 2 = {{a}}$ cm.\n\n${{c}}^2 - {{a}}^2 = {{q}}$, quindi l’altra metà è $\\sqrt{{{q}}} = {{b}}$ cm e la diagonale intera ${{d2}}$ cm.\n\n${{d}} \\cdot {{d2}} : 2 = {{valore}}$",
+  "pianta": "Su una pianta in scala 1:{{scala}} una stanza rettangolare misura ${{a}}$ cm per ${{b}}$ cm. Quanti **metri quadrati** è la sua area nella realtà?",
+  "pianta.sol": "Trasforma prima le lunghezze. ${{a}} \\cdot {{scala}} : 100 = {{x}}$ m e ${{b}} \\cdot {{scala}} : 100 = {{y}}$ m.\n\n${{x}} \\cdot {{y}} = {{valore}}$",
+  "tenda": "Una confezione ha la forma di un prisma lungo ${{l}}$ cm. La base è un triangolo isoscele con i lati uguali di ${{c}}$ cm e il terzo lato di ${{base}}$ cm. Quanti centimetri cubi è il volume?",
+  "tenda.sol": "L’altezza del triangolo divide la base a metà, ${{base}} : 2 = {{a}}$ cm. ${{c}}^2 - {{a}}^2 = {{q}}$, quindi misura $\\sqrt{{{q}}} = {{h}}$ cm.\n\nArea della base: ${{base}} \\cdot {{h}} : 2 = {{area}}$. Volume: ${{area}} \\cdot {{l}} = {{valore}}$",
+  "livello": "Un recipiente cilindrico con il raggio interno di ${{R}}$ cm contiene acqua fino a ${{h}}$ cm di altezza. Si immerge del tutto una sfera con il raggio di ${{r}}$ cm e l’acqua non trabocca. A quanti centimetri di altezza arriva l’acqua?",
+  "livello.fig": "Un recipiente cilindrico con il raggio di {{R}} cm e l’acqua alta {{h}} cm.",
+  "livello.sol": "La sfera sposta un volume d’acqua uguale al suo: $\\frac{4}{3}\\pi \\cdot {{r}}^3 = {{v}}\\pi$. Quest’acqua si distribuisce su una base di area $\\pi \\cdot {{R}}^2 = {{base}}\\pi$: il livello sale di ${{v}} : {{base}} = {{sale}}$ cm.\n\n${{h}} + {{sale}} = {{valore}}$"
+}

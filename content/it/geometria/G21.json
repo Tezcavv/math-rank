@@ -1,0 +1,19 @@
+{
+  "area": "Un cerchio ha il raggio di ${{r}}$ cm. Quanti centimetri quadrati è la sua **area**? Lascia $\\pi$ nel risultato.",
+  "area.sol": "L’area del cerchio è $\\pi$ per il quadrato del raggio.\n\n$\\pi \\cdot {{r}}^2 = {{valore}}\\pi$",
+  "circonferenza": "Un cerchio ha il raggio di ${{r}}$ cm. Quanti centimetri misura la **circonferenza**? Lascia $\\pi$ nel risultato.",
+  "circonferenza.sol": "La circonferenza è $\\pi$ per il diametro, cioè per due volte il raggio.\n\n$2\\pi \\cdot {{r}} = {{valore}}\\pi$",
+  "raggio.fig": "Un cerchio con il raggio di {{r}} cm.",
+  "daCirconferenza": "Una circonferenza misura ${{c}}\\pi$ cm. Quanti centimetri quadrati è l’**area** del cerchio? Lascia $\\pi$ nel risultato.",
+  "daCirconferenza.sol": "La circonferenza è $\\pi$ per il diametro: il diametro è ${{c}}$ cm e il raggio ${{c}} : 2 = {{r}}$ cm.\n\n$\\pi \\cdot {{r}}^2 = {{a}}\\pi$",
+  "daArea": "Un cerchio ha l’area di ${{a}}\\pi$ centimetri quadrati. Quanti centimetri misura la **circonferenza**? Lascia $\\pi$ nel risultato.",
+  "daArea.sol": "L’area è $\\pi$ per il quadrato del raggio: il quadrato del raggio è ${{a}}$, quindi il raggio è $\\sqrt{{{a}}} = {{r}}$ cm.\n\n$2\\pi \\cdot {{r}} = {{c}}\\pi$",
+  "corona": "Due cerchi hanno lo stesso centro e i raggi di ${{r}}$ cm e ${{R}}$ cm. Quanti centimetri quadrati è l’area della parte compresa tra i due bordi? Lascia $\\pi$ nel risultato.",
+  "corona.fig": "Due cerchi con lo stesso centro, di raggio {{r}} cm e {{R}} cm.",
+  "corona.sol": "Dal cerchio grande si toglie quello piccolo. Si sottraggono le **aree**, non i raggi: ${{R}}^2 = {{R2}}$ e ${{r}}^2 = {{r2}}$.\n\n${{R2}}\\pi - {{r2}}\\pi = {{valore}}$",
+  "settore": "Uno spicchio di cerchio ha l’angolo di ${{gradi}}$° e il raggio di ${{r}}$ cm. Quanti centimetri quadrati è la sua area? Lascia $\\pi$ nel risultato.",
+  "settore.fig": "Uno spicchio di cerchio con l’angolo di {{gradi}} gradi e il raggio di {{r}} cm.",
+  "settore.sol": "L’angolo sta ${{n}}$ volte in un giro: $360 : {{gradi}} = {{n}}$. Tutto il cerchio ha area $\\pi \\cdot {{r}}^2 = {{tutto}}$.\n\n${{tutto}} : {{n}} = {{valore}}$",
+  "arco": "In un cerchio con il raggio di ${{r}}$ cm un angolo al centro misura ${{gradi}}$°. Quanti centimetri è lungo l’**arco** corrispondente? Lascia $\\pi$ nel risultato.",
+  "arco.sol": "L’angolo sta ${{n}}$ volte in un giro: $360 : {{gradi}} = {{n}}$. Tutta la circonferenza misura $2\\pi \\cdot {{r}} = {{tutto}}$ cm.\n\n${{tutto}} : {{n}} = {{valore}}$"
+}

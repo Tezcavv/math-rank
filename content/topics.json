@@ -77,5 +77,16 @@
   {"id":"G12","materia":"geometria","rank":"bronze","entra":"I","prerequisiti":["G09","B18"],"classe":"5ª elementare"},
   {"id":"G13","materia":"geometria","rank":"bronze","entra":"I","prerequisiti":["G06","B18"],"classe":"5ª elementare"},
   {"id":"G14","materia":"geometria","rank":"bronze","entra":"I","prerequisiti":["G09","G08"],"classe":"5ª elementare"},
-  {"id":"G15","materia":"geometria","rank":"bronze","entra":"I","finale":true,"prerequisiti":["G12","G13","G14"],"classe":"5ª elementare"}
+  {"id":"G15","materia":"geometria","rank":"bronze","entra":"I","finale":true,"prerequisiti":["G12","G13","G14"],"classe":"5ª elementare"},
+  {"id":"G16","materia":"geometria","rank":"silver","entra":"V","prerequisiti":["G10"],"classe":"1ª media"},
+  {"id":"G17","materia":"geometria","rank":"silver","entra":"V","prerequisiti":["G16"],"classe":"1ª media"},
+  {"id":"G18","materia":"geometria","rank":"silver","entra":"V","prerequisiti":["G17"],"classe":"1ª media"},
+  {"id":"G19","materia":"geometria","rank":"silver","entra":"V","prerequisiti":["G12","G18"],"classe":"2ª media, base"},
+  {"id":"G20","materia":"geometria","rank":"silver","entra":"V","prerequisiti":["G19","N07"],"classe":"2ª media, completo"},
+  {"id":"G21","materia":"geometria","rank":"silver","entra":"IV","prerequisiti":["G13","N02"],"classe":"3ª media"},
+  {"id":"G22","materia":"geometria","rank":"silver","entra":"IV","prerequisiti":["G19","N08"],"classe":"2ª media, completo"},
+  {"id":"G23","materia":"geometria","rank":"silver","entra":"IV","prerequisiti":["G11","G20","N10"],"classe":"3ª media"},
+  {"id":"G24","materia":"geometria","rank":"silver","entra":"IV","prerequisiti":["G14","G21"],"classe":"3ª media"},
+  {"id":"G25","materia":"geometria","rank":"silver","entra":"IV","prerequisiti":["G24","G20"],"classe":"3ª media"},
+  {"id":"G26","materia":"geometria","rank":"silver","entra":"I","finale":true,"prerequisiti":["G22","G23","G25"],"classe":"Esame di terza media"}
 ]

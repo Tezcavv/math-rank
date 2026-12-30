@@ -1,0 +1,69 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figura, piano, puntoCon, segmento } from '../../../src/exercises/figure';
+
+## L’idea
+
+Nel piano cartesiano due rette ad angolo retto, gli **assi**, si incontrano nell’origine. Ogni punto ha due coordinate: la $x$ (orizzontale) e la $y$ (verticale). A sinistra e in basso i numeri sono negativi.
+
+<Disegno figura={figura('Piano cartesiano con A (−3 ; −1) e B (1 ; 2), uniti da un segmento che è l’ipotenusa di un triangolo rettangolo tratteggiato.', piano(-5, 5), segmento([-3, -1], [1, 2]), segmento([-3, -1], [1, -1], true), segmento([1, -1], [1, 2], true), puntoCon('A', [-3, -1], [-0.8, -0.8]), puntoCon('B', [1, 2]))} />
+
+Per la **distanza** tra A (−3 ; −1) e B (1 ; 2) disegna un triangolo rettangolo. I cateti sono le differenze tra le coordinate.
+
+$$
+1 - (-3) = 4
+$$
+
+$$
+2 - (-1) = 3
+$$
+
+Il segmento AB è l’ipotenusa.
+
+$$
+\sqrt{4^2 + 3^2} = \sqrt{25} = 5
+$$
+
+## Esempi svolti
+
+### Sulla stessa riga
+
+A (−2 ; 4) e B (5 ; 4) hanno la stessa $y$: basta una differenza.
+
+$$
+5 - (-2) = 7
+$$
+
+### Il punto medio
+
+Il punto a metà tra A (−4 ; 1) e B (2 ; 5) ha per coordinate le medie.
+
+$$
+\frac{-4 + 2}{2} = -1
+$$
+
+$$
+\frac{1 + 5}{2} = 3
+$$
+
+È il punto (−1 ; 3).
+
+### L’altro estremo
+
+M (2 ; 1) è il punto medio di AB, e A è (−1 ; 3). Da A a M la $x$ aumenta di $2 - (-1) = 3$ e la $y$ diminuisce di $2$. Ripeti lo stesso spostamento da M.
+
+$$
+2 + 3 = 5
+$$
+
+$$
+1 - 2 = -1
+$$
+
+B è (5 ; −1).
+
+## Errori tipici
+
+- **Perdere un segno.** $1 - (-3)$ è $4$, non $-2$.
+- **Dare una distanza negativa.** Una lunghezza è sempre positiva: togli il numero minore dal maggiore.
+- **Calcolare la media sottraendo.** Per il punto medio le coordinate si **sommano**, poi si divide per $2$.
+- **Sommare i due cateti.** La distanza in diagonale richiede Pitagora.

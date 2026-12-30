@@ -1,0 +1,61 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figura, poligono, triangoloRettangolo, segmento } from '../../../src/exercises/figure';
+
+## L’idea
+
+In un triangolo rettangolo i due lati che formano l’angolo retto sono i **cateti**. Quello di fronte è l’**ipotenusa**, ed è sempre il più lungo.
+
+<Disegno figura={figura('Un triangolo rettangolo con i cateti di 4 cm e 3 cm e l’ipotenusa di 5 cm.', triangoloRettangolo(4, 3, { lati: ['4 cm', '5 cm', '3 cm'] }))} />
+
+Se costruisci un quadrato su ogni lato, i due quadrati piccoli messi insieme hanno la stessa area di quello grande. È il **teorema di Pitagora**.
+
+$$
+3^2 + 4^2 = 9 + 16 = 25 = 5^2
+$$
+
+Con due lati qualsiasi si trova il terzo:
+
+- per l’ipotenusa si **sommano** i quadrati dei cateti;
+- per un cateto si **toglie** dal quadrato dell’ipotenusa quello dell’altro cateto.
+
+Alla fine serve la radice quadrata, per passare dall’area del quadrato al suo lato.
+
+## Esempi svolti
+
+### Trovare l’ipotenusa
+
+Cateti di $5$ cm e $12$ cm.
+
+$$
+\sqrt{5^2 + 12^2} = \sqrt{169} = 13
+$$
+
+### Trovare un cateto
+
+Una scala di $10$ m è appoggiata al muro, con il piede a $6$ m di distanza. La scala è l’ipotenusa.
+
+$$
+\sqrt{10^2 - 6^2} = \sqrt{64} = 8
+$$
+
+Arriva a $8$ m di altezza.
+
+### Un triangolo rettangolo nascosto
+
+<Disegno figura={figura('Un triangolo isoscele con i lati uguali di 13 cm, la base di 10 cm e l’altezza tratteggiata.', poligono([[0, 0], [10, 0], [5, 12]], { lati: ['10 cm', '13 cm', '13 cm'] }), segmento([5, 0], [5, 12], true))} />
+
+L’altezza di un triangolo isoscele divide la base in due parti uguali, qui di $5$ cm. Compaiono due triangoli rettangoli.
+
+$$
+\sqrt{13^2 - 5^2} = \sqrt{144} = 12
+$$
+
+Ora l’area: $10 \cdot 12 : 2 = 60$.
+
+## Errori tipici
+
+- **Sommare i lati invece dei loro quadrati.** Con cateti $3$ e $4$ l’ipotenusa è $5$, non $7$.
+- **Sommare sempre.** Se manca un cateto, si sottrae.
+- **Dimenticare la radice.** $25$ è l’area del quadrato, non il lato.
+- **Usare tutta la base di un triangolo isoscele.** Il cateto è **metà** base.
+- **Applicare il teorema a un triangolo qualsiasi.** Serve un angolo retto.

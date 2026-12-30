@@ -370,3 +370,65 @@ export function percorso(punti: Punto[], colonne: number, righe: number): Elemen
     ...puntoCon('B', punti.at(-1)!, [0.8, 0.8]),
   ];
 }
+
+/** Coordinate scritte come testo, con il vero segno meno: (−3 ; 2). */
+export const coordinate = (punto: Punto) => `(${punto.map((v) => String(v).replace('-', '−').replace('.', ',')).join(' ; ')})`;
+
+/** Due rette che si incrociano. testi: i quattro angoli, a partire da quello a destra in senso antiorario. */
+export function retteIncrociate(gradi: number, testi: string[]): Elemento[] {
+  const limiti = [0, gradi, 180, 180 + gradi, 360];
+  return [
+    segmento([-1, 0], [1, 0]),
+    segmento(verso([0, 0], gradi, 1), verso([0, 0], gradi + 180, 1)),
+    ...testi.flatMap((testo, i): Elemento[] => {
+      const [da, a] = [limiti[i]!, limiti[i + 1]!];
+      return testo ? [arco([0, 0], da, a, 0.18), scritta(testo, verso([0, 0], (da + a) / 2, a - da < 60 ? 0.55 : 0.36))] : [];
+    }),
+  ];
+}
+
+/** Spicchio di cerchio con il centro in basso. */
+export function settore(gradi: number, raggio: string): Elemento[] {
+  const bordo = arco([0, 0], 0, gradi, 1);
+  return [
+    { tipo: 'poligono', punti: [[0, 0], ...('punti' in bordo ? bordo.punti : [])], pieno: true },
+    gradi === 90 ? angoloRetto([0, 0], [1, 0], [0, 1], 0.12) : arco([0, 0], 0, gradi, 0.2),
+    ...(gradi === 90 ? [] : [scritta(`${gradi}°`, verso([0, 0], gradi / 2, 0.42))]),
+    scritta(raggio, [0.6, 0], [0, -1]),
+  ];
+}
+
+export function sfera(raggio: string): Elemento[] {
+  return [
+    { tipo: 'ellisse', centro: [0, 0], rx: 1, ry: 1, pieno: true },
+    { tipo: 'ellisse', centro: [0, 0], rx: 1, ry: 0.3, tratteggio: true },
+    segmento([0, 0], [1, 0]),
+    scritta(raggio, [0.5, 0], [0, 0.8]),
+  ];
+}
+
+/** Prisma con base a triangolo rettangolo. testi: i due cateti e la lunghezza del prisma. */
+export function prismaTriangolare([a, b, c]: [string, string, string]): Elemento[] {
+  return [
+    { tipo: 'poligono', punti: [[0, 0], [1, 0], [2, 0.6], [1, 1.4], [0, 0.8]], pieno: true },
+    { tipo: 'linea', punti: [[0, 0.8], [1, 0], [2, 0.6]] },
+    segmento([0, 0], [1, 0.6], true),
+    { tipo: 'linea', punti: [[2, 0.6], [1, 0.6], [1, 1.4]], tratteggio: true },
+    angoloRetto([0, 0], [1, 0], [0, 1], 0.12),
+    scritta(a, [0.5, 0], [0, -1]),
+    scritta(b, [0, 0.4], [-1, 0]),
+    scritta(c, [1.5, 0.3], [0.9, -0.6]),
+  ];
+}
+
+/** Due cerchi con lo stesso centro e i loro raggi in centimetri. */
+export function corona(raggioMinore: number, raggioMaggiore: number): Elemento[] {
+  return [
+    ...cerchio(),
+    { tipo: 'ellisse', centro: [0, 0], rx: 0.5, ry: 0.5 },
+    segmento([0, 0], [1, 0]),
+    segmento([0, 0], [0, -0.5]),
+    scritta(`${raggioMaggiore} cm`, [0.76, 0], [0, 0.8]),
+    scritta(`${raggioMinore} cm`, [0, -0.25], [0.6, 0]),
+  ];
+}

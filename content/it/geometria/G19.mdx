@@ -1,0 +1,66 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figura, rombo, poligono, segmento } from '../../../src/exercises/figure';
+
+## L’idea
+
+Le formule delle aree non sono tante da ricordare: nascono tutte dal rettangolo.
+
+- **Rombo**: è la metà del rettangolo che ha per lati le due diagonali.
+- **Triangolo**: è la metà di un parallelogramma.
+- **Trapezio**: due copie formano un parallelogramma.
+
+<Disegno figura={figura('Un rombo con le diagonali di 12 cm e 7 cm.', rombo('12 cm', '7 cm'))} />
+
+$$
+12 \cdot 7 : 2 = 42
+$$
+
+Ogni formula si può anche leggere **al contrario**, per trovare una lunghezza conoscendo l’area.
+
+## Esempi svolti
+
+### L’altezza di un trapezio
+
+Area $60$ centimetri quadrati, basi $14$ cm e $6$ cm. Raddoppia l’area, poi dividi per la somma delle basi.
+
+$$
+2 \cdot 60 = 120
+$$
+
+$$
+120 : (14 + 6) = 6
+$$
+
+### Da perimetro a area
+
+Un rettangolo ha il perimetro di $48$ cm e la base doppia dell’altezza. Base e altezza insieme: $48 : 2 = 24$ cm, cioè $3$ parti.
+
+$$
+24 : 3 = 8
+$$
+
+L’altezza è $8$ cm, la base $16$ cm. Area: $16 \cdot 8 = 128$.
+
+### La stessa area in due modi
+
+<Disegno figura={figura('Un triangolo rettangolo appoggiato sull’ipotenusa di 10 cm, con cateti di 6 cm e 8 cm e l’altezza tratteggiata.', poligono([[0, 0], [10, 0], [3.6, 4.8]], { lati: ['10 cm', '8 cm', '6 cm'], retti: [2] }), segmento([3.6, 0], [3.6, 4.8], true))} />
+
+Quanto misura l’altezza tratteggiata? I cateti formano l’angolo retto, quindi il doppio dell’area è $6 \cdot 8 = 48$. Ma il doppio dell’area è anche ipotenusa per altezza.
+
+$$
+48 : 10 = 4{,}8
+$$
+
+### Quando le parti si sovrappongono
+
+Due viali larghi $2$ m attraversano un parco di $30$ m per $20$ m e si incrociano. L’incrocio appartiene a tutti e due: contandoli separatamente, lo si conta due volte.
+
+$$
+30 \cdot 2 + 20 \cdot 2 - 2 \cdot 2 = 96
+$$
+
+## Errori tipici
+
+- **Dimenticare di raddoppiare l’area** quando si torna indietro da triangolo, rombo o trapezio.
+- **Dividere il perimetro per il numero di parti senza farne prima la metà.**
+- **Contare due volte le zone in comune.** Fai un disegno e segna quello che hai già contato.

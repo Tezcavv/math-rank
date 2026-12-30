@@ -1,0 +1,17 @@
+{
+  "ottuso": "Un angolo di un parallelogramma misura ${{a}}$°. Quanti gradi misura un angolo vicino a questo?",
+  "ottuso.fig": "Un parallelogramma con un angolo di {{a}} gradi.",
+  "ottuso.sol": "In un parallelogramma due angoli vicini sono supplementari.\n\n$180 - {{a}} = {{valore}}$",
+  "dueOttusi": "Un angolo di un parallelogramma misura ${{a}}$°. Quanti gradi fanno **insieme** i due angoli ottusi?",
+  "dueOttusi.sol": "Due angoli vicini sono supplementari: ogni angolo ottuso misura $180 - {{a}} = {{b}}$°. Gli angoli opposti sono uguali.\n\n$2 \\cdot {{b}} = {{valore}}$",
+  "somma": "Quanti gradi fanno in tutto gli angoli interni di un poligono con ${{n}}$ lati?",
+  "somma.sol": "Le diagonali che partono da un vertice dividono il poligono in ${{n}} - 2 = {{tr}}$ triangoli, ognuno con $180$°.\n\n${{tr}} \\cdot 180 = {{valore}}$",
+  "manca": "Quattro angoli di un pentagono misurano ${{a}}$°, ${{b}}$°, ${{c}}$° e ${{d}}$°. Quanti gradi misura il quinto?",
+  "manca.sol": "Un pentagono si divide in $3$ triangoli: gli angoli fanno $3 \\cdot 180 = 540$°. I quattro che conosci: ${{a}} + {{b}} + {{c}} + {{d}} = {{somma}}$.\n\n$540 - {{somma}} = {{valore}}$",
+  "angoloRegolare": "Un poligono regolare ha ${{n}}$ lati. Quanti gradi misura ogni angolo interno?",
+  "angoloRegolare.sol": "Girando intorno al poligono si fa un giro completo, diviso in ${{n}}$ angoli esterni uguali: $360 : {{n}} = {{e}}$°.\n\nL’angolo interno completa l’esterno a $180$°: $180 - {{e}} = {{valore}}$",
+  "latiRegolare": "Ogni angolo interno di un poligono regolare misura ${{i}}$°. Quanti lati ha il poligono?",
+  "latiRegolare.sol": "Ogni angolo esterno misura $180 - {{i}} = {{e}}$°. Tutti insieme fanno un giro completo.\n\n$360 : {{e}} = {{valore}}$",
+  "diagonali": "Quante diagonali ha un poligono con ${{n}}$ lati?",
+  "diagonali.sol": "Da ogni vertice partono ${{n}} - 3 = {{d}}$ diagonali: non si contano il vertice stesso e i due vicini. In tutto ${{n}} \\cdot {{d}} = {{p}}$, ma così ogni diagonale è contata due volte, una per estremo.\n\n${{p}} : 2 = {{valore}}$"
+}

@@ -1,0 +1,17 @@
+{
+  "esterno": "Nel triangolo ABC l’angolo in A misura ${{a}}$° e quello in B ${{b}}$°. Si prolunga il lato AC oltre C. Quanti gradi misura l’angolo **esterno** in C?",
+  "esterno.fig": "Triangolo ABC con gli angoli A di {{a}} gradi e B di {{b}} gradi; il lato AC è prolungato oltre C e forma un angolo esterno da trovare.",
+  "esterno.sol": "L’angolo interno in C è $180 - {{a}} - {{b}} = {{c}}$°. L’esterno lo completa a $180$°: $180 - {{c}} = {{valore}}$.\n\nPiù in fretta: l’angolo esterno è la somma dei due interni non vicini.\n\n${{a}} + {{b}} = {{valore}}$",
+  "latoMassimo": "Due lati di un triangolo misurano ${{a}}$ cm e ${{b}}$ cm. Il terzo è un numero intero di centimetri. Qual è la sua misura **più grande** possibile?",
+  "latoMassimo.sol": "Ogni lato è più corto della somma degli altri due: il terzo è minore di ${{a}} + {{b}} = {{limite}}$. Se fosse proprio ${{limite}}$ il triangolo si schiaccerebbe in un segmento.\n\n${{limite}} - 1 = {{valore}}$",
+  "latoMinimo": "Due lati di un triangolo misurano ${{a}}$ cm e ${{b}}$ cm. Il terzo è un numero intero di centimetri. Qual è la sua misura **più piccola** possibile?",
+  "latoMinimo.sol": "Il terzo lato, insieme a quello di ${{a}}$ cm, deve superare quello di ${{b}}$ cm: è maggiore di ${{b}} - {{a}} = {{limite}}$.\n\n${{limite}} + 1 = {{valore}}$",
+  "isoscele": "In un triangolo isoscele l’angolo **esterno** a uno degli angoli alla base misura ${{e}}$°. Quanti gradi misura l’angolo in alto, tra i due lati uguali?",
+  "isoscele.fig": "Triangolo isoscele con la base prolungata; l’angolo esterno alla base misura {{e}} gradi e quello in alto è da trovare.",
+  "isoscele.sol": "L’angolo interno alla base è $180 - {{e}} = {{base}}$°. Alla base ce ne sono due uguali: $2 \\cdot {{base}} = {{doppio}}$°.\n\n$180 - {{doppio}} = {{valore}}$",
+  "legati": "In un triangolo il secondo angolo è ${{k}}$ volte il primo, e il terzo supera il primo di ${{d}}$°. Quanti gradi misura il **primo**?",
+  "legati.sol": "Il primo è una parte, il secondo ${{k}}$ parti, il terzo una parte più ${{d}}$°. Togli i ${{d}}$°: $180 - {{d}} = {{resto}}$. Restano $1 + {{k}} + 1 = {{parti}}$ parti uguali.\n\n${{resto}} : {{parti}} = {{valore}}$",
+  "bisettrici": "In un triangolo ABC l’angolo in A misura ${{a}}$° e quello in B ${{b}}$°. Le bisettrici di A e di B, cioè le semirette che dividono a metà quei due angoli, si incontrano in P. Quanti gradi misura l’angolo APB?",
+  "bisettrici.fig": "Triangolo ABC con gli angoli A di {{a}} gradi e B di {{b}} gradi; le bisettrici di A e B si incontrano in un punto interno, dove l’angolo è da trovare.",
+  "bisettrici.sol": "Guarda il triangolo ABP. In A resta metà angolo, ${{a}} : 2 = {{ma}}$°, in B ${{b}} : 2 = {{mb}}$°.\n\n$180 - {{ma}} - {{mb}} = {{valore}}$"
+}

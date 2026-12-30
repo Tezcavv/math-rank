@@ -1,0 +1,18 @@
+{
+  "ipotenusa": "Un triangolo rettangolo ha i cateti di ${{a}}$ cm e ${{b}}$ cm. Quanti centimetri misura l’ipotenusa?",
+  "ipotenusa.fig": "Un triangolo rettangolo con i cateti di {{a}} cm e {{b}} cm e l’ipotenusa da trovare.",
+  "ipotenusa.sol": "Il quadrato dell’ipotenusa è la somma dei quadrati dei cateti: ${{a}}^2 + {{b}}^2 = {{a2}} + {{b2}} = {{s}}$.\n\n$\\sqrt{{{s}}} = {{valore}}$",
+  "cateto": "Un triangolo rettangolo ha l’ipotenusa di ${{c}}$ cm e un cateto di ${{a}}$ cm. Quanti centimetri misura l’altro cateto?",
+  "cateto.fig": "Un triangolo rettangolo con l’ipotenusa di {{c}} cm, un cateto di {{a}} cm e l’altro da trovare.",
+  "cateto.sol": "L’ipotenusa è il lato più lungo: dal suo quadrato si **toglie** quello del cateto. ${{c}}^2 - {{a}}^2 = {{c2}} - {{a2}} = {{d}}$.\n\n$\\sqrt{{{d}}} = {{valore}}$",
+  "scala": "Una scala lunga ${{c}}$ dm è appoggiata a un muro verticale. Il piede della scala dista ${{a}}$ dm dal muro. A quanti decimetri di altezza arriva la scala?",
+  "parco": "Per andare da un angolo all’angolo opposto di un campo rettangolare di ${{a}}$ m per ${{b}}$ m puoi seguire i due lati o tagliare in diagonale. Quanti metri risparmi tagliando?",
+  "parco.sol": "Seguendo i lati: ${{a}} + {{b}} = {{s}}$ m. La diagonale è l’ipotenusa: ${{a}}^2 + {{b}}^2 = {{a2}} + {{b2}} = {{s2}}$, e $\\sqrt{{{s2}}} = {{c}}$ m.\n\n${{s}} - {{c}} = {{valore}}$",
+  "schermo": "Uno schermo rettangolare misura ${{a}}$ cm per ${{b}}$ cm. Quanti centimetri misura la sua diagonale?",
+  "isoscele": "Un triangolo isoscele ha i lati uguali di ${{c}}$ cm e la base di ${{base}}$ cm. Quanti centimetri quadrati è la sua area?",
+  "isoscele.fig": "Un triangolo isoscele con i lati uguali di {{c}} cm e la base di {{base}} cm; l’altezza è tratteggiata.",
+  "isoscele.sol": "L’altezza divide la base a metà, ${{base}} : 2 = {{a}}$ cm, e forma due triangoli rettangoli uguali. ${{c}}^2 - {{a}}^2 = {{c2}} - {{a2}} = {{d}}$, quindi l’altezza è $\\sqrt{{{d}}} = {{h}}$ cm.\n\n${{base}} \\cdot {{h}} : 2 = {{valore}}$",
+  "trapezio": "Un trapezio rettangolo ha le basi di ${{maggiore}}$ cm e ${{minore}}$ cm e l’altezza di ${{h}}$ cm. Quanti centimetri misura il **perimetro**?",
+  "trapezio.fig": "Un trapezio rettangolo con le basi di {{maggiore}} cm e {{minore}} cm e l’altezza di {{h}} cm; una linea tratteggiata stacca un triangolo rettangolo.",
+  "trapezio.sol": "Manca il lato obliquo. È l’ipotenusa di un triangolo rettangolo che ha per cateti l’altezza e la differenza delle basi, ${{maggiore}} - {{minore}} = {{a}}$ cm. ${{a}}^2 + {{h}}^2 = {{a2}} + {{h2}} = {{s}}$, e $\\sqrt{{{s}}} = {{c}}$ cm.\n\n${{maggiore}} + {{minore}} + {{h}} + {{c}} = {{valore}}$"
+}

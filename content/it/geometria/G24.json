@@ -1,0 +1,15 @@
+{
+  "superficie": "Una scatola chiusa misura ${{a}}$ cm per ${{b}}$ cm per ${{c}}$ cm. Quanti centimetri quadrati è la sua superficie totale?",
+  "scatola.fig": "Una scatola di {{a}} cm per {{b}} cm per {{c}} cm.",
+  "superficie.sol": "Le facce sono sei, uguali a due a due. Le tre diverse hanno aree ${{a}} \\cdot {{b}} = {{ab}}$, ${{a}} \\cdot {{c}} = {{ac}}$ e ${{b}} \\cdot {{c}} = {{bc}}$. Insieme: ${{ab}} + {{ac}} + {{bc}} = {{s}}$.\n\n$2 \\cdot {{s}} = {{valore}}$",
+  "prisma": "La base di un prisma è un triangolo rettangolo con i cateti di ${{a}}$ cm e ${{b}}$ cm. Il prisma è alto ${{h}}$ cm. Quanti centimetri cubi è il volume?",
+  "prisma.fig": "Un prisma con la base a triangolo rettangolo, cateti di {{a}} cm e {{b}} cm, e l’altezza di {{h}} cm.",
+  "prisma.sol": "L’area della base è metà del prodotto dei cateti: ${{a}} \\cdot {{b}} : 2 = {{base}}$. Il volume è l’area della base per l’altezza.\n\n${{base}} \\cdot {{h}} = {{valore}}$",
+  "cilindro": "Un cilindro ha il raggio di base di ${{r}}$ cm e l’altezza di ${{h}}$ cm. Quanti centimetri cubi è il volume? Lascia $\\pi$ nel risultato.",
+  "cilindro.fig": "Un cilindro con il raggio di {{r}} cm e l’altezza di {{h}} cm.",
+  "cilindro.sol": "La base è un cerchio di area $\\pi \\cdot {{r}}^2 = {{base}}\\pi$. Il volume è l’area della base per l’altezza.\n\n${{base}}\\pi \\cdot {{h}} = {{valore}}\\pi$",
+  "altezza": "Un cilindro ha il volume di ${{v}}\\pi$ centimetri cubi e il raggio di base di ${{r}}$ cm. Quanti centimetri misura l’altezza?",
+  "altezza.sol": "L’area della base è $\\pi \\cdot {{r}}^2 = {{base}}\\pi$. Dividi il volume per l’area della base: $\\pi$ si semplifica.\n\n${{v}} : {{base}} = {{valore}}$",
+  "totale": "Un cilindro chiuso ha il raggio di base di ${{r}}$ cm e l’altezza di ${{h}}$ cm. Quanti centimetri quadrati è la sua superficie **totale**? Lascia $\\pi$ nel risultato.",
+  "totale.sol": "Le due basi: $2 \\cdot \\pi \\cdot {{r}}^2 = {{basi}}\\pi$. La superficie laterale, srotolata, è un rettangolo con la base lunga quanto la circonferenza, ${{c}}\\pi$ cm, e l’altezza di ${{h}}$ cm: ${{c}}\\pi \\cdot {{h}} = {{lat}}\\pi$.\n\n${{basi}}\\pi + {{lat}}\\pi = {{valore}}\\pi$"
+}
