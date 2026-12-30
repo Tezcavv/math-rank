@@ -23,7 +23,7 @@ describe('mappa degli argomenti', () => {
 
   test('ogni rank di una materia ha almeno 5 argomenti e uno per la domanda finale', () => {
     for (const materia of ['numeri', 'algebra', 'geometria', 'dati']) {
-      for (const rank of materia === 'dati' ? ['bronze'] : ['bronze', 'silver', 'gold']) {
+      for (const rank of materia === 'dati' ? ['bronze', 'silver'] : ['bronze', 'silver', 'gold']) {
         const gruppo = argomenti.filter((argomento) => argomento.materia === materia && argomento.rank === rank);
         expect(gruppo.length).toBeGreaterThanOrEqual(5);
         expect(gruppo.filter(({ finale }) => finale)).toHaveLength(1);

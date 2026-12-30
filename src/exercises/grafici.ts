@@ -13,29 +13,34 @@ const conVirgola = (valore: number) => String(Math.round(valore * 1000) / 1000).
 const tacche = (massimo: number, passo: number) =>
   Array.from({ length: Math.round(massimo / passo) + 1 }, (_, i) => i * passo);
 
-/** Asse verticale da 0 a massimo, con le linee orizzontali che aiutano a leggere i valori. */
-function scalaVerticale(massimo: number, passo: number): Elemento[] {
+/** Asse verticale, con le linee orizzontali che aiutano a leggere i valori. Di solito parte da 0. */
+function scalaVerticale(massimo: number, passo: number, da = 0): Elemento[] {
+  const alto = massimo - da;
   return [
-    ...tacche(massimo, passo).flatMap((v): Elemento[] => [
-      tenue([0, v / massimo], [LARGHEZZA, v / massimo]),
-      scritta(conVirgola(v), [0, v / massimo], [-0.6, 0]),
+    ...tacche(alto, passo).flatMap((v): Elemento[] => [
+      tenue([0, v / alto], [LARGHEZZA, v / alto]),
+      scritta(conVirgola(da + v), [0, v / alto], [-0.6, 0]),
     ]),
     segmento([0, 0], [0, 1.05]),
     segmento([0, 0], [LARGHEZZA, 0]),
   ];
 }
 
-/** Grafico a barre. L'asse verticale arriva al primo multiplo del passo che contiene tutti i valori. */
-export function barre(nomi: string[], valori: number[], passo: number): Elemento[] {
+/**
+ * Grafico a barre. L'asse verticale arriva al primo multiplo del passo che contiene tutti i valori.
+ * Con da diverso da 0 l'asse è tagliato: serve per mostrare i grafici ingannevoli.
+ */
+export function barre(nomi: string[], valori: number[], passo: number, da = 0): Elemento[] {
   const massimo = Math.ceil(Math.max(...valori) / passo) * passo;
   const largo = LARGHEZZA / nomi.length;
   return [
-    ...scalaVerticale(massimo, passo),
+    ...scalaVerticale(massimo, passo, da),
     ...valori.flatMap((v, i): Elemento[] => {
-      const [da, a] = [(i + 0.2) * largo, (i + 0.8) * largo];
+      const [sinistra, destra] = [(i + 0.2) * largo, (i + 0.8) * largo];
+      const cima = (v - da) / (massimo - da);
       return [
-        { tipo: 'poligono', punti: [[da, 0], [a, 0], [a, v / massimo], [da, v / massimo]], pieno: true },
-        scritta(nomi[i]!, [(da + a) / 2, 0], [0, -0.9]),
+        { tipo: 'poligono', punti: [[sinistra, 0], [destra, 0], [destra, cima], [sinistra, cima]], pieno: true },
+        scritta(nomi[i]!, [(sinistra + destra) / 2, 0], [0, -0.9]),
       ];
     }),
   ];
@@ -196,13 +201,15 @@ export function albero(rami: Ramo[]): Elemento[] {
     let y = alto;
     return lista.flatMap((ramo): Elemento[] => {
       const spazio = ramo.rami ? foglie(ramo.rami) : 1;
-      const fine: Punto = [(livello + 1) * 1.5, y - spazio / 2];
+      const fine: Punto = [1.1 + livello * 2, y - spazio / 2];
       y -= spazio;
-      const inizio: Punto = livello === 0 ? partenza : [partenza[0] + 0.28, partenza[1]];
+      const inizio: Punto = livello === 0 ? partenza : [partenza[0] + 0.8, partenza[1]];
       const sale = fine[1] >= partenza[1];
       return [
         segmento(inizio, [fine[0] - 0.12, fine[1]]),
         scritta(ramo.nome, fine, [0.4, 0]),
+        // Una scritta vuota più a destra: tiene lo spazio per il nome.
+        scritta('', [fine[0] + 0.45, fine[1]]),
         scritta(ramo.testo, [(inizio[0] + fine[0]) / 2, (inizio[1] + fine[1]) / 2], [0, sale ? 0.9 : -0.9]),
         ...(ramo.rami ? disegna(ramo.rami, fine, fine[1] + spazio / 2, livello + 1) : []),
       ];

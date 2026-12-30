@@ -1,0 +1,53 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figuraLarga } from '../../../src/exercises/figure';
+import { tabella } from '../../../src/exercises/grafici';
+
+## L’idea
+
+A volte un dato conta più di un altro: perché compare più volte, o perché ha un **peso** maggiore. In questi casi si usa la **media pesata**: ogni valore si moltiplica per il suo peso e la somma si divide per il **totale dei pesi**.
+
+<Disegno figura={figuraLarga('Tabella dei voti. Il 5 compare 2 volte, il 6 compare 5 volte, il 7 compare 2 volte, l’8 compare 1 volta.', tabella([['voto', '5', '6', '7', '8'], ['volte', '2', '5', '2', '1']]))} />
+
+$$
+5 \cdot 2 + 6 \cdot 5 + 7 \cdot 2 + 8 \cdot 1 = 62
+$$
+
+I voti sono $2 + 5 + 2 + 1 = 10$.
+
+$$
+62 : 10 = 6{,}2
+$$
+
+## Esempi svolti
+
+### Voti con un peso
+
+Scritto $8$ con peso $3$, orale $6$ con peso $2$.
+
+$$
+\frac{8 \cdot 3 + 6 \cdot 2}{3 + 2} = \frac{36}{5}
+$$
+
+Cioè $36 : 5 = 7{,}2$. È più vicino a $8$, perché lo scritto pesa di più.
+
+### Due gruppi
+
+Un gruppo di $10$ persone ha media $6$, un altro di $30$ ha media $8$. I totali sono $10 \cdot 6 = 60$ e $30 \cdot 8 = 240$.
+
+$$
+(60 + 240) : 40 = 7{,}5
+$$
+
+### Il voto che serve
+
+Hai $3$ verifiche con media $6$ e peso $1$. L’esame ha peso $2$. Per avere media $7$ servono $5 \cdot 7 = 35$. Ne hai già $3 \cdot 6 = 18$, ne restano $35 - 18 = 17$. L’esame conta due volte.
+
+$$
+17 : 2 = 8{,}5
+$$
+
+## Errori tipici
+
+- **Dividere per il numero di valori diversi.** Nella tabella i voti sono $10$, non $4$.
+- **Fare la media delle medie.** Tra $6$ e $8$ darebbe $7$, ma il gruppo più grande deve contare di più.
+- **Dimenticare di moltiplicare per il peso** quando si cerca un voto mancante.

@@ -1,0 +1,11 @@
+{
+  "luoghi": "Torino;Bari;Lecce;Trento;Pisa;Cagliari;Pesaro;Genova;Udine;Catania;Siena;Parma",
+  "campo": "A {{luogo}}, in sei giorni, si misurano queste temperature in gradi: ${{dati}}$. Qual è il **campo di variazione**?",
+  "campo.sol": "Il campo di variazione è la distanza tra il dato più grande e il più piccolo.\n\n${{max}} - {{min}} = {{valore}}$",
+  "scarto": "Quattro dati: ${{dati}}$. Calcola lo **scarto medio**, cioè la media delle distanze dei dati dalla loro media.",
+  "scarto.sol": "Media: ${{somma}} = {{s}}$ e ${{s}} : 4 = {{media}}$.\n\nLe distanze dalla media, senza segno, sono ${{scarti}}$. Ora la loro media: ${{conti}} = {{p}}$.\n\n${{p}} : 4 = {{valore}}$",
+  "massimo": "Quattro dati sono ${{dati}}$. Ne aggiungi un quinto, più grande di tutti, e il **campo di variazione** diventa ${{campo}}$. Qual è la **media** dei cinque dati?",
+  "massimo.sol": "Il più piccolo resta ${{min}}$, quindi il nuovo dato è ${{min}} + {{campo}} = {{max}}$.\n\n${{somma}} = {{s}}$\n\n${{s}} : 5 = {{valore}}$",
+  "estremi": "Quattro dati hanno media ${{media}}$ e campo di variazione ${{campo}}$. I due dati centrali sono tutti e due uguali alla media. Qual è il dato **più grande**?",
+  "estremi.sol": "La somma dei quattro dati è $4 \\cdot {{media}} = {{tutto}}$. I due centrali fanno ${{doppio}}$, quindi anche il più piccolo e il più grande insieme fanno ${{tutto}} - {{doppio}} = {{doppio}}$.\n\nStanno alla stessa distanza dalla media, uno sotto e uno sopra: ${{campo}} : 2 = {{meta}}$.\n\n${{media}} + {{meta}} = {{valore}}$"
+}

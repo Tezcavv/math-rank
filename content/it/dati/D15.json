@@ -1,0 +1,13 @@
+{
+  "relativaDado": "Lanci un dado ${{n}}$ volte e il sei esce ${{k}}$ volte. Qual è la **frequenza relativa** del sei? Scrivi una frazione ridotta ai minimi termini.",
+  "relativaVoti": "A una votazione partecipano ${{n}}$ persone e ${{k}}$ votano sì. Qual è la **frequenza relativa** dei sì? Scrivi una frazione ridotta ai minimi termini.",
+  "relativa.sol": "La frequenza assoluta è quante volte succede, ${{k}}$. Quella relativa è divisa per il totale, ${{n}}$.\n\n${{k}} : {{n}} = {{passaggi}}$",
+  "percentuale": "In un sondaggio con ${{n}}$ risposte, ${{k}}$ persone dicono di andare a scuola a piedi. Qual è la **frequenza percentuale**?",
+  "percentuale.sol": "Dividi per il totale e riporta a $100$.\n\n$\\frac{{{k}}}{{{n}}} \\cdot 100 = {{valore}}$",
+  "assoluta": "In una raccolta di ${{n}}$ dati, un valore ha frequenza **relativa** ${{f}}$. Quante volte compare?",
+  "assoluta.sol": "La frequenza relativa è una parte del totale: per tornare al numero di volte si moltiplica.\n\n${{n}} \\cdot {{f}} = {{valore}}$",
+  "totale": "In un sondaggio il ${{p}}\\%$ risponde «sì», il ${{q}}\\%$ «no» e le altre ${{k}}$ persone «non so». Quante persone hanno risposto **in tutto**?",
+  "totale.sol": "I «non so» sono $100 - {{p}} - {{q}} = {{r}}$ su cento, e corrispondono a ${{k}}$ persone.\n\n${{k}} : {{r}} \\cdot 100 = {{valore}}$",
+  "gruppi": "Chi suona uno strumento? Nel corso A, che ha ${{n}}$ iscritti, sono ${{p}}$ su cento. Nel corso B, che ha ${{m}}$ iscritti, sono ${{q}}$ su cento. Quale **percentuale** suona uno strumento, tra tutti gli iscritti dei due corsi?",
+  "gruppi.sol": "Le percentuali di gruppi diversi non si possono sommare né mediare: passa ai numeri.\n\nCorso A: ${{n}} \\cdot {{p}} : 100 = {{a}}$. Corso B: ${{m}} \\cdot {{q}} : 100 = {{b}}$.\n\nInsieme sono ${{a}} + {{b}} = {{c}}$ su ${{n}} + {{m}} = {{tot}}$.\n\n$\\frac{{{c}}}{{{tot}}} \\cdot 100 = {{valore}}$"
+}

@@ -113,5 +113,14 @@
   {"id":"D11","materia":"dati","rank":"bronze","entra":"I","prerequisiti":["D07"],"classe":"5ª elementare"},
   {"id":"D12","materia":"dati","rank":"bronze","entra":"I","prerequisiti":["D08","B16"],"classe":"5ª elementare"},
   {"id":"D13","materia":"dati","rank":"bronze","entra":"I","prerequisiti":["D07","B19"],"classe":"5ª elementare"},
-  {"id":"D14","materia":"dati","rank":"bronze","entra":"I","finale":true,"prerequisiti":["D09","D10","D11","D12","D13"],"classe":"5ª elementare"}
+  {"id":"D14","materia":"dati","rank":"bronze","entra":"I","finale":true,"prerequisiti":["D09","D10","D11","D12","D13"],"classe":"5ª elementare"},
+  {"id":"D15","materia":"dati","rank":"silver","entra":"V","prerequisiti":["B19","N04"],"classe":"1ª media"},
+  {"id":"D16","materia":"dati","rank":"silver","entra":"V","prerequisiti":["D09","N05"],"classe":"1ª media"},
+  {"id":"D17","materia":"dati","rank":"silver","entra":"V","prerequisiti":["D11","D13"],"classe":"1ª media"},
+  {"id":"D18","materia":"dati","rank":"silver","entra":"V","prerequisiti":["D12","N04"],"classe":"2ª media"},
+  {"id":"D19","materia":"dati","rank":"silver","entra":"IV","prerequisiti":["D15","D16"],"classe":"2ª media"},
+  {"id":"D20","materia":"dati","rank":"silver","entra":"IV","prerequisiti":["D16"],"classe":"2ª media"},
+  {"id":"D21","materia":"dati","rank":"silver","entra":"IV","prerequisiti":["D18","N05"],"classe":"3ª media"},
+  {"id":"D22","materia":"dati","rank":"silver","entra":"IV","prerequisiti":["D15","D18","N09"],"classe":"3ª media"},
+  {"id":"D23","materia":"dati","rank":"silver","entra":"I","finale":true,"prerequisiti":["D17","D19","D20","D21","D22"],"classe":"3ª media"}
 ]

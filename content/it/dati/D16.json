@@ -1,0 +1,13 @@
+{
+  "media": "Calcola la **media** di questi dati: ${{dati}}$.",
+  "media.sol": "Somma i dati: ${{somma}} = {{s}}$. Poi dividi per quanti sono, cioè $5$.\n\n${{s}} : 5 = {{valore}}$",
+  "mediana": "Qual è la **mediana** di questi dati? ${{dati}}$.",
+  "mediana.sol": "Prima mettili in ordine: ${{ordinati}}$.\n\nLa mediana è il dato al centro. I dati sono ${{n}}$: ce ne sono ${{meta}}$ prima e ${{meta}}$ dopo, quindi è il numero ${{posto}}$ della fila, perché $({{n}} + 1) : 2 = {{posto}}$.\n\nLa mediana è ${{valore}}$",
+  "pari.sol": "Prima mettili in ordine: ${{ordinati}}$.\n\nI dati sono ${{n}}$, un numero pari: al centro ce ne sono due, ${{a}}$ e ${{b}}$. La mediana è a metà tra loro.\n\n$({{a}} + {{b}}) : 2 = {{valore}}$",
+  "fuori": "Ecco i minuti di attesa di cinque persone: ${{dati}}$. Di quanto la **media** supera la **mediana**?",
+  "fuori.sol": "Media: ${{somma}} = {{s}}$ e ${{s}} : 5 = {{media}}$.\n\nMediana: in ordine sono ${{ordinati}}$, al centro c’è ${{mediana}}$.\n\nL’attesa più lunga sposta la media, non la mediana.\n\n${{media}} - {{mediana}} = {{valore}}$",
+  "nota": "Questi sei dati sono già in ordine crescente: ${{a}}$, ${{b}}$, ${{c}}$, $x$, ${{d}}$, ${{e}}$. La loro **mediana** è ${{m}}$. Quanto vale $x$?",
+  "nota.sol": "I due dati al centro sono ${{c}}$ e $x$, e la mediana è a metà tra loro. La loro somma è quindi il doppio della mediana, $2 \\cdot {{m}} = {{doppio}}$.\n\n$x = {{doppio}} - {{c}} = {{valore}}$",
+  "togli": "La media di ${{n}}$ numeri è ${{media}}$. Se si toglie il più grande, la media dei rimanenti è ${{nuova}}$. Qual è il numero tolto?",
+  "togli.sol": "Passa alle somme. Tutti: ${{n}} \\cdot {{media}} = {{p}}$. Senza il più grande: ${{meno}} \\cdot {{nuova}} = {{q}}$.\n\nLa differenza è il numero tolto.\n\n${{p}} - {{q}} = {{valore}}$"
+}

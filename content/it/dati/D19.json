@@ -1,0 +1,15 @@
+{
+  "luoghi": "Torino;Bari;Lecce;Trento;Pisa;Cagliari;Pesaro;Genova;Udine;Catania;Siena;Parma",
+  "voto": "{{v}}: {{f}} volte",
+  "rigaVoto": "voto",
+  "rigaVolte": "volte",
+  "tabella": "La tabella dice quante volte compare ogni voto in una verifica, su ${{n}}$ studenti di {{luogo}}. Qual è la **media** dei voti?",
+  "tabella.fig": "Tabella con i voti e quante volte compaiono. Voto {{dati}}.",
+  "tabella.sol": "Ogni voto va contato tante volte quante compare.\n\n${{conti}} = {{somma}}$\n\nIn tutto i voti sono ${{volte}} = {{n}}$.\n\n${{somma}} : {{n}} = {{valore}}$",
+  "pesi": "Un voto finale si calcola con una **media pesata**: scritto ${{a}}$ con peso ${{p}}$, orale ${{b}}$ con peso ${{q}}$, progetto ${{c}}$ con peso ${{r}}$. Qual è il voto finale?",
+  "pesi.sol": "Un voto con un peso più grande conta di più: si moltiplica ogni voto per il suo peso.\n\n${{a}} \\cdot {{p}} + {{b}} \\cdot {{q}} + {{c}} \\cdot {{r}} = {{somma}}$\n\nSi divide per la somma dei pesi: ${{p}} + {{q}} + {{r}} = {{n}}$.\n\n${{somma}} : {{n}} = {{valore}}$",
+  "gruppi": "Un gruppo di ${{n}}$ persone ha letto in media ${{a}}$ libri. Un altro gruppo di ${{m}}$ persone ne ha letti in media ${{b}}$. Qual è la media dei libri letti, considerando **tutte** le persone insieme?",
+  "gruppi.sol": "I gruppi hanno un numero diverso di persone, quindi la media delle due medie sarebbe sbagliata. Servono i totali.\n\n${{n}} \\cdot {{a}} = {{p}}$ e ${{m}} \\cdot {{b}} = {{q}}$: insieme ${{p}} + {{q}} = {{somma}}$ libri.\n\nLe persone sono ${{n}} + {{m}} = {{tot}}$.\n\n${{somma}} : {{tot}} = {{valore}}$",
+  "serve": "Hai fatto ${{n}}$ verifiche con peso $1$ e la loro media è ${{fatta}}$. Manca l’esame finale, che ha peso ${{peso}}$. Che voto devi prendere **all’esame** per avere media finale ${{media}}$?",
+  "serve.sol": "I pesi in tutto sono ${{n}} + {{peso}} = {{tot}}$. Per avere media ${{media}}$ serve un totale di ${{tot}} \\cdot {{media}} = {{p}}$.\n\nLe verifiche danno ${{n}} \\cdot {{fatta}} = {{q}}$. All’esame restano da coprire ${{p}} - {{q}} = {{d}}$, e il suo voto conta ${{peso}}$ volte.\n\n${{d}} : {{peso}} = {{valore}}$"
+}

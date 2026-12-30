@@ -1,0 +1,51 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figuraLarga } from '../../../src/exercises/figure';
+import { tabella } from '../../../src/exercises/grafici';
+
+## L’idea
+
+La **frequenza assoluta** dice quante volte compare un dato. Da sola però non basta: $12$ voti a favore sono tanti su $15$ e pochi su $200$.
+
+La **frequenza relativa** confronta con il totale: si divide la frequenza assoluta per il numero di tutti i dati. Moltiplicando per $100$ si ottiene la **frequenza percentuale**.
+
+<Disegno figura={figuraLarga('Tabella con 20 persone. A piedi: 8, 0,4, 40%. In bus: 7, 0,35, 35%. In bici: 5, 0,25, 25%.', tabella([['', 'volte', 'relativa', '%'], ['a piedi', '8', '0,4', '40'], ['in bus', '7', '0,35', '35'], ['in bici', '5', '0,25', '25']]))} />
+
+$$
+\frac{8}{20} = 0{,}4
+$$
+
+Le frequenze relative fanno sempre $1$, quelle percentuali $100$.
+
+## Esempi svolti
+
+### Dalla frequenza al numero
+
+Su $80$ dati, un valore ha frequenza relativa $0{,}15$. Compare:
+
+$$
+80 \cdot 0{,}15 = 12
+$$
+
+### Trovare il totale
+
+Il $45\%$ risponde sì, il $35\%$ no, le altre $18$ persone non sanno. I «non so» sono $100 - 45 - 35 = 20$ su cento.
+
+$$
+18 : 20 \cdot 100 = 90
+$$
+
+### Due gruppi diversi
+
+Nel corso A, con $20$ iscritti, suonano $30$ su cento: $20 \cdot 30 : 100 = 6$ persone. Nel corso B, con $30$ iscritti, $80$ su cento: $30 \cdot 80 : 100 = 24$. In tutto $6 + 24 = 30$ su $50$.
+
+$$
+\frac{30}{50} \cdot 100 = 60
+$$
+
+La media delle due percentuali sarebbe $55$: è sbagliata, perché i gruppi non sono grandi uguali.
+
+## Errori tipici
+
+- **Confrontare frequenze assolute di gruppi diversi.** Usa quelle relative.
+- **Fare la media delle percentuali.** Va bene solo se i gruppi hanno lo stesso numero di elementi.
+- **Dividere al contrario.** Il totale va sotto, quindi la frequenza relativa non supera mai $1$.

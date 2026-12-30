@@ -1,0 +1,14 @@
+{
+  "luoghi": "Torino;Bari;Lecce;Trento;Pisa;Cagliari;Pesaro;Genova;Udine;Catania;Siena;Parma",
+  "pioggia": "A {{luogo}} la probabilità di pioggia per domani è ${{p}}\\%$. Qual è la probabilità, in percentuale, che **non** piova?",
+  "pioggia.sol": "O piove o non piove: insieme le due probabilità fanno il $100\\%$.\n\n$100 - {{p}} = {{valore}}$",
+  "contrario": "La probabilità di vincere a un gioco è ${{f}}$. Qual è la probabilità di **non** vincere?",
+  "contrario.sol": "Un evento e il suo contrario insieme sono certi: le probabilità fanno $1$.\n\n$1 - {{f}} = {{valore}}$",
+  "attesi": "Una ruota ha ${{q}}$ settori uguali e ${{p}}$ sono rossi. La fai girare ${{n}}$ volte. Quante volte ti **aspetti** che esca il rosso?",
+  "attesiUno": "Una ruota ha ${{q}}$ settori uguali e uno solo è rosso. La fai girare ${{n}}$ volte. Quante volte ti **aspetti** che esca il rosso?",
+  "attesi.sol": "La probabilità del rosso è ${{f}}$. Su molte prove ti aspetti circa quella parte del totale.\n\n${{n}} \\cdot {{f}} = {{valore}}$",
+  "stima": "Un sacchetto contiene ${{q}}$ palline, rosse e blu. Ne prendi una, guardi il colore e la rimetti dentro: lo fai ${{n}}$ volte ed esce rossa ${{volte}}$ volte. Quante palline rosse ti **aspetti** che ci siano nel sacchetto?",
+  "stima.sol": "La frequenza relativa del rosso è $\\frac{{{volte}}}{{{n}}} = {{f}}$. Con tante prove è vicina alla probabilità.\n\n${{q}} \\cdot {{f}} = {{valore}}$",
+  "incompatibili": "In un sacchetto ci sono ${{n}}$ palline rosse, blu e verdi. La probabilità di prenderne una rossa è ${{f}}$, quella di prenderne una blu è ${{g}}$. Quante sono le **verdi**?",
+  "incompatibili.sol": "Le rosse sono ${{n}} \\cdot {{f}} = {{rosse}}$. Le blu sono ${{n}} \\cdot {{g}} = {{blu}}$.\n\nLe verdi sono il resto.\n\n${{n}} - {{rosse}} - {{blu}} = {{valore}}$"
+}
