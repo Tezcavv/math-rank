@@ -232,7 +232,7 @@ export function parallele(gradi: number, testi: { sotto: string; sopra: string }
   const b: Punto = [1 / Math.tan(gradi * RADIANTI), 1];
   const centro = b[0] / 2;
   const [medioSopra, daSopra, aSopra] =
-    posizione === 'corrispondenti' ? [gradi / 2, 0, gradi] : posizione === 'alterni' ? [180 + gradi / 2, 180, 180 + gradi] : [(180 + gradi) / 2 + 90, 180 + gradi, 360];
+    posizione === 'corrispondenti' ? [gradi / 2, 0, gradi] : posizione === 'alterni' ? [180 + gradi / 2, 180, 180 + gradi] : [270 + gradi / 2, 180 + gradi, 360];
   return [
     segmento([centro - 1.2, 0], [centro + 1.2, 0]),
     segmento([centro - 1.2, 1], [centro + 1.2, 1]),

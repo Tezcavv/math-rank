@@ -1,0 +1,14 @@
+{
+  "piano": "Un triangolo ha i vertici A {{a}}, B {{b}} e C {{c}}. Quanto vale la sua area?",
+  "piano.fig": "Piano cartesiano con il triangolo di vertici A {{a}}, B {{b}} e C {{c}}.",
+  "piano.sol": "Nessun lato è parallelo agli assi. Racchiudi il triangolo in un rettangolo di ${{l}}$ per ${{h}}$, con area ${{l}} \\cdot {{h}} = {{tutto}}$, e togli i tre triangoli rettangoli che avanzano.\n\n${{ux}} \\cdot {{uy}} : 2 = {{t1}}$\n\n${{dx}} \\cdot {{dy}} : 2 = {{t2}}$\n\n${{vx}} \\cdot {{vy}} : 2 = {{t3}}$\n\n${{tutto}} - {{t1}} - {{t2}} - {{t3}} = {{valore}}$",
+  "semicerchio": "AB è il diametro di una semicirconferenza con il raggio di ${{r}}$ cm. C è un punto della semicirconferenza e H è la sua proiezione su AB, con AH di ${{p}}$ cm. Quanti centimetri quadrati è l’area del triangolo ABC?",
+  "semicerchio.fig": "Una semicirconferenza di diametro AB con un punto C, unito ad A e a B; CH è l’altezza tratteggiata.",
+  "semicerchio.sol": "L’angolo in C insiste su mezza circonferenza, quindi è retto: vale il secondo teorema di Euclide. AB misura $2 \\cdot {{r}} = {{d}}$ cm e HB ${{d}} - {{p}} = {{q}}$ cm.\n\n${{p}} \\cdot {{q}} = {{h2}}$, quindi l’altezza CH è $\\sqrt{{{h2}}} = {{h}}$ cm.\n\n${{d}} \\cdot {{h}} : 2 = {{valore}}$",
+  "tangenti": "Da un punto P si tracciano le due tangenti a una circonferenza di centro O con il raggio di ${{r}}$ cm, che la toccano in A e in B. L’angolo APB misura $60$°. Quanti centimetri quadrati è l’area del quadrilatero PAOB? Dai il risultato esatto.",
+  "tangenti.fig": "Da un punto P partono due tangenti a una circonferenza con il raggio di {{r}} cm; i punti di contatto A e B sono uniti al centro O.",
+  "tangenti.sol": "PO divide l’angolo in P in due angoli di $30$°. Il triangolo PAO è rettangolo in A, con il raggio di fronte ai $30$°: l’ipotenusa PO misura $2 \\cdot {{r}} = {{d}}$ cm e PA misura $\\sqrt{{{d}}^2 - {{r}}^2 } = {{t}}$ cm.\n\nIl quadrilatero è formato da due triangoli uguali a questo: due volte metà del prodotto dei cateti.\n\n${{r}} \\cdot {{t}} = {{valore}}$",
+  "circoscritto": "Un trapezio isoscele ha le basi di ${{maggiore}}$ cm e ${{minore}}$ cm e i suoi quattro lati sono tutti tangenti a una stessa circonferenza. Quanti centimetri misura il raggio della circonferenza?",
+  "circoscritto.fig": "Trapezio isoscele con le basi di {{maggiore}} cm e {{minore}} cm e una circonferenza tangente ai quattro lati.",
+  "circoscritto.sol": "In un quadrilatero circoscritto le somme dei lati opposti sono uguali: i due lati obliqui insieme misurano ${{maggiore}} + {{minore}} = {{somma}}$ cm, quindi ognuno ${{somma}} : 2 = {{lato}}$ cm.\n\nMetà differenza delle basi: $({{maggiore}} - {{minore}}) : 2 = {{meta}}$ cm. Con Pitagora ${{lato}}^2 - {{meta}}^2 = {{h2}}$, quindi l’altezza è $\\sqrt{{{h2}}} = {{h}}$ cm. L’altezza è il diametro della circonferenza.\n\n${{h}} : 2 = {{valore}}$"
+}

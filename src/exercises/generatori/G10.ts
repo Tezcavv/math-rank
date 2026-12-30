@@ -43,7 +43,7 @@ export const GENERATORI_G10 = [
     };
   }),
   generatore('G10-quadrilatero', 930, (casuale) => {
-    const [a, b, c] = [intero(casuale, 60, 120), intero(casuale, 60, 110), intero(casuale, 60, 100)];
+    const [a, b, c] = [intero(casuale, 65, 120), intero(casuale, 65, 110), intero(casuale, 65, 100)];
     return {
       testo: t('quadrilatero', { a, b, c }),
       risposta: risultato(360 - a - b - c),

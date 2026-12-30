@@ -1,0 +1,15 @@
+{
+  "incrocio": "I segmenti AC e BD si incrociano in O, e AB è parallelo a CD. AO misura ${{ao}}$ cm, OC ${{oc}}$ cm e AB ${{ab}}$ cm. Quanti centimetri misura CD?",
+  "incrocio.fig": "I segmenti AC e BD si incrociano in O e formano due triangoli, OAB e OCD; AO misura {{ao}} cm, OC {{oc}} cm, AB {{ab}} cm.",
+  "incrocio.sol": "Gli angoli in O sono opposti al vertice, quelli in A e in C sono alterni interni: OAB e OCD hanno gli angoli uguali e sono simili. AO sta a OC come AB sta a CD.\n\n${{oc}} \\cdot {{ab}} : {{ao}} = {{valore}}$",
+  "aree": "Due triangoli simili hanno due lati corrispondenti di ${{p}}$ cm e ${{q}}$ cm. L’area del primo è ${{a}}$ centimetri quadrati. Quanti centimetri quadrati è l’area del secondo?",
+  "aree.sol": "Il rapporto tra i lati è $\\frac{{{q}}}{{{p}}} = \\frac{{{fq}}}{{{fp}}}$. Quello tra le aree è il suo quadrato, $\\frac{{{q2}}}{{{p2}}}$.\n\n${{a}} \\cdot \\frac{{{q2}}}{{{p2}}} = {{b}}$",
+  "lati": "Due triangoli simili hanno le aree di ${{a}}$ e ${{b}}$ centimetri quadrati. Un lato del primo misura ${{p}}$ cm. Quanti centimetri misura il lato corrispondente del secondo?",
+  "lati.sol": "Il rapporto tra le aree è $\\frac{{{b}}}{{{a}}} = \\frac{{{q2}}}{{{p2}}}$. Quello tra i lati è la sua radice quadrata, $\\frac{{{fq}}}{{{fp}}}$.\n\n${{p}} \\cdot \\frac{{{fq}}}{{{fp}}} = {{q}}$",
+  "taglio": "Nel triangolo ABC, di area ${{area}}$ centimetri quadrati, la parallela a BC taglia AB in D e AC in E. AD misura ${{ad}}$ cm e DB ${{db}}$ cm. Quanti centimetri quadrati è l’area del **trapezio** DBCE?",
+  "taglio.fig": "Triangolo ABC diviso dalla parallela DE a BC in un triangolo piccolo in alto e un trapezio in basso.",
+  "taglio.sol": "I triangoli ADE e ABC sono simili. Il rapporto è tra AD e tutto AB, cioè ${{ad}} + {{db}}$: vale $\\frac{{{ad}}}{{{ad}} + {{db}}} = \\frac{{{p}}}{{{q}}}$. Le aree sono nel rapporto $\\frac{{{p2}}}{{{q2}}}$: il triangolo piccolo ha area ${{area}} \\cdot \\frac{{{p2}}}{{{q2}}} = {{piccola}}$.\n\n${{area}} - {{piccola}} = {{valore}}$",
+  "quadrato": "Un triangolo con gli angoli alla base acuti ha la base di ${{b}}$ cm e l’altezza di ${{h}}$ cm. Dentro c’è un quadrato con un lato sulla base e gli altri due vertici sui lati del triangolo. Quanti centimetri misura il lato del quadrato?",
+  "quadrato.fig": "Triangolo con la base di {{b}} cm e l’altezza di {{h}} cm; un quadrato è appoggiato sulla base e tocca gli altri due lati.",
+  "quadrato.sol": "Sopra il quadrato resta un triangolo simile a quello grande. Se il lato è $l$, la sua base è $l$ e la sua altezza ${{h}} - l$. Dalla proporzione con ${{b}}$ e ${{h}}$ si ottiene che $l$ per la somma di base e altezza è uguale al loro prodotto: ${{b}} \\cdot {{h}} = {{p}}$ e ${{b}} + {{h}} = {{s}}$.\n\n${{p}} : {{s}} = {{valore}}$"
+}

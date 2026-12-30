@@ -1,0 +1,15 @@
+{
+  "euclide.fig": "Triangolo ABC rettangolo in A, con l’ipotenusa BC in basso e l’altezza AH tratteggiata.",
+  "cateto": "Nel triangolo ABC, rettangolo in A, l’ipotenusa BC misura ${{ip}}$ cm e la proiezione BH del cateto AB sull’ipotenusa misura ${{pr}}$ cm. Quanti centimetri misura AB?",
+  "cateto.sol": "Primo teorema di Euclide: il quadrato costruito su un cateto è equivalente al rettangolo che ha per lati l’ipotenusa e la proiezione di quel cateto. ${{ip}} \\cdot {{pr}} = {{q}}$.\n\n$\\sqrt{{{q}}} = {{ca}}$",
+  "ipotenusa": "Nel triangolo ABC, rettangolo in A, il cateto AB misura ${{ca}}$ cm e la sua proiezione BH sull’ipotenusa misura ${{pr}}$ cm. Quanti centimetri misura l’ipotenusa BC?",
+  "ipotenusa.sol": "Primo teorema di Euclide: il quadrato del cateto è uguale a ipotenusa per proiezione. ${{ca}}^2 = {{q}}$.\n\n${{q}} : {{pr}} = {{ip}}$",
+  "altezza": "Nel triangolo ABC, rettangolo in A, l’altezza AH divide l’ipotenusa in due parti: BH di ${{p}}$ cm e HC di ${{q}}$ cm. Quanti centimetri misura AH?",
+  "altezza.sol": "Secondo teorema di Euclide: il quadrato dell’altezza relativa all’ipotenusa è uguale al prodotto delle due proiezioni. ${{p}} \\cdot {{q}} = {{h2}}$.\n\n$\\sqrt{{{h2}}} = {{h}}$",
+  "proiezione": "Nel triangolo ABC, rettangolo in A, l’altezza AH misura ${{h}}$ cm e BH misura ${{p}}$ cm. Quanti centimetri misura HC?",
+  "proiezione.sol": "Secondo teorema di Euclide: il quadrato dell’altezza è uguale al prodotto delle due proiezioni. ${{h}}^2 = {{h2}}$.\n\n${{h2}} : {{p}} = {{q}}$",
+  "area": "Nel triangolo ABC, rettangolo in A, l’altezza AH relativa all’ipotenusa misura ${{h}}$ cm e BH misura ${{p}}$ cm. Quanti centimetri quadrati è l’area del triangolo?",
+  "area.sol": "Serve tutta l’ipotenusa. Per il secondo teorema di Euclide HC misura ${{h}}^2 : {{p}} = {{q}}$ cm, quindi BC misura ${{p}} + {{q}} = {{ip}}$ cm.\n\n${{ip}} \\cdot {{h}} : 2 = {{valore}}$",
+  "perimetro": "Nel triangolo ABC, rettangolo in A, l’altezza AH relativa all’ipotenusa misura ${{h}}$ cm e BH misura ${{p}}$ cm. Quanti centimetri misura il **perimetro** del triangolo?",
+  "perimetro.sol": "Per il secondo teorema di Euclide HC misura ${{h}}^2 : {{p}} = {{q}}$ cm, quindi BC misura ${{p}} + {{q}} = {{ip}}$ cm.\n\nCon il primo teorema si trovano i cateti: AB è $\\sqrt{{{ip}} \\cdot {{p}}} = {{c1}}$ cm e AC è $\\sqrt{{{ip}} \\cdot {{q}}} = {{c2}}$ cm.\n\n${{ip}} + {{c1}} + {{c2}} = {{valore}}$"
+}

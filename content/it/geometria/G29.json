@@ -1,0 +1,19 @@
+{
+  "diagonali": "Nel parallelogramma ABCD le diagonali si incontrano in O. AO misura $({{e1}})$ cm e OC $({{e2}})$ cm. Quanti centimetri misura la diagonale AC?",
+  "diagonali.fig": "Parallelogramma ABCD con le diagonali che si incontrano in O.",
+  "diagonali.sol": "Le diagonali di un parallelogramma si tagliano a metà: AO e OC sono uguali. Uguagliando le due misure, ${{k}}$ volte $x$ vale ${{d}}$, cioè ${{d}} : {{k}} = {{x}}$.\n\nAO misura ${{m}} \\cdot {{x}} + {{q}} = {{meta}}$ cm.\n\n$2 \\cdot {{meta}} = {{valore}}$",
+  "talete": "Tre rette parallele tagliano una retta nei punti A, B, C e un’altra retta nei punti D, E, F. AB misura ${{ab}}$ cm, BC ${{bc}}$ cm e DE ${{de}}$ cm. Quanti centimetri misura EF?",
+  "talete.fig": "Tre rette parallele tagliate da due rette nei punti A, B, C e D, E, F; AB misura {{ab}} cm, BC {{bc}} cm, DE {{de}} cm.",
+  "talete.sol": "Per il teorema di Talete i segmenti sulle due rette sono proporzionali: AB sta a BC come DE sta a EF.\n\n${{bc}} \\cdot {{de}} : {{ab}} = {{valore}}$",
+  "parallela": "Nel triangolo ABC la parallela a BC taglia AB in D e AC in E. AD misura ${{ad}}$ cm, DB ${{db}}$ cm e AE ${{ae}}$ cm. Quanti centimetri misura **AC**?",
+  "parallela.fig": "Triangolo ABC con DE parallelo a BC; AD misura {{ad}} cm, DB {{db}} cm, AE {{ae}} cm.",
+  "parallela.sol": "AD sta a DB come AE sta a EC: ${{db}} \\cdot {{ae}} : {{ad}} = {{ec}}$ cm.\n\nAC è formato da AE ed EC: ${{ae}} + {{ec}} = {{valore}}$",
+  "quadrilatero": "In un quadrilatero le diagonali misurano ${{d1}}$ cm e ${{d2}}$ cm. Unisci in ordine i punti medi dei quattro lati. Quanti centimetri misura il perimetro della figura che ottieni?",
+  "quadrilatero.sol": "Ogni diagonale divide il quadrilatero in due triangoli. Il segmento che unisce i punti medi di due lati di un triangolo è la metà del terzo lato, qui una diagonale. La nuova figura ha quindi due lati lunghi metà della prima diagonale e due lunghi metà della seconda.\n\n$2 \\cdot \\frac{{{d1}}}{2} + 2 \\cdot \\frac{{{d2}}}{2} = {{d1}} + {{d2}} = {{valore}}$",
+  "triangolo": "Unendo i punti medi dei lati di un triangolo se ne ottiene uno più piccolo, con il perimetro di ${{p}}$ cm. Quanti centimetri misura il perimetro del triangolo di partenza?",
+  "triangolo.sol": "Ogni lato del triangolo piccolo è la metà di un lato di quello grande.\n\n$2 \\cdot {{p}} = {{valore}}$",
+  "trapezio": "Nel trapezio ABCD le basi AB e CD misurano ${{maggiore}}$ cm e ${{minore}}$ cm. Il punto E sta sul lato AD, e DE è i $\\frac{{{p}}}{{{q}}}$ di AD. La parallela alle basi per E taglia BC in F. Quanti centimetri misura EF?",
+  "trapezioUno": "Nel trapezio ABCD le basi AB e CD misurano ${{maggiore}}$ cm e ${{minore}}$ cm. Il punto E sta sul lato AD, e DE è $\\frac{{{p}}}{{{q}}}$ di AD. La parallela alle basi per E taglia BC in F. Quanti centimetri misura EF?",
+  "trapezio.fig": "Trapezio ABCD con le basi AB di {{maggiore}} cm e CD di {{minore}} cm e il segmento EF parallelo alle basi.",
+  "trapezio.sol": "Da D traccia la parallela a BC: stacca un triangolo con la base lunga quanto la differenza delle basi, ${{maggiore}} - {{minore}} = {{d}}$ cm. Alla quota di E la larghezza del triangolo è $\\frac{{{p}}}{{{q}}} \\cdot {{d}} = {{pezzo}}$ cm, per il teorema di Talete.\n\nIl resto di EF è lungo quanto la base minore: ${{minore}} + {{pezzo}} = {{valore}}$"
+}

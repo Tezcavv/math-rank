@@ -1,0 +1,59 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figura, cerchio, poligono, segmento, scritta, verso, angoloRetto } from '../../../src/exercises/figure';
+
+## L’idea
+
+Nella circonferenza molte misure dipendono da un fatto solo: tutti i raggi sono uguali. Collegando il centro ai punti importanti compaiono triangoli isosceli e triangoli rettangoli.
+
+**Angoli.** L’angolo al centro è il **doppio** dell’angolo alla circonferenza che insiste sullo stesso arco.
+
+<Disegno figura={figura('Circonferenza di centro O con l’angolo al centro AOB di 110 gradi e l’angolo alla circonferenza ACB di 55 gradi.', cerchio(), segmento([0, 0], verso([0, 0], 215, 1)), segmento([0, 0], verso([0, 0], 325, 1)), segmento(verso([0, 0], 100, 1), verso([0, 0], 215, 1)), segmento(verso([0, 0], 100, 1), verso([0, 0], 325, 1)), scritta('A', verso([0, 0], 215, 1), [-0.8, -0.6]), scritta('B', verso([0, 0], 325, 1), [0.8, -0.6]), scritta('C', verso([0, 0], 100, 1), [0, 0.9]), scritta('110°', [0, 0], [0, -1.6]), scritta('55°', verso([0, 0], 100, 1), [0.3, -2.4]))} />
+
+$$
+2 \cdot 55 = 110
+$$
+
+Un caso speciale: se AB è un diametro, l’angolo al centro è di $180$° e quello alla circonferenza è **retto**.
+
+**Corde.** La perpendicolare dal centro a una corda la divide a metà.
+
+**Tangenti.** Una tangente è perpendicolare al raggio nel punto di contatto. Le due tangenti da uno stesso punto esterno sono lunghe uguali.
+
+## Esempi svolti
+
+### Lunghezza di una corda
+
+<Disegno figura={figura('Circonferenza con il raggio di 10 cm e una corda a 6 cm dal centro.', cerchio(), segmento([-0.8, -0.6], [0.8, -0.6]), segmento([0, 0], [0, -0.6], true), segmento([0, 0], [0.8, -0.6]), angoloRetto([0, -0.6], [1, -0.6], [0, 0], 0.1), scritta('6 cm', [0, -0.3], [-0.6, 0]), scritta('10 cm', [0.4, -0.3], [0.6, 0.8]))} />
+
+Il raggio è l’ipotenusa: il suo quadrato meno quello della distanza è $10^2 - 6^2 = 64$.
+
+$$
+\sqrt{10^2 - 6^2} = \sqrt{64} = 8
+$$
+
+Questa è metà corda. La corda intera è lunga $16$ cm.
+
+### Quadrilatero inscritto
+
+Se i quattro vertici stanno sulla circonferenza, gli angoli opposti insistono su due archi che formano il giro completo. La loro somma è quindi metà di $360$°, cioè $180$°. Se uno misura $75$°, l’opposto è:
+
+$$
+180 - 75 = 105
+$$
+
+### Il cerchio dentro un triangolo rettangolo
+
+<Disegno figura={figura('Triangolo rettangolo con i cateti di 8 cm e 6 cm e la circonferenza inscritta.', poligono([[0, 0], [4, 0], [0, 3]], { lati: ['8 cm', '', '6 cm'], retti: [0] }), { tipo: 'ellisse', centro: [1, 1], rx: 1, ry: 1 })} />
+
+L’ipotenusa è $10$ cm. Dai cateti togli un raggio ciascuno: quello che resta, per l’uguaglianza delle tangenti, è lungo quanto l’ipotenusa.
+
+$$
+(8 + 6 - 10) : 2 = 2
+$$
+
+## Errori tipici
+
+- **Scambiare i due angoli.** Quello al centro è il più grande.
+- **Fermarsi a metà corda.** Pitagora dà metà corda, la domanda di solito chiede quella intera.
+- **Mettere il raggio come cateto con le corde.** Lì il raggio è l’ipotenusa. Con le tangenti è un cateto.
+- **Usare la regola degli angoli opposti in ogni quadrilatero.** Vale solo se è inscritto.

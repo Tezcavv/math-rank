@@ -20,7 +20,7 @@ export default defineConfig({
     offline(),
     { name: 'nome-app', transformIndexHtml: (html) => html.replaceAll('%NOME_APP%', NOME_APP) },
   ],
-  // Il blocco con MathLive (circa 520 kB compressi) si scarica solo quando compare una domanda.
-  build: { chunkSizeWarningLimit: 1900 },
+  // Il blocco con MathLive (circa 590 kB compressi, con tutti i generatori) si scarica solo quando compare una domanda.
+  build: { chunkSizeWarningLimit: 2100 },
   test: { include: ['src/**/*.test.ts', 'content/**/*.test.ts'] },
 });

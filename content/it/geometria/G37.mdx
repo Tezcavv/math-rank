@@ -1,0 +1,77 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figura, piano, poligono, puntoCon, segmento, cerchio, verso } from '../../../src/exercises/figure';
+
+## L’idea
+
+Nei problemi di questo livello ogni passaggio è già noto. La difficoltà sta nel **riconoscere** quale strumento serve. Alcuni segnali aiutano:
+
+- un punto su una semicirconferenza e gli estremi del diametro: c’è un **angolo retto**;
+- un’altezza sull’ipotenusa: teoremi di **Euclide**;
+- una tangente: raggio **perpendicolare**;
+- angoli di $30$°, $45$° o $60$°: **triangoli speciali**;
+- rette parallele: angoli uguali, quindi **triangoli simili**.
+
+Quando sei fermo, prova ad aggiungere una linea: un’altezza, un raggio, una parallela.
+
+## Esempi svolti
+
+### Un triangolo nel piano cartesiano
+
+<Disegno figura={figura('Piano cartesiano con il triangolo A (−3 ; −2), B (3 ; 0), C (−1 ; 4) dentro un rettangolo tratteggiato.', piano(-5, 5), poligono([[-3, -2], [3, 0], [-1, 4]]), segmento([-3, -2], [3, -2], true), segmento([3, -2], [3, 4], true), segmento([3, 4], [-3, 4], true), segmento([-3, 4], [-3, -2], true), puntoCon('A', [-3, -2], [-0.8, -0.8]), puntoCon('B', [3, 0], [0.9, 0]), puntoCon('C', [-1, 4], [0, 0.9]))} />
+
+Nessun lato è parallelo agli assi, quindi base e altezza sono scomode. Racchiudi il triangolo in un rettangolo di $6$ per $6$ e togli i tre triangoli rettangoli.
+
+$$
+6 \cdot 2 : 2 = 6
+$$
+
+$$
+4 \cdot 4 : 2 = 8
+$$
+
+$$
+2 \cdot 6 : 2 = 6
+$$
+
+$$
+36 - 6 - 8 - 6 = 16
+$$
+
+### Semicirconferenza ed Euclide
+
+Il raggio è $5$ cm. C sta sulla semicirconferenza e la sua proiezione H divide il diametro AB in due parti. AH misura $2$ cm, quindi HB misura $8$ cm. L’angolo in C è retto, perché insiste su mezza circonferenza.
+
+$$
+\sqrt{2 \cdot 8} = \sqrt{16} = 4
+$$
+
+L’altezza è $4$ cm e l’area è $10 \cdot 4 : 2 = 20$.
+
+### Tangenti e triangoli speciali
+
+<Disegno figura={figura('Da un punto P partono due tangenti a una circonferenza di centro O, con punti di contatto A e B.', cerchio(), poligono([[0, 0], verso([0, 0], -60, 1), [2, 0], verso([0, 0], 60, 1)], { vertici: ['O', 'B', 'P', 'A'], retti: [1, 3] }))} />
+
+Le tangenti da P formano un angolo di $60$° e il raggio è $4$ cm. PO divide l’angolo a metà: il triangolo PAO ha angoli di $30$°, $60$° e $90$°. Il raggio sta di fronte ai $30$°, quindi PA misura $4\sqrt{3}$ cm.
+
+$$
+2 \cdot \frac{4 \cdot 4\sqrt{3}}{2} = 16\sqrt{3}
+$$
+
+È l’area del quadrilatero PAOB.
+
+### Un quadrilatero circoscritto
+
+Se i quattro lati toccano la stessa circonferenza, le somme dei lati opposti sono uguali. Un trapezio isoscele circoscritto con basi di $18$ cm e $8$ cm ha i lati obliqui di $(18 + 8) : 2 = 13$ cm. Metà differenza delle basi è $5$ cm.
+
+$$
+\sqrt{13^2 - 5^2} = 12
+$$
+
+L’altezza è anche il diametro: il raggio è $6$ cm.
+
+## Errori tipici
+
+- **Usare proprietà non date.** Un triangolo che sembra rettangolo nel disegno potrebbe non esserlo.
+- **Calcolare troppo.** Prima di trovare tutte le misure, chiediti quali servono.
+- **Dimenticare di moltiplicare per due** quando la figura è formata da due triangoli uguali.
+- **Confondere inscritto e circoscritto.** Inscritto vuol dire dentro. In un poligono circoscritto i lati toccano la circonferenza.

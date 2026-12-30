@@ -21,7 +21,7 @@ export const GENERATORI_G18 = [
     return { testo: t('somma', { n }), risposta: risultato((n - 2) * 180), soluzione: t('somma.sol', { n, tr: n - 2, valore: num((n - 2) * 180) }) };
   }),
   generatore('G18-angolo-mancante', 1230, (casuale) => {
-    const angoli = Array.from({ length: 4 }, () => intero(casuale, 90, 125));
+    const angoli = Array.from({ length: 4 }, () => intero(casuale, 95, 125));
     const somma = angoli.reduce((s, a) => s + a);
     return {
       testo: t('manca', { a: angoli[0]!, b: angoli[1]!, c: angoli[2]!, d: angoli[3]! }),

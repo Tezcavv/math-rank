@@ -88,5 +88,16 @@
   {"id":"G23","materia":"geometria","rank":"silver","entra":"IV","prerequisiti":["G11","G20","N10"],"classe":"3ª media"},
   {"id":"G24","materia":"geometria","rank":"silver","entra":"IV","prerequisiti":["G14","G21"],"classe":"3ª media"},
   {"id":"G25","materia":"geometria","rank":"silver","entra":"IV","prerequisiti":["G24","G20"],"classe":"3ª media"},
-  {"id":"G26","materia":"geometria","rank":"silver","entra":"I","finale":true,"prerequisiti":["G22","G23","G25"],"classe":"Esame di terza media"}
+  {"id":"G26","materia":"geometria","rank":"silver","entra":"I","finale":true,"prerequisiti":["G22","G23","G25"],"classe":"Esame di terza media"},
+  {"id":"G27","materia":"geometria","rank":"gold","entra":"V","prerequisiti":["G17","A05"],"classe":"1ª superiore, base"},
+  {"id":"G28","materia":"geometria","rank":"gold","entra":"V","prerequisiti":["G27","G16"],"classe":"1ª superiore, base"},
+  {"id":"G29","materia":"geometria","rank":"gold","entra":"V","prerequisiti":["G28","G22"],"classe":"1ª superiore, completo"},
+  {"id":"G30","materia":"geometria","rank":"gold","entra":"V","prerequisiti":["G27","G21"],"classe":"2ª superiore, base"},
+  {"id":"G32","materia":"geometria","rank":"gold","entra":"V","prerequisiti":["G23","A05","A11"],"classe":"2ª superiore, base"},
+  {"id":"G31","materia":"geometria","rank":"gold","entra":"IV","prerequisiti":["G20","G22"],"classe":"2ª superiore, base"},
+  {"id":"G33","materia":"geometria","rank":"gold","entra":"IV","prerequisiti":["G29"],"classe":"2ª superiore, completo"},
+  {"id":"G34","materia":"geometria","rank":"gold","entra":"IV","prerequisiti":["G32"],"classe":"2ª superiore, completo"},
+  {"id":"G35","materia":"geometria","rank":"gold","entra":"IV","prerequisiti":["G20","N15"],"classe":"2ª superiore, completo"},
+  {"id":"G36","materia":"geometria","rank":"gold","entra":"IV","prerequisiti":["G23"],"classe":"2ª superiore, completo"},
+  {"id":"G37","materia":"geometria","rank":"gold","entra":"I","finale":true,"prerequisiti":["G30","G31","G33","G34","G35","G36"],"classe":"Problemi misti"}
 ]

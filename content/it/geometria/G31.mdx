@@ -1,0 +1,56 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figura, poligono, segmento, angoloRetto, scritta } from '../../../src/exercises/figure';
+
+## L’idea
+
+Due figure sono **equivalenti** se hanno la stessa area, anche con forme diverse.
+
+In un triangolo rettangolo traccia l’altezza relativa all’ipotenusa. Divide l’ipotenusa in due parti, le **proiezioni** dei cateti.
+
+<Disegno figura={figura('Triangolo ABC rettangolo in A; l’altezza AH divide l’ipotenusa BC in BH di 9 cm e HC di 16 cm.', poligono([[0, 0], [5, 0], [1.8, 2.4]], { vertici: ['B', 'C', 'A'], retti: [2] }), segmento([1.8, 0], [1.8, 2.4], true), angoloRetto([1.8, 0], [5, 0], [1.8, 2.4], 0.25), scritta('9 cm', [0.9, 0], [0, -1]), scritta('16 cm', [3.4, 0], [0, -1]), scritta('H', [1.8, 0], [0, -1]))} />
+
+I due triangoli più piccoli hanno gli stessi angoli di quello grande. Dalle proporzioni tra i lati seguono i due teoremi di Euclide.
+
+- **Primo teorema**: il quadrato di un cateto è uguale all’ipotenusa per la **sua** proiezione.
+- **Secondo teorema**: il quadrato dell’altezza è uguale al prodotto delle due proiezioni.
+
+$$
+\sqrt{9 \cdot 16} = \sqrt{144} = 12
+$$
+
+L’altezza AH misura $12$ cm.
+
+## Esempi svolti
+
+### Un cateto
+
+Nello stesso triangolo l’ipotenusa è $9 + 16 = 25$ cm. Il cateto AB ha per proiezione BH.
+
+$$
+\sqrt{25 \cdot 9} = \sqrt{225} = 15
+$$
+
+### L’altro cateto
+
+$$
+\sqrt{25 \cdot 16} = \sqrt{400} = 20
+$$
+
+Si può controllare con Pitagora: $15^2 + 20^2 = 625 = 25^2$.
+
+### Tornare a una proiezione
+
+L’altezza è $6$ cm e una proiezione è $4$ cm. L’altra si trova dividendo.
+
+$$
+6^2 : 4 = 9
+$$
+
+Ora hai tutta l’ipotenusa, $4 + 9 = 13$ cm, e puoi calcolare l’area: $13 \cdot 6 : 2 = 39$.
+
+## Errori tipici
+
+- **Usare la proiezione dell’altro cateto.** Per AB serve BH, la parte di ipotenusa che tocca AB.
+- **Moltiplicare per l’altra proiezione nel primo teorema.** Un cateto vuole l’ipotenusa **intera**.
+- **Dimenticare la radice.** I teoremi parlano di quadrati.
+- **Applicarli a un triangolo non rettangolo.** Serve l’angolo retto in A.
