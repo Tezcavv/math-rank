@@ -1,0 +1,11 @@
+{
+  "uguali": "Simboli uguali nascondono lo stesso numero. ${{somma}} = {{tot}}$. Quanto vale ${{simbolo}}$?",
+  "uguali.sol": "Lo stesso numero è ripetuto ${{k}}$ volte e dà ${{tot}}$: dividi in ${{k}}$ parti uguali.\n\n${{tot}} : {{k}} = {{valore}}$",
+  "due": "Simboli uguali nascondono lo stesso numero. $\\bigcirc + \\bigcirc = {{doppio}}$ e $\\bigcirc + \\triangle = {{somma}}$. Quanto vale $\\triangle$?",
+  "due.sol": "Parti dalla riga con un solo tipo di simbolo. Il cerchio vale ${{doppio}} : 2 = {{a}}$.\n\nOra mettilo nell’altra riga: ${{somma}} - {{a}} = {{valore}}$",
+  "quaderni": "${{k}}$ quaderni uguali costano ${{tot}}$ €. Un quaderno e una penna costano ${{somma}}$ €. Quanti euro costa la penna?",
+  "biglietti": "${{k}}$ biglietti uguali costano ${{tot}}$ €. Un biglietto e una bibita costano ${{somma}}$ €. Quanti euro costa la bibita?",
+  "prezzi.sol": "Trova prima il prezzo di un solo oggetto: ${{tot}} : {{k}} = {{p}}$ €.\n\nToglilo dal secondo acquisto: ${{somma}} - {{p}} = {{valore}}$",
+  "tre": "Simboli uguali nascondono lo stesso numero. $\\square + \\square + \\square = {{r1}}$, $\\square + \\triangle + \\triangle = {{r2}}$, $\\triangle + \\bigcirc = {{r3}}$. Quanto vale $\\bigcirc$?",
+  "tre.sol": "Il quadrato vale ${{r1}} : 3 = {{a}}$.\n\nI due triangoli valgono ${{r2}} - {{a}} = {{doppio}}$, quindi uno vale ${{doppio}} : 2 = {{b}}$.\n\nIl cerchio: ${{r3}} - {{b}} = {{valore}}$"
+}

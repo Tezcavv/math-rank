@@ -154,6 +154,7 @@ const PAGINE = {
   'le schermate': ['', '#/profilo', '#/mappa/numeri', '#/mappa/algebra', '#/gioca/numeri', '#/allenamento/A11'],
   'le lezioni di Numeri, Bronze': lezioni('B', 21),
   'le lezioni di Numeri': lezioni('N', 17),
+  'le lezioni di Algebra, Bronze': lezioni('C', 12),
   'le lezioni di Algebra': lezioni('A', 14),
 };
 for (const [nome, percorsi] of Object.entries(PAGINE)) {

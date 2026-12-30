@@ -1,0 +1,9 @@
+{
+  "calcolaA": "Quanto vale questa espressione se $a = {{a}}$? $$ {{e}} $$",
+  "calcolaAB": "Quanto vale questa espressione se $a = {{a}}$ e $b = {{b}}$? $$ {{e}} $$",
+  "sostituisci.sol": "Metti il numero al posto della lettera. Prima le moltiplicazioni, poi il resto.\n\n${{passaggi}}$",
+  "palestra": "In una palestra il costo in euro è ${{f}} + {{p}} \\cdot n$, dove $n$ è il numero di lezioni. Quanti euro costano ${{n}}$ lezioni?",
+  "stampa": "Il costo in euro per stampare delle magliette è ${{f}} + {{p}} \\cdot n$, dove $n$ è il numero di magliette. Quanti euro costano ${{n}}$ magliette?",
+  "quale": "Per quale valore di $n$ questa uguaglianza è vera? $$ {{e}} $$",
+  "quale.sol": "Prima di aggiungere ${{b}}$ c’era ${{tot}} - {{b}} = {{p}}$. Quel numero è ${{k}}$ volte $n$: dividi.\n\n$n = {{p}} : {{k}} = {{valore}}$"
+}

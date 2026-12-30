@@ -1,0 +1,14 @@
+{
+  "volte.2": "doppio",
+  "volte.3": "triplo",
+  "volte.4": "quadruplo",
+  "volte.5": "quintuplo",
+  "spesa": "Marco ed Elena spendono insieme ${{tot}}$ €. Elena spende il {{nome}} di Marco più altri ${{b}}$ €. Quanti euro spende **Marco**?",
+  "spesa.sol": "Togli i ${{b}}$ € in più: ${{tot}} - {{b}} = {{senza}}$. Quello che resta è fatto di parti uguali: una di Marco e ${{k}}$ di Elena, in tutto $1 + {{k}} = {{parti}}$.\n\n${{senza}} : {{parti}} = {{valore}}$",
+  "abbonamento": "In piscina un ingresso costa ${{intero}}$ €. Con una tessera da ${{tessera}}$ € ogni ingresso costa solo ${{ridotto}}$ €. Dopo quanti ingressi le due soluzioni costano uguale?",
+  "abbonamento.sol": "A ogni ingresso, con la tessera risparmi ${{intero}} - {{ridotto}} = {{d}}$ €. Quanti risparmi servono per ripagare la tessera?\n\n${{tessera}} : {{d}} = {{valore}}$",
+  "consecutivi": "La somma di ${{quanti}}$ numeri uno dopo l’altro (come $7$, $8$, $9$) è ${{tot}}$. Qual è il **più grande**?",
+  "consecutivi.sol": "Quelli più piccoli e quelli più grandi si compensano: è come avere ${{quanti}}$ volte il numero in mezzo, che vale ${{tot}} : {{quanti}} = {{n}}$.\n\nIl più grande viene ${{lato}}$ dopo: ${{n}} + {{lato}} = {{valore}}$",
+  "monete": "In un salvadanaio ci sono ${{n}}$ monete, alcune da $1$ € e altre da $2$ €. In tutto valgono ${{tot}}$ €. Quante sono le monete da $2$ €?",
+  "monete.sol": "Immagina che siano tutte da $1$ €: varrebbero ${{n}}$ €. Ma il totale è ${{tot}}$ €, e ogni moneta da $2$ € aggiunge esattamente $1$ € in più.\n\n${{tot}} - {{n}} = {{valore}}$"
+}

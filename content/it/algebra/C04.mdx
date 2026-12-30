@@ -1,0 +1,52 @@
+## L’idea
+
+Una sequenza è descritta da due cose: **da dove parte** e **che cosa succede a ogni passo**.
+
+- Se si aggiunge o si toglie sempre lo stesso numero, i salti sono uguali: $6$, $13$, $20$, $27$.
+- Se si raddoppia, i salti diventano sempre più grandi: $3$, $6$, $12$, $24$.
+
+Quando la regola è chiara, puoi arrivare anche molto lontano **senza scrivere tutti i numeri**.
+
+## Esempi svolti
+
+### Salti uguali, scendendo
+
+In $50$, $42$, $34$ il salto è $50 - 42 = 8$, verso il basso.
+
+$$
+34 - 8 = 26
+$$
+
+### Raddoppiare e dimezzare
+
+Dopo $5$, $10$, $20$ viene il doppio di $20$.
+
+$$
+2 \cdot 20 = 40
+$$
+
+Dopo $48$, $24$, $12$ viene la metà di $12$.
+
+$$
+12 : 2 = 6
+$$
+
+### Arrivare lontano
+
+Una sequenza parte da $4$ e aumenta di $6$. Qual è il numero al posto $11$?
+
+Il primo numero è già scritto: per arrivare all’undicesimo servono $10$ salti.
+
+$$
+10 \cdot 6 = 60
+$$
+
+$$
+4 + 60 = 64
+$$
+
+## Errori tipici
+
+- **Contare un salto di troppo.** Dal posto $1$ al posto $11$ i salti sono $10$, come gli spazi tra $11$ pali in fila.
+- **Dimenticare il numero di partenza.** I salti danno $60$, ma si parte da $4$.
+- **Aggiungere quando si raddoppia.** Dopo $5$, $10$, $20$ non viene $30$: controlla se i salti sono davvero uguali.

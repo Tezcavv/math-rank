@@ -1,0 +1,11 @@
+{
+  "manca": "Quale numero va al posto di $x$? $$ {{e}} $$",
+  "bilancia.sol": "A sinistra: ${{a}} + {{b}} = {{totale}}$. Anche a destra il totale deve essere ${{totale}}$.\n\n$x = {{totale}} - {{c}} = {{valore}}$",
+  "confronto": "Confronta ${{s}}$ con ${{u}}$. Il primo risultato è:",
+  "minore": "minore del secondo",
+  "uguale": "uguale al secondo",
+  "maggiore": "maggiore del secondo",
+  "confronto.sol": "Calcola i due lati: ${{a}} + {{b}} = {{s}}$ e ${{c}} + {{d}} = {{u}}$.\n\n${{s}} {{segno}} {{u}}$",
+  "differenza.sol": "A sinistra: ${{a}} - {{b}} = {{r}}$. Anche a destra il totale deve essere ${{r}}$.\n\n$x = {{r}} - {{c}} = {{valore}}$",
+  "compensa.sol": "Il primo numero passa da ${{a}}$ a ${{c}}$: aumenta di ${{k}}$. Perché il totale resti uguale, l’altro deve **diminuire** di ${{k}}$.\n\n$x = {{b}} - {{k}} = {{valore}}$"
+}
