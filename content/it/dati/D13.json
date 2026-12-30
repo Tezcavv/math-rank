@@ -1,0 +1,15 @@
+{
+  "sport": "lo sport preferito in una scuola;calcio;nuoto;judo",
+  "mezzi": "come le persone vanno al lavoro;auto;bus;bici",
+  "gusti": "il gusto di gelato più amato;limone;menta;fragola",
+  "mete": "dove si vorrebbe andare in vacanza;mare;monti;lago",
+  "fig": "Grafico a torta. Fette: {{dati}}.",
+  "manca": "Il grafico a torta mostra {{cosa}}, secondo ${{n}}$ persone. Accanto a {{a}} e {{b}} c’è la percentuale. Che **percentuale** va scritta al posto del punto interrogativo, per **{{x}}**?",
+  "manca.sol": "Tutte le fette insieme fanno $100$. Le due che conosci fanno ${{p}} + {{q}} = {{somma}}$.\n\n$100 - {{somma}} = {{valore}}$",
+  "quante": "Il grafico a torta mostra {{cosa}}. Hanno risposto ${{n}}$ persone. Quante hanno scelto **{{x}}**?",
+  "quante.sol": "La fetta {{x}} vale il ${{p}}\\%$ di ${{n}}$.\n\n${{n}} \\cdot {{p}} : 100 = {{valore}}$",
+  "frazione": "Il grafico a torta mostra {{cosa}}, secondo ${{n}}$ persone. Che **frazione** del totale è la fetta **{{x}}**? Riduci ai minimi termini.",
+  "frazione.sol": "Il ${{p}}\\%$ vuol dire ${{p}}$ su $100$.\n\n${{passaggi}}$",
+  "tutto": "Il grafico a torta mostra {{cosa}}. La fetta **{{x}}** corrisponde a ${{parte}}$ persone. Quante persone hanno risposto **in tutto**?",
+  "tutto.sol": "Il ${{p}}\\%$ è la frazione ${{f}}$: ${{a}}$ parti su ${{b}}$. Una parte vale ${{parte}} : {{a}} = {{u}}$ persone.\n\n${{u}} \\cdot {{b}} = {{valore}}$"
+}

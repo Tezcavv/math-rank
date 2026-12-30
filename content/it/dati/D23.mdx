@@ -1,0 +1,44 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figuraLarga } from '../../../src/exercises/figure';
+import { barre } from '../../../src/exercises/grafici';
+
+## L’idea
+
+Qui servono più strumenti insieme. Prima di calcolare, decidi l’**ordine**: spesso serve un risultato intermedio, come una media o una probabilità, per arrivare a quello finale.
+
+Tre domande utili:
+
+- i dati hanno tutti la stessa importanza, o serve una **media pesata**?
+- conviene lavorare con le **somme** invece che con le medie?
+- sotto la frazione c’è davvero il **totale**?
+
+## Esempi svolti
+
+### Sopra la media
+
+<Disegno figura={figuraLarga('Grafico a barre dei voti. Voto 5: 3 studenti. Voto 6: 4. Voto 7: 2. Voto 8: 1.', barre(['5', '6', '7', '8'], [3, 4, 2, 1], 1))} />
+
+Gli studenti sono $3 + 4 + 2 + 1 = 10$. La somma dei voti è $5 \cdot 3 + 6 \cdot 4 + 7 \cdot 2 + 8 \cdot 1 = 61$ e la media è $6{,}1$. Sopra la media ci sono i $7$ e gli $8$: $2 + 1 = 3$ studenti. Scegliendone uno a caso, la probabilità è $\frac{3}{10}$.
+
+### Una previsione con due prove
+
+Una ruota ha i numeri da $1$ a $4$. La giri due volte e sommi. Le coppie sono $4 \cdot 4 = 16$. La somma $5$ si ottiene in $4$ modi, quindi ha probabilità $\frac{4}{16} = \frac{1}{4}$. Su $80$ prove:
+
+$$
+80 \cdot \frac{1}{4} = 20
+$$
+
+### Medie e percentuali
+
+Il $30\%$ delle persone ha una media di $20$, l’altro $70\%$ una media di $10$. Pensa a $100$ persone.
+
+$$
+(30 \cdot 20 + 70 \cdot 10) : 100 = 13
+$$
+
+## Errori tipici
+
+- **Usare la media semplice al posto di quella pesata.** Nell’ultimo esempio darebbe $15$.
+- **Contare anche chi è uguale alla media** quando si chiede «sopra».
+- **Arrotondare a metà strada.** Tieni le frazioni fino alla fine.
+- **Saltare l’ordine dei dati.** Per la mediana e il campo servono i dati in ordine.

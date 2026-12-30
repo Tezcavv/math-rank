@@ -1,0 +1,16 @@
+{
+  "rettangoli": "Un rettangolo con base ${{x1}}$ cm è alto ${{y1}}$ cm. Quanto è alto, in cm, un rettangolo con la **stessa area** e base ${{x2}}$ cm?",
+  "riparti": "Con una scorta di mangime, ${{x1}}$ cavalli mangiano per ${{y1}}$ giorni. Per quanti giorni basta la stessa scorta a ${{x2}}$ cavalli?",
+  "xy": "$y$ è **inversamente proporzionale** a $x$. Per $x$ uguale a ${{x1}}$, $y$ vale ${{y1}}$. Quanto vale $y$ per $x$ uguale a ${{x2}}$?",
+  "manca.sol": "In una proporzionalità inversa è il **prodotto** delle due grandezze a restare uguale.\n\n${{x1}} \\cdot {{y1}} = {{k}}$\n\n${{k}} : {{x2}} = {{valore}}$",
+  "operai": "${{x1}}$ operai uguali per rapidità finiscono un lavoro in ${{y1}}$ giorni. In quanti giorni lo finirebbero ${{x2}}$ operai?",
+  "operai.sol": "Più operai, meno giorni: la proporzionalità è **inversa** e il prodotto resta uguale. Il lavoro vale ${{x1}} \\cdot {{y1}} = {{k}}$ giornate.\n\n${{k}} : {{x2}} = {{valore}}$",
+  "macchine": "${{x1}}$ macchine uguali producono ${{y1}}$ pezzi all’ora. Quanti pezzi all’ora producono ${{x2}}$ macchine?",
+  "macchine.sol": "Più macchine, più pezzi: la proporzionalità è **diretta** e il rapporto resta uguale. Una macchina ne produce ${{y1}} : {{x1}} = {{k}}$.\n\n${{k}} \\cdot {{x2}} = {{valore}}$",
+  "percento": "Un rettangolo è alto ${{y}}$ cm. La base **aumenta** del ${{piu}}\\%$ e l’area non cambia. Di quale **percentuale** diminuisce l’altezza?",
+  "percentoViaggio": "Un viaggio dura ${{y}}$ minuti. La velocità **aumenta** del ${{piu}}\\%$ e la strada è la stessa. Di quale **percentuale** diminuisce il tempo?",
+  "percento.sol": "Aumentare del ${{piu}}\\%$ vuol dire moltiplicare per ${{f}}$. Il prodotto delle due grandezze non cambia, quindi l’altra si **divide** per ${{f}}$: ${{y}} : {{f}} = {{nuova}}$.\n\nLa diminuzione è ${{y}} - {{nuova}} = {{d}}$.\n\n$\\frac{{{d}}}{{{y}}} \\cdot 100 = {{valore}}$",
+  "altriUno": "${{n}}$ persone finirebbero un lavoro in ${{giorni}}$ giorni. Dopo ${{dopo}}$ giorni si aggiunge un’altra persona, che lavora allo stesso ritmo. Quanti giorni servono **ancora**?",
+  "altri": "${{n}}$ persone finirebbero un lavoro in ${{giorni}}$ giorni. Dopo ${{dopo}}$ giorni se ne aggiungono altre ${{altri}}$, che lavorano allo stesso ritmo. Quanti giorni servono **ancora**?",
+  "altri.sol": "Alle ${{n}}$ persone mancherebbero ${{giorni}} - {{dopo}} = {{r}}$ giorni, cioè ${{n}} \\cdot {{r}} = {{resto}}$ giornate di lavoro.\n\nOra le persone sono ${{n}} + {{altri}} = {{tutti}}$ e si dividono queste giornate.\n\n${{resto}} : {{tutti}} = {{valore}}$"
+}

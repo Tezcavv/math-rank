@@ -1,0 +1,60 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figura, piano, segmento, puntoCon } from '../../../src/exercises/figure';
+
+## L’idea
+
+Alcune regole cambiano a seconda del valore di $x$. Una tariffa può costare un prezzo fino a una soglia e un altro prezzo oltre. Una funzione così si dice **definita a tratti**.
+
+Si scrivono le formule una sotto l’altra, ognuna con la sua condizione:
+
+$$
+\begin{cases} x + 3 & \text{se } x < 1 \\ -x + 5 & \text{se } x \ge 1 \end{cases}
+$$
+
+Per ogni $x$ si usa **una sola** formula: quella la cui condizione è vera.
+
+<Disegno figura={figura('Due tratti dritti: il primo sale da (−5 ; −2) a (1 ; 4), il secondo scende da (1 ; 4) a (6 ; −1).', piano(-6, 6), segmento([-5, -2], [1, 4]), segmento([1, 4], [6, -1]), puntoCon('', [1, 4]))} />
+
+Qui i due tratti si incontrano: il grafico **non ha salti**.
+
+## Esempi svolti
+
+### Scegliere la formula
+
+Usa la funzione qui sopra.
+
+- Per $-2$ vale la prima condizione: $-2 + 3 = 1$.
+- Per $4$ vale la seconda: $-4 + 5 = 1$.
+- Per $1$ vale la seconda, perché $\ge$ comprende l’uguale: $-1 + 5 = 4$.
+
+### Una tariffa a scaglioni
+
+Un parcheggio costa $2$ euro l’ora per le prime $3$ ore e $1{,}5$ euro per ogni ora oltre la terza. Quanto costano $7$ ore? Le prime $3$ costano $2 \cdot 3 = 6$ euro. Le altre sono $7 - 3 = 4$ e costano $1{,}5 \cdot 4 = 6$ euro.
+
+$$
+6 + 6 = 12
+$$
+
+### Evitare un salto
+
+{/* verifica: 2 */}
+
+La prima formula è $3x + 1$ per $x$ minore di $2$; la seconda è $x + k$ da $2$ in poi. Quanto deve valere $k$? I due tratti devono arrivare alla stessa altezza in $2$. La prima arriva a $3 \cdot 2 + 1 = 7$. La seconda vale $2 + k$, quindi $k$ è $7 - 2 = 5$.
+
+### Un’equazione
+
+{/* verifica: -2 */}
+
+Quando la funzione dell’inizio vale $1$? Si risolve un’equazione per ogni tratto.
+
+$$
+x + 3 = 1
+$$
+
+Si ottiene $-2$, che è minore di $1$: va bene. Dal secondo tratto, $-x + 5$ vale $1$ per $x$ uguale a $4$. Anche $4$ rispetta la sua condizione. Le soluzioni sono due: $-2$ e $4$.
+
+## Errori tipici
+
+- **Usare tutte e due le formule** per lo stesso numero.
+- **Applicare il prezzo nuovo a tutto.** Negli scaglioni vale solo per la parte oltre la soglia.
+- **Non controllare la condizione.** Una soluzione che cade fuori dal suo tratto va scartata.

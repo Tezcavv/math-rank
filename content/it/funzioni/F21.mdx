@@ -1,0 +1,55 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figuraLarga } from '../../../src/exercises/figure';
+import { assi } from '../../../src/exercises/grafici';
+
+## L’idea
+
+In questi problemi nessuno dice quale strumento usare. Prima di calcolare, traduci la domanda.
+
+- **«Quanto vale…»**: si sostituisce $x$ nella formula.
+- **«Quando vale…»**: si risolve un’equazione.
+- **«Quando supera…»**: si risolve una disequazione.
+- **«Il massimo, il minimo…»**: si cerca il vertice.
+- **«Per quali $x$ esiste…»**: si cerca il dominio.
+
+Poi abbozza il grafico, anche a mano libera: spesso mostra subito quante soluzioni aspettarsi.
+
+## Esempi svolti
+
+### Sopra una certa altezza
+
+Un pallone lanciato da terra è all’altezza $20t - 5t^2$ metri dopo $t$ secondi. Per quanto tempo resta sopra i $15$ metri?
+
+<Disegno figura={figuraLarga('Parabola rivolta verso il basso: altezza 0 a 0 secondi, 15 a 1 secondo, 20 a 2 secondi, 15 a 3 secondi, 0 a 4 secondi.', assi({ nome: 'secondi', massimo: 4, passo: 1 }, { nome: 'metri', massimo: 25, passo: 5 }, { spezzate: [[[0, 0], [0.25, 4.6875], [0.5, 8.75], [0.75, 12.1875], [1, 15], [1.25, 17.1875], [1.5, 18.75], [1.75, 19.6875], [2, 20], [2.25, 19.6875], [2.5, 18.75], [2.75, 17.1875], [3, 15], [3.25, 12.1875], [3.5, 8.75], [3.75, 4.6875], [4, 0]]], punti: [[1, 15], [3, 15]] }))} />
+
+È a $15$ metri dopo $1$ secondo, salendo, e dopo $3$ secondi, scendendo. Controllo: $20 \cdot 1 - 5 \cdot 1^2 = 15$ e $20 \cdot 3 - 5 \cdot 3^2 = 15$.
+
+$$
+3 - 1 = 2
+$$
+
+Resta sopra i $15$ metri per $2$ secondi.
+
+### Un guadagno
+
+Produrre una borsa costa $10$ euro. A $x$ euro se ne vendono $90 - 3x$. Il guadagno è $(x - 10)(90 - 3x)$. Gli zeri sono $10$ e $90 : 3 = 30$. Il prezzo migliore è a metà:
+
+$$
+(10 + 30) : 2 = 20
+$$
+
+Si guadagnano $20 - 10 = 10$ euro a borsa e se ne vendono $90 - 3 \cdot 20 = 30$. In tutto $10 \cdot 30 = 300$ euro.
+
+### Un dominio che è un confronto
+
+Quando esiste $\sqrt{(x + 6) - x^2}$? Quando la retta $x + 6$ non sta sotto la parabola $x^2$. I grafici si incontrano in $-2$ e in $3$: infatti $(-2)^2 = -2 + 6$ e $3^2 = 3 + 6$. Tra i due punti la retta è più in alto.
+
+$$
+-2 \le x \le 3
+$$
+
+## Errori tipici
+
+- **Calcolare prima di aver capito la domanda.** Chiediti: cerco $x$ o il risultato? Un numero o un intervallo?
+- **Dare gli istanti al posto della durata.** «Per quanto tempo» chiede una differenza.
+- **Trovare il ricavo al posto del guadagno.** Il costo va tolto da ogni pezzo venduto.

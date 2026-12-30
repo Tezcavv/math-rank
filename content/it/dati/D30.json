@@ -1,0 +1,14 @@
+{
+  "rossa": "rossa",
+  "blu": "blu",
+  "fig": "Diagramma ad albero di due estrazioni senza reinserimento. Prima: rossa {{r}}, blu {{l}}. Dopo una rossa: rossa {{rr}}, blu {{rl}}. Dopo una blu: rossa {{lr}}, blu {{ll}}.",
+  "base": "In un sacchetto ci sono ${{a}}$ palline rosse e ${{b}}$ blu. Ne prendi una, **non** la rimetti dentro e ne prendi un’altra.",
+  "dueRosse": "Qual è la probabilità che siano **tutte e due rosse**? Riduci ai minimi termini.",
+  "dueRosse.sol": "La prima è rossa con probabilità ${{prima}}$. A quel punto nel sacchetto restano ${{dopo}}$ palline, e le rosse sono ${{a}} - 1 = {{meno}}$: la seconda è rossa con probabilità ${{seconda}}$.\n\n${{passaggi}}$",
+  "diverse": "Qual è la probabilità di prendere **una rossa e una blu**, in qualunque ordine? Riduci ai minimi termini.",
+  "diverse.sol": "Prima rossa e poi blu: ${{uno}}$.\n\nPrima blu e poi rossa: ${{due}}$.\n\nI due percorsi si escludono a vicenda, quindi le probabilità si sommano.\n\n${{somma}}$",
+  "tre": "In un sacchetto ci sono ${{a}}$ palline rosse e ${{b}}$ blu. Ne prendi **tre insieme**. Qual è la probabilità che ci sia **almeno una** rossa? Riduci ai minimi termini.",
+  "tre.sol": "Prenderne tre insieme è come prenderle una dopo l’altra senza rimetterle dentro. Conviene partire dal contrario: tutte e tre blu.\n\n${{passaggi}}$\n\n«Almeno una rossa» è tutto il resto.\n\n${{tutto}}$",
+  "quante": "In un sacchetto ci sono $n$ palline e ${{r}}$ sono rosse. Ne prendi due, senza rimettere dentro la prima. La probabilità che siano tutte e due rosse è ${{p}}$. Quanto vale $n$?",
+  "quante.sol": "La probabilità ha sopra ${{r}} \\cdot {{meno}} = {{sopra}}$ e sotto $n \\cdot (n - 1)$. Deve essere uguale a ${{p}}$.\n\n${{sopra}} : {{p}} = {{prodotto}}$\n\nQuindi $n \\cdot (n - 1) = {{prodotto}}$. Cerca due numeri consecutivi con questo prodotto: ${{valore}} \\cdot {{prima}} = {{prodotto}}$.\n\n$n = {{valore}}$"
+}

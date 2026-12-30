@@ -1,0 +1,47 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figuraLarga } from '../../../src/exercises/figure';
+import { assi } from '../../../src/exercises/grafici';
+
+## L’idea
+
+Molti prezzi hanno due parti: una **fissa**, che si paga comunque, e una che **cresce** con la quantità. Una canoa costa $6$ euro fissi più $4$ euro all’ora. Dopo $x$ ore il costo è $4x + 6$.
+
+<Disegno figura={figuraLarga('Retta che parte dal punto (0 ; 6) e passa per (1 ; 10) e (3 ; 18).', assi({ nome: 'ore', massimo: 4, passo: 1 }, { nome: 'euro', massimo: 24, passo: 4 }, { spezzate: [[[0, 6], [4, 22]]], punti: [[0, 6], [1, 10], [3, 18]] }))} />
+
+Il grafico è una retta che **non** parte dall’origine. L’altezza di partenza è la parte fissa, la pendenza è quanto si aggiunge ogni ora.
+
+## Esempi svolti
+
+### Quanto si spende
+
+Per $5$ ore:
+
+$$
+6 + 4 \cdot 5 = 26
+$$
+
+### Quante ore
+
+Con un conto di $34$ euro, si toglie prima la parte fissa.
+
+$$
+(34 - 6) : 4 = 7
+$$
+
+### Trovare la parte fissa
+
+Per $2$ km si pagano $11$ euro, per $6$ km $23$ euro. La differenza dipende solo dai chilometri: $23 - 11 = 12$ euro per $6 - 2 = 4$ km, cioè $12 : 4 = 3$ euro a chilometro. Nei primi $11$ euro ci sono $2 \cdot 3 = 6$ euro di strada.
+
+$$
+11 - 6 = 5
+$$
+
+### Quando la quantità diminuisce
+
+Un serbatoio contiene $50$ litri dopo $2$ ore e $38$ dopo $5$. Perde $12$ litri in $3$ ore, $4$ all’ora. Per svuotarsi servono altre $38 : 4 = 9{,}5$ ore: sarà vuoto dopo $5 + 9{,}5 = 14{,}5$ ore.
+
+## Errori tipici
+
+- **Moltiplicare anche la parte fissa.** Si paga una volta sola.
+- **Usare la proporzione.** A ore doppie **non** corrisponde un costo doppio: $1$ ora costa $10$ euro, $2$ ore ne costano $14$.
+- **Dividere il costo per la quantità** per trovare il prezzo unitario: prima va tolta la parte fissa.

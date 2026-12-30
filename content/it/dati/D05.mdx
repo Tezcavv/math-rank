@@ -1,0 +1,51 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figuraLarga } from '../../../src/exercises/figure';
+import { barre } from '../../../src/exercises/grafici';
+
+## L’idea
+
+In un **grafico a barre** l’altezza dice quante cose ci sono. A sinistra c’è la **scala**, cioè i numeri.
+
+<Disegno figura={figuraLarga('Grafico a barre. Cani 8, gatti 6, pesci 10, conigli 4.', barre(['cani', 'gatti', 'pesci', 'conigli'], [8, 6, 10, 4], 2))} />
+
+Per leggere una barra parti dalla cima e vai dritto verso sinistra. Qui i numeri della scala vanno di $2$ in $2$: i cani sono $8$, i gatti $6$, i pesci $10$, i conigli $4$.
+
+## Esempi svolti
+
+### Due barre insieme
+
+$$
+8 + 6 = 14
+$$
+
+Cani e gatti insieme sono $14$.
+
+### La più alta e la più bassa
+
+La più alta è quella dei pesci, la più bassa quella dei conigli.
+
+$$
+10 - 4 = 6
+$$
+
+### Tutte le barre
+
+Conviene sommare a due a due: $8 + 6 = 14$ e $10 + 4 = 14$.
+
+$$
+14 + 14 = 28
+$$
+
+### Pareggiare le barre
+
+Per portarle tutte a $10$ mancano $2$ ai cani, $4$ ai gatti, niente ai pesci e $6$ ai conigli.
+
+$$
+2 + 4 + 0 + 6 = 12
+$$
+
+## Errori tipici
+
+- **Contare le linee invece di leggere i numeri.** Se la scala va di $2$ in $2$, la terza linea vale $6$, non $3$.
+- **Partire dal fondo della barra.** Conta la cima.
+- **Confrontare a occhio.** Una barra può sembrare il doppio di un’altra senza esserlo: leggi i numeri.

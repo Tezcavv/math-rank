@@ -1,0 +1,13 @@
+{
+  "luoghi": "Torino;Bari;Lecce;Trento;Pisa;Cagliari;Pesaro;Genova;Udine;Catania;Siena;Parma",
+  "voto": "{{v}}: {{f}} studenti",
+  "sopra": "Il grafico mostra i voti di ${{n}}$ studenti di {{luogo}} e quanti hanno preso ogni voto. Se ne sceglie uno a caso. Qual è la probabilità che abbia un voto **sopra la media**? Riduci ai minimi termini.",
+  "sopra.fig": "Grafico a barre dei voti. Voto {{dati}}.",
+  "sopra.sol": "Prima la media. I voti contano tante volte quante compaiono: ${{conti}} = {{somma}}$, e ${{somma}} : {{n}} = {{media}}$.\n\nHanno un voto più alto di ${{media}}$ in tutto ${{f}}$ studenti, su ${{n}}$.\n\n${{passaggi}}$",
+  "attesa": "Fai girare due volte una ruota con i numeri da $1$ a ${{n}}$ e sommi. Ripeti tutto ${{prove}}$ volte. Quante volte ti **aspetti** di ottenere somma ${{s}}$?",
+  "attesa.sol": "Le coppie possibili sono ${{n}} \\cdot {{n}} = {{n2}}$ e ${{f}}$ danno somma ${{s}}$. La probabilità è: ${{passaggi}}$.\n\nOra le volte attese.\n\n${{prove}} \\cdot {{p}} = {{valore}}$",
+  "percentuali": "In un’azienda il ${{p}}\\%$ dei dipendenti ha fatto in media ${{a}}$ ore di corso, tutti gli altri ne hanno fatte in media ${{b}}$. Qual è la media delle ore di corso di **tutti** i dipendenti?",
+  "percentuali.sol": "Non serve sapere quanti sono: pensa a $100$ persone. ${{p}}$ ne hanno fatte ${{a}}$ e $100 - {{p}} = {{q}}$ ne hanno fatte ${{b}}$. Ogni parte pesa per la sua percentuale.\n\n${{p}} \\cdot {{a}} : 100 = {{x}}$ e ${{q}} \\cdot {{b}} : 100 = {{y}}$\n\n${{x}} + {{y}} = {{valore}}$",
+  "nascosto": "Cinque dati sono in ordine crescente. I primi due sono ${{a}}$ e ${{b}}$, la mediana è ${{c}}$, il campo di variazione è ${{campo}}$ e la media è ${{media}}$. Qual è il **quarto** dato?",
+  "nascosto.sol": "Il più grande è ${{a}} + {{campo}} = {{e}}$. La somma dei cinque è $5 \\cdot {{media}} = {{somma}}$.\n\nLa mediana è il terzo dato. I quattro che conosci fanno ${{a}} + {{b}} + {{c}} + {{e}} = {{p}}$.\n\n${{somma}} - {{p}} = {{valore}}$"
+}

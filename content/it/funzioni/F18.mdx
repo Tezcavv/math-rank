@@ -1,0 +1,73 @@
+## L’idea
+
+Il **dominio** di una formula è l’insieme dei valori di $x$ per cui il calcolo si può fare. Con somme, prodotti e potenze va bene ogni numero. I problemi nascono in due casi.
+
+- **Denominatore**: non può essere zero.
+- **Radice quadrata**: il numero sotto deve essere maggiore o uguale a zero.
+
+Quindi trovare il dominio significa scrivere una condizione per ogni punto critico e risolverla. Se le condizioni sono più di una, devono valere **tutte insieme**.
+
+## Esempi svolti
+
+### Una radice
+
+$\sqrt{2x - 6}$ esiste quando:
+
+$$
+2x - 6 \ge 0
+$$
+
+$$
+x \ge 3
+$$
+
+Per $3$ la radice è $\sqrt{2 \cdot 3 - 6} = 0$: va bene. Per $2$ sotto la radice c’è $2 \cdot 2 - 6 = -2$: non esiste.
+
+### Un denominatore
+
+{/* verifica: 2; 5 */}
+
+In $\frac{x + 1}{x^2 - 7x + 10}$ il denominatore vale zero quando:
+
+$$
+x^2 - 7x + 10 = 0
+$$
+
+$$
+(x - 2)(x - 5) = 0
+$$
+
+Sono esclusi $2$ e $5$. Tutti gli altri numeri vanno bene, anche $-1$: il numeratore può essere zero.
+
+### Una radice con $x^2$
+
+$\sqrt{9 - x^2}$ esiste quando:
+
+$$
+9 - x^2 \ge 0
+$$
+
+Gli zeri sono $3$ e $-3$. La parabola è rivolta verso il basso, quindi non è negativa tra i due zeri.
+
+$$
+-3 \le x \le 3
+$$
+
+### Due condizioni insieme
+
+In $\frac{\sqrt{x + 2}}{\sqrt{6 - x}}$ ci sono due radici.
+
+- Quella sopra chiede $x \ge -2$.
+- Quella sotto è anche un denominatore: $6 - x$ deve essere **positivo**, zero escluso. Quindi $x < 6$.
+
+$$
+-2 \le x < 6
+$$
+
+Prova con un numero del dominio, $2$: sopra $\sqrt{2 + 2} = 2$, sotto $\sqrt{6 - 2} = 2$. Il risultato è $2 : 2 = 1$.
+
+## Errori tipici
+
+- **Escludere gli zeri del numeratore.** Zero diviso un numero fa zero: si può fare.
+- **Usare $>$ al posto di $\ge$ sotto una radice.** La radice di zero esiste. Il segno stretto serve solo se la radice sta al denominatore.
+- **Dimenticare di cambiare verso** quando si divide per un numero negativo, come in $-2x \ge 6$.

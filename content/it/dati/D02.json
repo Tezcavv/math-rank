@@ -1,0 +1,15 @@
+{
+  "animali": "gli animali di una fattoria;galline;oche;pecore;mucche",
+  "frutta": "la frutta in un cesto;mele;pere;fichi;kiwi",
+  "giochi": "i giochi in una scatola;palle;trottole;dadi;bambole",
+  "mezzi": "i mezzi visti dalla finestra;auto;bici;moto;bus",
+  "fig": "Grafico con i dischetti, ognuno vale {{k}}. Dischetti per riga: {{dati}}.",
+  "due": "Il grafico mostra {{cosa}}. Ogni dischetto vale $1$. Quanto fanno le righe **{{x}}** e **{{y}}** insieme?",
+  "due.sol": "Conta i dischetti delle due righe: {{x}} ${{a}}$, {{y}} ${{b}}$.\n\n${{a}} + {{b}} = {{valore}}$",
+  "differenza": "Il grafico mostra {{cosa}}. Ogni dischetto vale $1$. Di quanto la riga **{{x}}** supera la riga **{{y}}**?",
+  "differenza.sol": "Conta i dischetti: {{x}} ${{a}}$, {{y}} ${{b}}$. «Di quanto supera» chiede la differenza.\n\n${{a}} - {{b}} = {{valore}}$",
+  "tutti": "Il grafico mostra {{cosa}}. Ogni dischetto vale $1$. Quanto fanno le righe {{x}}, {{y}} e {{z}} **in tutto**?",
+  "tutti.sol": "Somma una riga alla volta: ${{a}} + {{b}} = {{p}}$.\n\n${{p}} + {{c}} = {{valore}}$",
+  "vale": "Il grafico mostra {{cosa}}. Ogni dischetto vale ${{k}}$. Quanto vale la riga **{{x}}**?",
+  "vale.sol": "Nella riga {{x}} ci sono ${{a}}$ dischetti e ognuno vale ${{k}}$.\n\n${{a}} \\cdot {{k}} = {{valore}}$"
+}

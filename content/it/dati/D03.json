@@ -1,0 +1,22 @@
+{
+  "tipo": "In un sacchetto ci sono ${{a}}$ palline rosse e ${{b}}$ blu. Ne prendi una senza guardare. L’evento «{{evento}}» è:",
+  "evento.0": "la pallina è rossa oppure blu",
+  "evento.1": "la pallina è rossa",
+  "evento.2": "la pallina è verde",
+  "certo": "certo",
+  "possibile": "possibile, ma non certo",
+  "impossibile": "impossibile",
+  "tipo.sol.0": "Nel sacchetto ci sono solo palline rosse e blu: qualunque pallina prendi, l’evento succede. È **certo**.",
+  "tipo.sol.1": "La pallina può essere rossa, ma anche blu. L’evento è **possibile**, ma non certo.",
+  "tipo.sol.2": "Nel sacchetto non ci sono palline verdi: l’evento non può succedere. È **impossibile**.",
+  "ruota": "Una ruota ha i numeri da $1$ a ${{n}}$. La fai girare. Quanti numeri fanno succedere l’evento «esce un numero più grande di ${{k}}$»?",
+  "ruota.sol": "Vanno bene i numeri da ${{dopo}}$ a ${{n}}$: tutti, tranne i primi ${{k}}$.\n\n${{n}} - {{k}} = {{valore}}$",
+  "togli": "In un sacchetto ci sono ${{n}}$ palline: ${{a}}$ sono rosse, le altre blu. Quante palline devi togliere perché prendere una pallina rossa diventi **certo**?",
+  "togli.sol": "È certo quando restano solo palline rosse: vanno tolte tutte quelle blu.\n\n${{n}} - {{a}} = {{valore}}$",
+  "prendi": "In un sacchetto ci sono ${{a}}$ palline rosse e ${{b}}$ blu. Quante palline devi prendere, senza guardare, per essere **certo** di averne almeno una rossa?",
+  "prendi.sol": "Pensa al caso più sfortunato: prima escono tutte le blu, che sono ${{b}}$. La pallina dopo è per forza rossa.\n\n${{b}} + 1 = {{valore}}$",
+  "rosse": "rosse",
+  "blu": "blu",
+  "entrambe": "In un sacchetto ci sono ${{a}}$ palline rosse e ${{b}}$ blu. Quante palline devi prendere, senza guardare, per essere **certo** di avere almeno una pallina di **ogni** colore?",
+  "entrambe.sol": "Nel caso più sfortunato escono prima tutte le palline del colore più numeroso: le {{colore}}, che sono ${{maggiore}}$. La pallina dopo è dell’altro colore.\n\n${{maggiore}} + 1 = {{valore}}$"
+}

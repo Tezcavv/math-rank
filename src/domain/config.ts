@@ -2,6 +2,8 @@
 export const GIOCO = {
   /** Bronze V, a 500 Elo. Gli indici da 0 a 4 erano di Iron, che non esiste più: gli altri non sono cambiati. */
   divisioneMinima: 5,
+  /** Le materie i cui argomenti iniziano più avanti: Funzioni parte da Silver V e non scende sotto. */
+  divisioneMinimaPerMateria: { funzioni: 10 },
   puntiPerDivisione: 100,
   divisioniPerRank: 5,
   margineRetrocessione: 50,

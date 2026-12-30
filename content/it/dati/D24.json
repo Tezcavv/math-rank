@@ -1,0 +1,16 @@
+{
+  "luoghi": "Torino;Bari;Lecce;Trento;Pisa;Cagliari;Pesaro;Genova;Udine;Catania;Siena;Parma",
+  "classe": "da {{a}} a {{b}} anni: {{v}}",
+  "fig": "Istogramma delle età, con classi di 10 anni. Persone {{dati}}.",
+  "base": "L’istogramma mostra l’età dei ${{n}}$ iscritti a un corso di {{luogo}}. Ogni classe comprende l’estremo a sinistra e non quello a destra.",
+  "daPoi": "Che frazione degli iscritti ha **almeno ${{eta}}$ anni**? Riduci ai minimi termini.",
+  "daPoi.sol": "Somma le altezze delle classi da ${{eta}}$ in poi: ${{conti}} = {{f}}$.\n\n${{f}} : {{n}} = {{passaggi}}$",
+  "media": "Stima la **media** delle età, usando per ogni classe il valore centrale.",
+  "media.sol": "Dentro una classe le età precise non si conoscono: si usa il centro. Per la prima è $({{a}} + {{b}}) : 2 = {{c}}$. I centri sono ${{centri}}$.\n\n${{conti}} = {{somma}}$\n\n${{somma}} : {{n}} = {{valore}}$",
+  "altezza": "In un istogramma le classi hanno larghezze diverse, quindi è l’**area** a rappresentare il numero di dati. La classe da ${{da}}$ a ${{a}}$ contiene ${{f1}}$ dati ed è alta ${{h1}}$. Quanto deve essere alta la classe da ${{a}}$ a ${{b}}$, che ne contiene ${{f2}}$?",
+  "altezza.sol": "Controlla la prima: è larga ${{a}} - {{da}} = {{l1}}$ e ha area ${{l1}} \\cdot {{h1}} = {{f1}}$, come i suoi dati.\n\nLa seconda è larga ${{b}} - {{a}} = {{l2}}$. La sua area deve essere ${{f2}}$.\n\n${{f2}} : {{l2}} = {{valore}}$",
+  "aree": "Un istogramma ha tre classi: da ${{p}}$ a ${{q}}$, da ${{q}}$ a ${{r}}$ e da ${{r}}$ a ${{s}}$. Le loro altezze sono ${{x}}$, ${{y}}$ e ${{z}}$. Il numero di dati è rappresentato dall’**area**. Che frazione dei dati sta nella classe **centrale**? Riduci ai minimi termini.",
+  "aree.sol": "Calcola le tre aree, larghezza per altezza: ${{l}} \\cdot {{x}} = {{a}}$, ${{m}} \\cdot {{y}} = {{b}}$ e ${{o}} \\cdot {{z}} = {{c}}$.\n\nIn tutto: ${{a}} + {{b}} + {{c}} = {{n}}$.\n\n${{b}} : {{n}} = {{passaggi}}$",
+  "mediana": "I dati sono divisi in tre classi: ${{prima}}$ dati da ${{da}}$ a ${{a}}$, ${{f}}$ da ${{a}}$ a ${{b}}$ e ${{resto}}$ da ${{b}}$ a ${{c}}$. Supponi che in ogni classe siano distribuiti in modo uniforme. Stima la **mediana**, cioè il valore che lascia metà dei dati prima e metà dopo.",
+  "mediana.sol": "I dati sono ${{n}}$: la metà è ${{meta}}$. Nella prima classe ce ne sono ${{prima}}$, quindi ne servono altri ${{meta}} - {{prima}} = {{d}}$ dalla seconda.\n\nLa seconda classe ha ${{f}}$ dati ed è larga ${{larga}}$. Per prenderne ${{d}}$ bisogna avanzare di: ${{d}} : {{f}} \\cdot {{larga}} = {{q}}$.\n\n${{a}} + {{q}} = {{valore}}$"
+}

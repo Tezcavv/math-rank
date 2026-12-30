@@ -1,0 +1,64 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figuraLarga } from '../../../src/exercises/figure';
+import { barre } from '../../../src/exercises/grafici';
+
+## L’idea
+
+Ogni grafico risponde a una domanda diversa.
+
+- **Linee**: come cambia una cosa nel tempo.
+- **Barre**: quale quantità è più grande.
+- **Torta**: come si divide un intero.
+
+Un grafico può contenere numeri giusti e dare lo stesso un’idea sbagliata. Il trucco più comune è un asse verticale che **non parte da zero**.
+
+<Disegno figura={figuraLarga('Grafico a barre con l’asse che parte da 90. Nel 2023: 100. Nel 2024: 120.', barre(['2023', '2024'], [100, 120], 10, 90))} />
+
+La seconda barra sembra tre volte la prima. In realtà si passa da $100$ a $120$.
+
+$$
+\frac{120 - 100}{100} \cdot 100 = 20
+$$
+
+L’aumento è del $20\%$.
+
+## Esempi svolti
+
+### Quante volte sembra più alta
+
+L’asse parte da $90$, quindi si vedono solo le parti sopra: $100 - 90 = 10$ e $120 - 90 = 30$.
+
+$$
+30 : 10 = 3
+$$
+
+### Quante volte è più grande davvero
+
+$$
+\frac{120}{100} = \frac{6}{5}
+$$
+
+### Scoprire da dove parte l’asse
+
+{/* verifica: 40 */}
+
+I valori sono $45$ e $60$, ma la seconda barra è disegnata $4$ volte la prima. Se l’asse parte da $x$, le parti che si vedono sono $45 - x$ e $60 - x$.
+
+$$
+60 - x = 4 \cdot (45 - x)
+$$
+
+$$
+3x = 120
+$$
+
+$$
+x = 40
+$$
+
+## Errori tipici
+
+- **Confrontare le altezze senza leggere l’asse.** Guarda sempre il primo numero in basso.
+- **Usare la torta per dati che non sono parti di un intero.** Le temperature di sei città non si sommano.
+- **Confondere l’aumento con il nuovo valore.** Da $100$ a $120$ l’aumento è $20$, non $120$.
+- **Dividere per il valore finale.** La percentuale di aumento si calcola sul valore di **partenza**.

@@ -1,0 +1,52 @@
+## L’idea
+
+In quanti modi si possono mettere in fila $4$ persone? Per il primo posto ci sono $4$ scelte, per il secondo $3$, poi $2$, poi $1$.
+
+$$
+4 \cdot 3 \cdot 2 \cdot 1 = 24
+$$
+
+Questo prodotto si chiama **fattoriale** di $4$ e si scrive $4!$ (si legge «quattro fattoriale»).
+
+Se i posti sono meno delle persone ci si ferma prima. Oro e argento tra $8$ atleti: $8 \cdot 7 = 56$ modi.
+
+## Esempi svolti
+
+### Semplificare i fattoriali
+
+In $\frac{9!}{7!}$ i fattori da $7$ in giù si semplificano. Restano solo $9$ e $8$.
+
+$$
+9 \cdot 8 = 72
+$$
+
+### Anagrammi con lettere ripetute
+
+La parola PALLA ha $5$ lettere: due A e due L. Se fossero tutte diverse gli ordini sarebbero $5 \cdot 4 \cdot 3 \cdot 2 \cdot 1 = 120$. Scambiando le due A non cambia nulla, e lo stesso vale per le due L.
+
+$$
+120 : 2 : 2 = 30
+$$
+
+### Due persone vicine
+
+Cinque persone in fila, con Anna e Luca vicini. I due formano un blocco: si ordinano $4$ elementi, in $24$ modi. Dentro il blocco ci sono $2$ ordini.
+
+$$
+2 \cdot 24 = 48
+$$
+
+### Prima i gruppi, poi l’interno
+
+Tre gialli e due fumetti, con i generi separati: $2$ ordini per i gruppi, $6$ per i gialli e $2$ per i fumetti.
+
+$$
+2 \cdot 6 \cdot 2 = 24
+$$
+
+## Errori tipici
+
+- **Dividere i numeri e non i fattoriali.** $\frac{6!}{3!}$ non è $2!$: vale $6 \cdot 5 \cdot 4 = 120$.
+- **Dimenticare le lettere uguali** negli anagrammi.
+- **Dimenticare gli scambi dentro il blocco** quando due persone stanno vicine.
+- **Usare tutto il fattoriale per un podio.** Contano solo i posti assegnati.

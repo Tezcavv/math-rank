@@ -1,0 +1,14 @@
+{
+  "noleggio": "Per noleggiare una canoa si pagano ${{q}}$ euro fissi più ${{m}}$ euro per ogni ora. Quanto si spende, in euro, per ${{x}}$ ore?",
+  "idraulico": "Per una riparazione si pagano ${{q}}$ euro di chiamata più ${{m}}$ euro ogni quarto d’ora. Quanto si spende, in euro, per ${{x}}$ quarti d’ora?",
+  "costa.sol": "La parte fissa si paga una volta sola, l’altra cresce con il tempo.\n\n${{q}} + {{m}} \\cdot {{x}} = {{q}} + {{p}} = {{valore}}$",
+  "oreNoleggio": "Per noleggiare una canoa si pagano ${{q}}$ euro fissi più ${{m}}$ euro per ogni ora. Il conto è di ${{y}}$ euro. Per quante ore è stata noleggiata?",
+  "oreIdraulico": "Per una riparazione si pagano ${{q}}$ euro di chiamata più ${{m}}$ euro ogni quarto d’ora. Il conto è di ${{y}}$ euro. Quanti quarti d’ora è durata?",
+  "ore.sol": "Togli prima la parte fissa: ${{y}} - {{q}} = {{p}}$ euro sono per il tempo.\n\n${{p}} : {{m}} = {{valore}}$",
+  "fissa": "Un servizio di consegna chiede una quota fissa più un tanto al chilometro. Per ${{x1}}$ km si pagano ${{y1}}$ euro, per ${{x2}}$ km ${{y2}}$ euro. Di quanti euro è la **quota fissa**?",
+  "fissaPeso": "Una scatola contiene barattoli tutti uguali. Con ${{x1}}$ barattoli pesa ${{y1}}$ etti, con ${{x2}}$ ne pesa ${{y2}}$. Quanti etti pesa la **scatola vuota**?",
+  "fissa.sol": "La differenza tra i due casi dipende solo dalla parte che cresce: ${{y2}} - {{y1}} = {{dy}}$ in più, per ${{x2}} - {{x1}} = {{dx}}$ unità in più. Ognuna vale ${{dy}} : {{dx}} = {{m}}$.\n\nNel primo caso la parte che cresce è ${{m}} \\cdot {{x1}} = {{p}}$. Il resto è fisso.\n\n${{y1}} - {{p}} = {{valore}}$",
+  "serbatoio": "Un serbatoio si svuota in modo regolare. Dopo ${{x1}}$ ore dall’inizio contiene ${{y1}}$ litri, dopo ${{x2}}$ ore ne contiene ${{y2}}$. Dopo quante ore dall’inizio sarà **vuoto**?",
+  "candela": "Una candela si consuma in modo regolare. Dopo ${{x1}}$ ore dall’accensione è alta ${{y1}}$ mm, dopo ${{x2}}$ ore è alta ${{y2}}$ mm. Dopo quante ore dall’accensione sarà **finita**?",
+  "finisce.sol": "In ${{x2}} - {{x1}} = {{dx}}$ ore diminuisce di ${{y1}} - {{y2}} = {{dy}}$, cioè di ${{dy}} : {{dx}} = {{m}}$ all’ora.\n\nDalla seconda misura mancano ancora ${{y2}} : {{m}} = {{resto}}$ ore.\n\n${{x2}} + {{resto}} = {{valore}}$"
+}

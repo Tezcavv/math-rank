@@ -1,0 +1,16 @@
+{
+  "vestiti": "Hai ${{a}}$ magliette e ${{b}}$ pantaloni. In quanti modi diversi ti puoi vestire, con una maglietta e un paio di pantaloni?",
+  "gelati": "Una gelateria ha ${{a}}$ tipi di cono e ${{b}}$ gusti. Quanti gelati diversi puoi scegliere, con un cono e un solo gusto?",
+  "due.sol": "Per ognuna delle ${{a}}$ prime scelte ci sono ${{b}}$ seconde scelte.\n\n${{a}} \\cdot {{b}} = {{valore}}$",
+  "menu": "Un menù offre ${{a}}$ primi, ${{b}}$ secondi e ${{c}}$ dolci. Quanti pasti diversi si possono fare, con un piatto di ogni tipo?",
+  "menu.sol": "Primi e secondi si combinano in ${{a}} \\cdot {{b}} = {{p}}$ modi. Ognuno si può unire a ${{c}}$ dolci.\n\n${{p}} \\cdot {{c}} = {{valore}}$",
+  "cifre": "Hai le cifre ${{cifre}}$. Quanti numeri di due cifre **diverse tra loro** puoi scrivere?",
+  "cifre.sol": "Per la prima cifra ci sono ${{n}}$ scelte. Per la seconda ne restano ${{meno}}$, perché non si può ripetere la prima.\n\n${{n}} \\cdot {{meno}} = {{valore}}$",
+  "mani": "${{n}}$ persone si incontrano e ognuna stringe la mano a tutte le altre, una volta sola. Quante strette di mano ci sono?",
+  "partite": "In un torneo ci sono ${{n}}$ squadre. Ogni squadra gioca una volta sola contro ognuna delle altre. Quante partite si giocano?",
+  "messaggi": "In un gruppo di ${{n}}$ amici, ogni coppia di amici si scatta una foto insieme. Quante foto fanno?",
+  "fili": "Su un foglio ci sono ${{n}}$ punti, mai tre in fila. Unisci ogni punto a tutti gli altri con un segmento. Quanti segmenti disegni?",
+  "incontri.sol": "Ognuno dei ${{n}}$ si unisce agli altri ${{meno}}$: ${{n}} \\cdot {{meno}} = {{p}}$. Così però ogni coppia è contata due volte, una da ciascuno.\n\n${{p}} : 2 = {{valore}}$",
+  "divieto": "Hai ${{a}}$ magliette e ${{b}}$ pantaloni. Una maglietta, quella a righe, non sta bene con ${{k}}$ dei pantaloni. Quanti abbinamenti restano?",
+  "divieto.sol": "Senza divieti gli abbinamenti sono ${{a}} \\cdot {{b}} = {{p}}$. La maglietta a righe ne fa saltare ${{k}}$.\n\n${{p}} - {{k}} = {{valore}}$"
+}

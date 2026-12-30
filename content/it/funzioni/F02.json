@@ -1,0 +1,18 @@
+{
+  "coppia": "{{x}} dà {{y}}",
+  "fig": "Tabella di x e y: {{coppie}}.",
+  "per": "Una regola trasforma ogni numero $x$ in ${{a}}x$. In che cosa trasforma ${{x}}$?",
+  "piu": "Una regola trasforma ogni numero $x$ in $x + {{a}}$. In che cosa trasforma ${{x}}$?",
+  "per.sol": "Un numero scritto davanti a $x$ la moltiplica. Metti ${{x}}$ al posto di $x$.\n\n${{a}} \\cdot {{x}} = {{valore}}$",
+  "piu.sol": "Metti ${{x}}$ al posto di $x$.\n\n${{x}} + {{a}} = {{valore}}$",
+  "applica": "Una regola dice: «moltiplica per ${{a}}$, poi aggiungi ${{b}}$». Se parti da ${{x}}$, che numero ottieni?",
+  "applica.sol": "Segui le istruzioni nell’ordine in cui sono scritte. In formula, $x$ diventa ${{a}}x + {{b}}$.\n\n${{a}} \\cdot {{x}} + {{b}} = {{p}} + {{b}} = {{valore}}$",
+  "indietro": "Una regola dice: «moltiplica per ${{a}}$, poi aggiungi ${{b}}$». Il risultato è ${{y}}$. Da che numero sei partito?",
+  "indietro.sol": "Torna indietro: le operazioni contrarie, nell’ordine contrario. Prima togli ${{b}}$: ${{y}} - {{b}} = {{p}}$. Poi dividi per ${{a}}$.\n\n${{p}} : {{a}} = {{valore}}$",
+  "formula": "La tabella continua sempre con la stessa regola: per $x$ uguale a $1$, $2$, $3$ si ottiene ${{y1}}$, ${{y2}}$, ${{y3}}$. Scrivi la **formula** che dà $y$ a partire da $x$ (solo la parte dopo «$y =$»).",
+  "formula.sol": "A ogni passo $y$ aumenta di ${{y2}} - {{y1p}} = {{a}}$: la formula contiene ${{a}}x$.\n\nPer $x$ uguale a $1$ il prodotto è ${{a}}$, ma nella tabella c’è ${{y1}}$. La parte da aggiungere è ${{resto}}$.\n\nLa formula è ${{formula}}$",
+  "avanti": "La tabella continua sempre con la stessa regola: per $x$ uguale a $1$, $2$, $3$ si ottiene ${{y1}}$, ${{y2}}$, ${{y3}}$. Quanto vale $y$ per $x = {{n}}$?",
+  "avanti.sol": "A ogni passo $y$ aumenta di ${{y2}} - {{y1p}} = {{a}}$. Da $1$ a ${{n}}$ i passi sono ${{n}} - 1 = {{passi}}$.\n\nParti dal primo valore e aggiungi tutti i passi.\n\n${{conto}} = {{valore}}$",
+  "buchi": "Una regola del tipo «moltiplica per un numero, poi aggiungi un altro numero» trasforma ${{x1}}$ in ${{y1}}$ e ${{x2}}$ in ${{y2}}$. In che cosa trasforma ${{x3}}$?",
+  "buchi.sol": "Da ${{x1}}$ a ${{x2}}$ ci sono ${{x2}} - {{x1}} = {{dx}}$ passi e il risultato aumenta di ${{y2}} - {{y1}} = {{dy}}$. Ogni passo vale ${{dy}} : {{dx}} = {{a}}$.\n\nDa ${{x2}}$ a ${{x3}}$ ci sono altri ${{resto}}$ passi: ${{a}} \\cdot {{resto}} = {{d}}$.\n\n${{y2}} + {{d}} = {{valore}}$"
+}

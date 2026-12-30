@@ -1,0 +1,52 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figuraLarga } from '../../../src/exercises/figure';
+import { insiemi } from '../../../src/exercises/grafici';
+
+## L’idea
+
+Due eventi possono succedere insieme. Un diagramma a insiemi aiuta a non contare due volte.
+
+<Disegno figura={figuraLarga('Due insiemi che si incrociano. Solo treno 25%, tutti e due 15%, solo bici 20%, nessuno dei due 40%.', insiemi(['treno', 'bici'], ['25%', '15%', '20%', '40%']))} />
+
+Il $25 + 15 = 40$ per cento usa il treno, il $20 + 15 = 35$ per cento la bici. Se si sommano, chi usa tutti e due viene contato **due volte**. Va tolto una volta:
+
+$$
+40 + 35 - 15 = 60
+$$
+
+La probabilità di **A o B** è quindi: probabilità di A, più probabilità di B, meno probabilità di **A e B**. In matematica «o» comprende anche il caso in cui succedono entrambi.
+
+## Esempi svolti
+
+### Trovare la parte comune
+
+Il $50\%$ legge libri, il $30\%$ riviste e il $35\%$ non legge niente. Legge qualcosa il $100 - 35 = 65$ per cento.
+
+$$
+50 + 30 - 65 = 15
+$$
+
+Il $15\%$ legge entrambi.
+
+### Multipli
+
+Da $1$ a $30$, i multipli di $2$ sono $15$, quelli di $3$ sono $10$. I multipli di entrambi sono quelli di $6$: sono $5$.
+
+$$
+\frac{15 + 10 - 5}{30} = \frac{2}{3}
+$$
+
+### Tre insiemi
+
+Si sommano i tre insiemi, si tolgono le tre parti comuni a coppie e si rimette la parte comune a tutti e tre. Con $20$, $15$, $10$, coppie $6$, $4$, $3$ e centro $2$:
+
+$$
+20 + 15 + 10 - 6 - 4 - 3 + 2 = 34
+$$
+
+## Errori tipici
+
+- **Sommare e basta.** Va bene solo se i due eventi non possono succedere insieme.
+- **Confondere «A» con «solo A».** Chi usa il treno comprende anche chi usa treno e bici.
+- **Togliere due volte la parte comune.** Così si ottiene chi fa **una sola** delle due cose.
+- **Ottenere più di $100\%$ e non accorgersene.** È il segnale che qualcosa è contato due volte.

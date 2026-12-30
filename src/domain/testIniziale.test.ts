@@ -35,6 +35,12 @@ test('tutte corrette: 15 domande e Gold I, il limite massimo', () => {
   });
 });
 
+test('una materia che inizia da Silver assegna almeno Silver V', () => {
+  let test = nuovoTest();
+  while (!testFinito(test)) test = rispondiAlTest(test, false, 10);
+  expect(statoDaTest(test)).toMatchObject({ elo: 1000, divisione: 10 });
+});
+
 test('tutte errate: Bronze V, non sotto 500', () => {
   expect(gioca(() => false).stima).toBe(500);
   expect(statoDaTest(gioca(() => false)).divisione).toBe(5);

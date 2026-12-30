@@ -1,0 +1,51 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figuraLarga } from '../../../src/exercises/figure';
+import { tabella } from '../../../src/exercises/grafici';
+
+## L’idea
+
+Una **tabella a doppia entrata** risponde a due domande insieme: *chi?* e *che cosa?* Le righe dicono una cosa, le colonne l’altra. Dove si incrociano c’è il numero.
+
+<Disegno figura={figuraLarga('Tabella. Anna: sassi 5, vetri 3, perle 4. Luca: sassi 2, vetri 6, perle 7.', tabella([['', 'sassi', 'vetri', 'perle'], ['Anna', '5', '3', '4'], ['Luca', '2', '6', '7']]))} />
+
+Quanti vetri ha Luca? Segui la riga di Luca e la colonna dei vetri: si incontrano nel $6$.
+
+## Esempi svolti
+
+### Il totale di una riga
+
+Quante cose ha Anna in tutto?
+
+$$
+5 + 3 + 4 = 12
+$$
+
+### Il totale di una colonna
+
+Quanti sassi ci sono in tutto?
+
+$$
+5 + 2 = 7
+$$
+
+### Una casella vuota
+
+Se sapessi che Luca ha $15$ cose e non vedessi le perle, potresti trovarle. Le altre due caselle fanno $2 + 6 = 8$.
+
+$$
+15 - 8 = 7
+$$
+
+### Tutta la tabella
+
+Anna ha $12$ cose e Luca $15$: insieme $12 + 15 = 27$. Se conosci il totale e una riga, trovi l’altra riga.
+
+$$
+27 - 12 = 15
+$$
+
+## Errori tipici
+
+- **Scambiare righe e colonne.** «Anna in tutto» è una riga, «i sassi in tutto» è una colonna.
+- **Sommare il totale insieme alle caselle.** Il totale contiene già le caselle.
+- **Fermarsi a metà.** Per una casella vuota servono due passaggi: prima la somma di quelle note, poi la differenza.

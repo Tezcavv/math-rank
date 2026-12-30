@@ -1,0 +1,12 @@
+{
+  "base": "Il grafico a barre mostra {{cosa}}: {{nomi}}.",
+  "fig": "Grafico a barre. Altezza delle barre: {{dati}}.",
+  "somma": "Quanto fanno le barre **{{x}}** e **{{y}}** insieme?",
+  "somma.sol": "Dalla cima di ogni barra vai verso sinistra e leggi il numero: {{x}} ${{a}}$, {{y}} ${{b}}$.\n\n${{a}} + {{b}} = {{valore}}$",
+  "differenza": "Qual è la differenza tra la barra **più alta** e quella **più bassa**?",
+  "differenza.sol": "La più alta è {{x}}, che arriva a ${{a}}$. La più bassa è {{y}}, che arriva a ${{b}}$.\n\n${{a}} - {{b}} = {{valore}}$",
+  "totale": "Quanto fanno **tutte** le barre insieme?",
+  "totale.sol": "Somma a due a due: ${{a}} + {{b}} = {{p}}$ e ${{c}} + {{d}} = {{q}}$.\n\n${{p}} + {{q}} = {{valore}}$",
+  "pari": "Vuoi che tutte le barre, da {{x}} a {{y}}, diventino alte come la più alta. Quanto devi aggiungere **in tutto**?",
+  "pari.sol": "La barra più alta arriva a ${{alta}}$. Guarda quanto manca a ognuna: ${{a}}$, ${{b}}$, ${{c}}$ e ${{d}}$.\n\n${{a}} + {{b}} + {{c}} + {{d}} = {{valore}}$"
+}

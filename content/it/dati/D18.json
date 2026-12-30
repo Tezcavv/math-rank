@@ -1,0 +1,14 @@
+{
+  "multipli": "Una ruota ha ${{n}}$ settori uguali, numerati da $1$ a ${{n}}$. Qual è la probabilità che esca un **multiplo di ${{k}}$**? Riduci ai minimi termini.",
+  "multipli.sol": "I multipli di ${{k}}$ vanno da ${{k}}$ a ${{ultimo}}$: sono ${{ultimo}} : {{k}} = {{f}}$. I casi possibili sono ${{n}}$.\n\n${{passaggi}}$",
+  "colori": "In un sacchetto ci sono ${{a}}$ palline rosse, ${{b}}$ blu e ${{c}}$ verdi. Qual è la probabilità di prenderne una **rossa o blu**? Riduci ai minimi termini.",
+  "colori.sol": "Vanno bene ${{a}} + {{b}} = {{f}}$ palline, su ${{a}} + {{b}} + {{c}} = {{n}}$ in tutto.\n\n${{passaggi}}$",
+  "pari": "Si sceglie a caso un numero intero da $1$ a ${{n}}$. Qual è la probabilità che sia **pari e maggiore di ${{k}}$**? Riduci ai minimi termini.",
+  "dispari": "Si sceglie a caso un numero intero da $1$ a ${{n}}$. Qual è la probabilità che sia **dispari e maggiore di ${{k}}$**? Riduci ai minimi termini.",
+  "condizioni.sol": "Devono valere tutte e due le condizioni. I numeri giusti sono: ${{buoni}}$.\n\nSono ${{f}}$ su ${{n}}$.\n\n${{f}} : {{n}} = {{passaggi}}$",
+  "quante": "In un sacchetto ci sono palline rosse e blu. La probabilità di prenderne una rossa è ${{f}}$. Le blu sono ${{blu}}$. Quante sono le **rosse**?",
+  "quante.sol": "Le blu sono il resto: $1 - {{f}} = {{altre}}$ del totale, cioè ${{r}}$ parti su ${{q}}$. Una parte vale ${{blu}} : {{r}} = {{u}}$.\n\nLe rosse sono ${{p}}$ parti.\n\n${{p}} \\cdot {{u}} = {{valore}}$",
+  "quanteUna.sol": "Le blu sono il resto: $1 - {{f}} = {{altre}}$ del totale, cioè ${{r}}$ parti su ${{q}}$. Le rosse sono una parte sola.\n\n${{blu}} : {{r}} = {{valore}}$",
+  "cambia": "In un sacchetto ci sono ${{a}}$ palline rosse e ${{b}}$ blu. Quante **rosse** bisogna aggiungere perché la probabilità di prenderne una rossa diventi ${{f}}$?",
+  "cambia.sol": "Le blu non cambiano, sono sempre ${{b}}$. Alla fine devono essere $1 - {{f}} = {{altre}}$ del totale. Una parte vale ${{b}} : {{r}} = {{u}}$.\n\nLe rosse devono diventare ${{p}} \\cdot {{u}} = {{dopo}}$.\n\n${{dopo}} - {{a}} = {{valore}}$"
+}

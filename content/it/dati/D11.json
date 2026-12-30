@@ -1,0 +1,20 @@
+{
+  "giorni": "lun;mar;mer;gio;ven",
+  "luoghi": "Torino;Bari;Lecce;Trento;Pisa;Cagliari;Pesaro;Genova;Udine;Catania;Siena;Parma",
+  "gradi": "la temperatura a mezzogiorno",
+  "libri": "i libri prestati dalla biblioteca",
+  "visite": "le visite a un piccolo museo",
+  "gelati": "i gelati venduti da un chiosco",
+  "base": "Il grafico a linee mostra {{cosa}}, a {{luogo}}, dal lunedì al venerdì.",
+  "fig": "Grafico a linee. Valori: {{dati}}.",
+  "aumento": "Di quanto è **aumentato** il valore da {{da}} a {{a}}?",
+  "calo": "Di quanto è **diminuito** il valore da {{da}} a {{a}}?",
+  "differenza.sol": "Leggi i due punti: {{da}} ${{x}}$, {{a}} ${{y}}$. Quello che succede in mezzo non serve.\n\n${{maggiore}} - {{minore}} = {{valore}}$",
+  "maggiore": "Quanto vale l’aumento **più grande** da un giorno a quello dopo?",
+  "maggiore.sol": "Cerca il tratto che sale più ripido: è quello da {{da}} a {{a}}, che va da ${{x}}$ a ${{y}}$.\n\n${{y}} - {{x}} = {{valore}}$",
+  "meta": "Il grafico mostra la temperatura a {{luogo}}, misurata ogni due ore. Tra le ${{da}}$ e le ${{a}}$ è salita in modo **regolare**. Quanti gradi c’erano alle ${{mezzo}}$?",
+  "meta.fig": "Grafico a linee con la temperatura per ogni ora. Valori: {{dati}}.",
+  "meta.sol": "La temperatura passa da ${{a}}$ a ${{b}}$ gradi: sale di ${{b}} - {{a}} = {{d}}$. A metà del tempo è salita della metà, cioè di ${{d}} : 2 = {{m}}$.\n\n${{a}} + {{m}} = {{valore}}$",
+  "media": "Il grafico a linee mostra {{cosa}}, a {{luogo}}, dal lunedì al venerdì. Qual è la **media** dei cinque giorni?",
+  "media.sol": "Leggi i cinque valori e sommali: ${{a}} + {{b}} + {{c}} + {{d}} + {{e}} = {{somma}}$.\n\nDividi per il numero dei giorni.\n\n${{somma}} : 5 = {{valore}}$"
+}

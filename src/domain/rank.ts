@@ -64,12 +64,17 @@ export function divisioneDaElo(elo: number): number {
   return Math.min(GRANDMASTER, Math.max(GIOCO.divisioneMinima, Math.floor(elo / GIOCO.puntiPerDivisione)));
 }
 
-/** Applica una domanda classificata: aggiorna l'Elo, poi sale, apre la serie o scende di divisione. */
-export function applicaRisposta(stato: StatoMateria, eloProblema: number, esito: Esito): StatoMateria {
+/** Applica una domanda classificata: aggiorna l'Elo, poi sale, apre la serie o scende, mai sotto divisioneMinima. */
+export function applicaRisposta(
+  stato: StatoMateria,
+  eloProblema: number,
+  esito: Esito,
+  divisioneMinima: number = GIOCO.divisioneMinima,
+): StatoMateria {
   if (stato.serie) throw new Error('Domande classificate sospese: serie di promozione aperta');
 
   let elo = Math.max(
-    ELO_MINIMO,
+    inizioDivisione(divisioneMinima),
     stato.elo + variazioneElo(stato.elo, eloProblema, esito, stato.problemiGiocati),
   );
   let divisione = stato.divisione;
@@ -84,7 +89,7 @@ export function applicaRisposta(stato: StatoMateria, eloProblema: number, esito:
     divisione++;
   }
   while (
-    divisione > GIOCO.divisioneMinima &&
+    divisione > divisioneMinima &&
     elo < inizioDivisione(divisione) - GIOCO.margineRetrocessione
   ) {
     divisione--;

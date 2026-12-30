@@ -1,0 +1,13 @@
+{
+  "strada": "Un treno viaggia a ${{v}}$ km all’ora, sempre alla stessa velocità. Quanti chilometri percorre in ${{minuti}}$ minuti?",
+  "acqua": "Una pompa sposta ${{v}}$ litri d’acqua all’ora, sempre allo stesso ritmo. Quanti litri sposta in ${{minuti}}$ minuti?",
+  "strada.sol": "Un’ora ha $60$ minuti. In un minuto: ${{v}} : 60 = {{uno}}$.\n\n${{uno}} \\cdot {{minuti}} = {{valore}}$",
+  "inKm": "Una velocità è di ${{v}}$ metri al secondo. Quanti **chilometri all’ora** sono?",
+  "inKm.sol": "In un’ora ci sono $3600$ secondi, quindi si percorrono ${{v}} \\cdot 3600 = {{m}}$ metri. In chilometri si divide per $1000$. Tutto insieme è come moltiplicare per $3{,}6$.\n\n${{v}} \\cdot 3{,}6 = {{valore}}$",
+  "inMetri": "Una velocità è di ${{v}}$ chilometri all’ora. Quanti **metri al secondo** sono?",
+  "inMetri.sol": "Sono ${{v}} \\cdot 1000 = {{m}}$ metri in un’ora, cioè in $3600$ secondi. Tutto insieme è come dividere per $3{,}6$.\n\n${{v}} : 3{,}6 = {{valore}}$",
+  "vasca": "In una vasca ci sono ${{partenza}}$ litri. Ogni minuto ne entrano ${{entra}}$ e ne escono ${{esce}}$. Dopo quanti minuti la vasca contiene ${{fine}}$ litri?",
+  "vasca.sol": "Ogni minuto l’acqua aumenta di ${{entra}} - {{esce}} = {{netto}}$ litri.\n\nNe servono ancora ${{fine}} - {{partenza}} = {{d}}$.\n\n${{d}} : {{netto}} = {{valore}}$",
+  "andata": "Un furgone fa ${{strada}}$ km a ${{v1}}$ km all’ora e poi torna per la stessa strada a ${{v2}}$ km all’ora. Qual è la **velocità media** di tutto il viaggio, in km all’ora?",
+  "andata.sol": "La media delle due velocità, ${{media}}$, non va bene: il furgone passa più tempo alla velocità più bassa. Servono strada totale e tempo totale.\n\nAndata: ${{strada}} : {{v1}} = {{t1}}$. Ritorno: ${{strada}} : {{v2}} = {{t2}}$. In tutto ${{t1}} + {{t2}} = {{ore}}$ ore per $2 \\cdot {{strada}} = {{tutta}}$ km.\n\n${{tutta}} : {{ore}} = {{valore}}$"
+}

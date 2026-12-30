@@ -1,0 +1,13 @@
+{
+  "moda": "Un forno segna quante torte vende ogni giorno: ${{dati}}$. Qual è la **moda**?",
+  "moda.sol": "La moda è il dato che compare più volte. Qui il ${{moda}}$ compare tre volte, più di ogni altro.\n\nLa moda è ${{moda}}$",
+  "mediaGol": "Una squadra segna ${{a}}$, ${{b}}$, ${{c}}$ e ${{d}}$ canestri in quattro partite. Qual è la **media** dei canestri per partita?",
+  "mediaLibri": "Quattro amici hanno letto ${{a}}$, ${{b}}$, ${{c}}$ e ${{d}}$ libri. Qual è la **media** dei libri letti?",
+  "media.sol": "Metti tutto insieme: ${{a}} + {{b}} + {{c}} + {{d}} = {{somma}}$. Poi dividi in parti uguali per quanti sono i dati, cioè $4$.\n\n${{somma}} : 4 = {{valore}}$",
+  "totale": "In ${{n}}$ giorni Marta ha camminato **in media** ${{media}}$ km al giorno. Quanti chilometri ha camminato in tutto?",
+  "totale.sol": "La media dice quanto sarebbe ogni giorno se fossero tutti uguali.\n\n${{n}} \\cdot {{media}} = {{valore}}$",
+  "manca": "Quattro numeri hanno media ${{media}}$. Tre di loro sono ${{a}}$, ${{b}}$ e ${{c}}$. Qual è il quarto?",
+  "manca.sol": "Se la media è ${{media}}$, la somma dei quattro è $4 \\cdot {{media}} = {{somma}}$.\n\nI tre che conosci fanno ${{a}} + {{b}} + {{c}} = {{p}}$.\n\n${{somma}} - {{p}} = {{valore}}$",
+  "cambia": "Dopo ${{n}}$ partite Luca ha una media di ${{media}}$ punti. Quanti punti deve fare nella prossima perché la media diventi ${{nuova}}$?",
+  "cambia.sol": "Finora ha fatto ${{n}} \\cdot {{media}} = {{p}}$ punti. Per avere media ${{nuova}}$ in ${{dopo}}$ partite ne servono ${{dopo}} \\cdot {{nuova}} = {{q}}$.\n\n${{q}} - {{p}} = {{valore}}$"
+}

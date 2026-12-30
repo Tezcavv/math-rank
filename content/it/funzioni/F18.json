@@ -1,0 +1,11 @@
+{
+  "dominio": "Trova il **dominio** della funzione $f(x) = {{f}}$. Scrivi una disequazione.",
+  "radice.sol": "Una radice quadrata esiste solo se il numero sotto è maggiore o uguale a zero.\n\n${{p1}}$\n\n${{p2}}$\n\n${{valore}}$",
+  "radiceMeno.sol": "Una radice quadrata esiste solo se il numero sotto è maggiore o uguale a zero.\n\n${{p1}}$\n\n${{p2}}$\n\nDividendo per un numero negativo il verso cambia.\n\n${{valore}}$",
+  "esclusi": "Quali valori di $x$ sono **esclusi** dal dominio di $f(x) = {{f}}$? Separali con un punto e virgola.",
+  "esclusi.sol": "Un denominatore non può valere zero. Il numeratore invece non crea problemi.\n\n${{e}}$\n\n${{fattori}}$\n\nSono esclusi $x = {{p}}$ e $x = {{q}}$",
+  "trinomio.sol": "Sotto la radice serve un numero maggiore o uguale a zero.\n\n${{e}}$\n\nGli zeri sono ${{p}}$ e ${{q}}$ e la parabola è rivolta verso l’alto: va bene **all’esterno**, zeri compresi.\n\n${{valore}}$",
+  "trinomioMeno.sol": "Sotto la radice serve un numero maggiore o uguale a zero.\n\n${{e}}$\n\nGli zeri sono ${{p}}$ e ${{q}}$ e la parabola è rivolta verso il basso: va bene **tra i due zeri**, compresi.\n\n${{valore}}$",
+  "somma.sol": "Le due radici devono esistere **insieme**.\n\nLa prima chiede che ${{da}}$ non sia negativo: $x$ deve essere almeno ${{a}}$. La seconda chiede che ${{fino}}$ non sia negativo: $x$ può essere al massimo ${{b}}$.\n\n${{valore}}$",
+  "frazione.sol": "Le condizioni sono due e devono valere **insieme**.\n\nLa radice sopra chiede che ${{da}}$ non sia negativo: $x$ deve essere almeno ${{a}}$. Quella sotto è anche un denominatore, quindi ${{fino}}$ deve essere **positivo**, zero escluso: $x$ deve essere minore di ${{b}}$.\n\n${{valore}}$"
+}

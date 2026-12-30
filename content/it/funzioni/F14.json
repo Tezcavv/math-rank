@@ -1,0 +1,16 @@
+{
+  "assoluto": "Data la funzione $f(x) = {{f}}$, quanto vale $f({{x}})$?",
+  "assoluto.sol": "Calcola prima quello che sta tra le barre: ${{dentro}}$.\n\nIl valore assoluto è la distanza da zero, quindi non è mai negativo: da ${{n}}$ si ottiene ${{m}}$. Solo adesso aggiungi il resto.\n\n${{fine}}$",
+  "equazione": "Trova tutte le soluzioni dell’equazione. $$ {{e}} $$",
+  "equazione.sol": "$|x - a|$ è la distanza tra $x$ e $a$. Qui si cercano i numeri a distanza ${{b}}$ da ${{centro}}$: uno a destra e uno a sinistra.\n\n$x = {{x1}}$ e $x = {{x2}}$",
+  "equazioneDue.sol": "Prima isola il valore assoluto: ${{isola}}$.\n\n$|x - a|$ è la distanza tra $x$ e $a$. Qui si cercano i numeri a distanza ${{b}}$ da ${{centro}}$: uno a destra e uno a sinistra.\n\n$x = {{x1}}$ e $x = {{x2}}$",
+  "reciproca": "Una funzione ha la forma $f(x) = \\frac{k}{x}$ e $f({{x1}})$ vale ${{y1}}$. Quanto vale $f({{x2}})$? Riduci ai minimi termini.",
+  "reciproca.sol": "In questa funzione il prodotto tra $x$ e il risultato è sempre $k$. Dal valore noto: ${{conto}}$.\n\nOra dividi per il nuovo valore di $x$.\n\n${{fine}}$",
+  "sotto": "Per quali $x$ il grafico di $y = {{f}}$ sta **sotto** quello di $y = {{g}}$? Scrivi una disequazione.",
+  "sopra": "Per quali $x$ il grafico di $y = {{f}}$ sta **sopra** quello di $y = {{g}}$? Scrivi una disequazione.",
+  "sotto.sol": "I due grafici si incontrano dove ${{f}}$ e ${{g}}$ hanno lo stesso valore, cioè per $x$ uguale a $0$ e a ${{k}}$.\n\nVicino allo zero il quadrato è più piccolo: tra i due incontri la parabola sta sotto la retta.\n\n${{valore}}$",
+  "sopra.sol": "I due grafici si incontrano dove ${{f}}$ e ${{g}}$ hanno lo stesso valore, cioè per $x$ uguale a $0$ e a ${{k}}$.\n\nTra i due incontri la parabola sta sotto la retta. Per $x$ negativi il quadrato è positivo e la retta è sotto zero; oltre ${{k}}$ il quadrato cresce più in fretta.\n\n${{valore}}$",
+  "risolvi": "Risolvi la disequazione. $$ {{e}} $$",
+  "interna.sol": "Un numero ha valore assoluto minore di ${{c}}$ quando sta tra $-{{c}}$ e ${{c}}$.\n\n${{doppia}}$\n\n${{tolto}}$\n\n${{valore}}$",
+  "esterna.sol": "Un numero ha valore assoluto maggiore di ${{c}}$ quando è sotto $-{{c}}$ oppure sopra ${{c}}$.\n\n${{doppia}}$\n\n${{tolto}}$\n\n${{valore}}$"
+}

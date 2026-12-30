@@ -1,0 +1,15 @@
+{
+  "su": "l’alto",
+  "giu": "il basso",
+  "interni": "tra i due zeri",
+  "esterni": "all’esterno dei due zeri",
+  "vertice": "Trova le coordinate $x$ e $y$ del **vertice** della parabola $y = {{f}}$.",
+  "vertice.sol": "La $x$ del vertice di $ax^2 + bx + c$ è $-\\frac{b}{2a}$.\n\n${{conto}}$\n\nLa $y$ si trova mettendo questo valore nella formula.\n\n$y = {{sostituisci}} = {{y}}$",
+  "zeri": "Trova le coordinate $x$ e $y$ del **vertice** della parabola $y = {{f}}$.",
+  "zeri.sol": "La formula è già scomposta: gli zeri sono ${{p}}$ e ${{q}}$. Il vertice sta a metà, perché la parabola è simmetrica.\n\n${{meta}}$\n\nI due fattori diventano ${{d1}}$ e ${{d2}}$.\n\n${{y}}$",
+  "positiva": "Per quali $x$ la funzione $f(x) = {{f}}$ è **positiva**? Scrivi una disequazione.",
+  "negativa": "Per quali $x$ la funzione $f(x) = {{f}}$ è **negativa**? Scrivi una disequazione.",
+  "segno.sol": "Trova prima gli zeri: sono ${{p}}$ e ${{q}}$.\n\nPoi guarda il segno davanti a $x^2$: la parabola è rivolta verso {{verso}}. I valori cercati stanno {{dove}}.\n\n${{valore}}$",
+  "formula": "Una parabola ha il vertice in {{v}} e passa per {{p}}. Scrivi la sua formula, sviluppata oppure no (solo la parte dopo «$y =$»).",
+  "formula.sol": "Parti dal vertice. Fino all’altro punto $x$ cambia di ${{dx}}$ e $y$ di ${{dy}}$.\n\nCon $x^2$ da solo la variazione di $y$ sarebbe ${{q}}$: il coefficiente è ${{conto}}$.\n\nLa formula è ${{compatta}}$. Sviluppata diventa:\n\n${{formula}}$"
+}

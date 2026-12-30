@@ -1,0 +1,14 @@
+{
+  "animali": "un cane;un gatto;cane;gatto",
+  "mezzi": "una bici;un monopattino;bici;monopattino",
+  "giochi": "un pallone;una racchetta;pallone;racchetta",
+  "fig": "Due insiemi che si incrociano. Solo {{x}}: {{a}}. Tutti e due: {{entrambi}}. Solo {{y}}: {{b}}. Fuori, nessuno dei due: {{fuori}}.",
+  "uno": "In una classe di ${{n}}$ bambini, il diagramma mostra chi ha {{x}} e chi ha {{y}}. Quanti bambini hanno **{{x}}**?",
+  "uno.sol": "Conta tutto quello che sta nel cerchio: chi ha solo {{x}}, ${{a}}$, e chi ha tutti e due, ${{entrambi}}$.\n\n${{a}} + {{entrambi}} = {{valore}}$",
+  "solo": "In una classe di ${{n}}$ bambini, il diagramma mostra chi ha {{x}} e chi ha {{y}}. Quanti bambini hanno **uno solo** dei due?",
+  "solo.sol": "Chi li ha tutti e due, nella parte comune, non va contato. Restano le due parti ai lati.\n\n${{a}} + {{b}} = {{valore}}$",
+  "nessuno": "In una classe di ${{n}}$ bambini, il diagramma mostra chi ha {{x}} e chi ha {{y}}. Quanti bambini non hanno **nessuno** dei due?",
+  "nessuno.sol": "Dentro i cerchi ci sono ${{a}} + {{entrambi}} + {{b}} = {{p}}$ bambini. Gli altri stanno fuori.\n\n${{n}} - {{p}} = {{valore}}$",
+  "parole": "In una classe di ${{n}}$ bambini, ${{tuttiA}}$ hanno {{x}} e ${{tuttiB}}$ hanno {{y}}. Di questi, ${{entrambi}}$ hanno **tutti e due**. Quanti bambini non hanno nessuno dei due?",
+  "parole.sol": "Se sommi ${{tuttiA}} + {{tuttiB}} = {{s}}$, conti due volte chi ha tutti e due. Toglilo una volta: ${{s}} - {{entrambi}} = {{p}}$.\n\nQuesti sono i bambini dentro i cerchi. Gli altri stanno fuori.\n\n${{n}} - {{p}} = {{valore}}$"
+}

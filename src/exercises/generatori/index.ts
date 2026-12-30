@@ -46,6 +46,60 @@ import { GENERATORI_C09 } from './C09';
 import { GENERATORI_C10 } from './C10';
 import { GENERATORI_C11 } from './C11';
 import { GENERATORI_C12 } from './C12';
+import { GENERATORI_D01 } from './D01';
+import { GENERATORI_D02 } from './D02';
+import { GENERATORI_D03 } from './D03';
+import { GENERATORI_D04 } from './D04';
+import { GENERATORI_D05 } from './D05';
+import { GENERATORI_D06 } from './D06';
+import { GENERATORI_D07 } from './D07';
+import { GENERATORI_D08 } from './D08';
+import { GENERATORI_D09 } from './D09';
+import { GENERATORI_D10 } from './D10';
+import { GENERATORI_D11 } from './D11';
+import { GENERATORI_D12 } from './D12';
+import { GENERATORI_D13 } from './D13';
+import { GENERATORI_D14 } from './D14';
+import { GENERATORI_D15 } from './D15';
+import { GENERATORI_D16 } from './D16';
+import { GENERATORI_D17 } from './D17';
+import { GENERATORI_D18 } from './D18';
+import { GENERATORI_D19 } from './D19';
+import { GENERATORI_D20 } from './D20';
+import { GENERATORI_D21 } from './D21';
+import { GENERATORI_D22 } from './D22';
+import { GENERATORI_D23 } from './D23';
+import { GENERATORI_D24 } from './D24';
+import { GENERATORI_D25 } from './D25';
+import { GENERATORI_D26 } from './D26';
+import { GENERATORI_D27 } from './D27';
+import { GENERATORI_D28 } from './D28';
+import { GENERATORI_D29 } from './D29';
+import { GENERATORI_D30 } from './D30';
+import { GENERATORI_D31 } from './D31';
+import { GENERATORI_D32 } from './D32';
+import { GENERATORI_D33 } from './D33';
+import { GENERATORI_F01 } from './F01';
+import { GENERATORI_F02 } from './F02';
+import { GENERATORI_F03 } from './F03';
+import { GENERATORI_F04 } from './F04';
+import { GENERATORI_F05 } from './F05';
+import { GENERATORI_F06 } from './F06';
+import { GENERATORI_F07 } from './F07';
+import { GENERATORI_F08 } from './F08';
+import { GENERATORI_F09 } from './F09';
+import { GENERATORI_F10 } from './F10';
+import { GENERATORI_F11 } from './F11';
+import { GENERATORI_F12 } from './F12';
+import { GENERATORI_F13 } from './F13';
+import { GENERATORI_F14 } from './F14';
+import { GENERATORI_F15 } from './F15';
+import { GENERATORI_F16 } from './F16';
+import { GENERATORI_F17 } from './F17';
+import { GENERATORI_F18 } from './F18';
+import { GENERATORI_F19 } from './F19';
+import { GENERATORI_F20 } from './F20';
+import { GENERATORI_F21 } from './F21';
 import { GENERATORI_G01 } from './G01';
 import { GENERATORI_G02 } from './G02';
 import { GENERATORI_G03 } from './G03';
@@ -203,4 +257,58 @@ export const GENERATORI: readonly Generatore[] = [
   ...GENERATORI_G35,
   ...GENERATORI_G36,
   ...GENERATORI_G37,
+  ...GENERATORI_D01,
+  ...GENERATORI_D02,
+  ...GENERATORI_D03,
+  ...GENERATORI_D04,
+  ...GENERATORI_D05,
+  ...GENERATORI_D06,
+  ...GENERATORI_D07,
+  ...GENERATORI_D08,
+  ...GENERATORI_D09,
+  ...GENERATORI_D10,
+  ...GENERATORI_D11,
+  ...GENERATORI_D12,
+  ...GENERATORI_D13,
+  ...GENERATORI_D14,
+  ...GENERATORI_D15,
+  ...GENERATORI_D16,
+  ...GENERATORI_D17,
+  ...GENERATORI_D18,
+  ...GENERATORI_D19,
+  ...GENERATORI_D20,
+  ...GENERATORI_D21,
+  ...GENERATORI_D22,
+  ...GENERATORI_D23,
+  ...GENERATORI_D24,
+  ...GENERATORI_D25,
+  ...GENERATORI_D26,
+  ...GENERATORI_D27,
+  ...GENERATORI_D28,
+  ...GENERATORI_D29,
+  ...GENERATORI_D30,
+  ...GENERATORI_D31,
+  ...GENERATORI_D32,
+  ...GENERATORI_D33,
+  ...GENERATORI_F01,
+  ...GENERATORI_F02,
+  ...GENERATORI_F03,
+  ...GENERATORI_F04,
+  ...GENERATORI_F05,
+  ...GENERATORI_F06,
+  ...GENERATORI_F07,
+  ...GENERATORI_F08,
+  ...GENERATORI_F09,
+  ...GENERATORI_F10,
+  ...GENERATORI_F11,
+  ...GENERATORI_F12,
+  ...GENERATORI_F13,
+  ...GENERATORI_F14,
+  ...GENERATORI_F15,
+  ...GENERATORI_F16,
+  ...GENERATORI_F17,
+  ...GENERATORI_F18,
+  ...GENERATORI_F19,
+  ...GENERATORI_F20,
+  ...GENERATORI_F21,
 ];

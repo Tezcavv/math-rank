@@ -1,0 +1,57 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figuraLarga } from '../../../src/exercises/figure';
+import { torta } from '../../../src/exercises/grafici';
+
+## L’idea
+
+Un **grafico a torta** mostra come si divide un intero. Tutta la torta è il $100\%$. Ogni fetta è una parte.
+
+<Disegno figura={figuraLarga('Grafico a torta. Calcio 50%, nuoto 30%, judo 20%.', torta([50, 30, 20], ['calcio 50%', 'nuoto 30%', 'judo 20%']))} />
+
+Le percentuali delle fette fanno sempre $100$.
+
+$$
+50 + 30 + 20 = 100
+$$
+
+## Esempi svolti
+
+### La fetta che manca
+
+Se due fette valgono $45\%$ e $35\%$, insieme fanno $45 + 35 = 80$.
+
+$$
+100 - 80 = 20
+$$
+
+La terza vale il $20\%$.
+
+### Quante persone
+
+Hanno risposto $200$ persone e il nuoto è il $30\%$.
+
+$$
+200 \cdot 30 : 100 = 60
+$$
+
+### Una fetta come frazione
+
+Il $20\%$ vuol dire $20$ su $100$.
+
+$$
+\frac{20}{100} = \frac{1}{5}
+$$
+
+### Dalla fetta al totale
+
+Il $20\%$ corrisponde a $14$ persone. Il $20\%$ è un quinto, quindi il totale è cinque volte tanto.
+
+$$
+14 \cdot 5 = 70
+$$
+
+## Errori tipici
+
+- **Leggere la percentuale come numero di persone.** Il $30\%$ sono $30$ persone solo se in tutto sono $100$.
+- **Confrontare fette di torte diverse.** Il $50\%$ di $20$ persone è meno del $30\%$ di $200$.
+- **Calcolare la percentuale della parte.** Se conosci la parte e cerchi il tutto, il risultato deve essere **più grande**.

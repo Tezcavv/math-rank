@@ -1,0 +1,47 @@
+## L’idea
+
+Nei problemi di questo livello si combinano tre strumenti: **contare** i casi, calcolare **probabilità** e usare **medie**. Un buon ordine è questo.
+
+- Decidi che cosa stai contando e se l’**ordine** conta. Usa lo stesso criterio sopra e sotto la frazione.
+- Chiediti se le scelte si possono **ripetere**.
+- Se compare «almeno» o «non», prova a passare dal **contrario**.
+- Solo alla fine moltiplica per il premio o per il numero di prove.
+
+## Esempi svolti
+
+### Posti vicini
+
+Cinque persone si siedono a caso in fila. Qual è la probabilità che Anna e Luca abbiano posti vicini? Contano solo i loro due posti: $5 \cdot 4 = 20$ casi. Le coppie di posti vicini sono $4$, e in ognuna i due si possono scambiare: $2 \cdot 4 = 8$.
+
+$$
+\frac{8}{20} = \frac{2}{5}
+$$
+
+### Tutti diversi
+
+Si genera a caso un codice di $3$ caratteri, scelti tra $5$ simboli. I codici sono $5^3 = 125$. Con caratteri tutti diversi sono $5 \cdot 4 \cdot 3 = 60$.
+
+$$
+\frac{60}{125} = \frac{12}{25}
+$$
+
+### Il premio equo
+
+Un sacchetto ha $3$ rosse e $3$ blu. Ne prendi due insieme e vinci se sono entrambe rosse.
+
+$$
+\frac{3}{6} \cdot \frac{2}{5} = \frac{1}{5}
+$$
+
+Se paghi $2$ euro, il premio equo è quello che, moltiplicato per $\frac{1}{5}$, fa $2$.
+
+$$
+2 : \frac{1}{5} = 10
+$$
+
+## Errori tipici
+
+- **Contare l’ordine sopra e non sotto.** I casi favorevoli e quelli possibili vanno contati allo stesso modo.
+- **Usare il reinserimento quando non c’è.** «Insieme» vuol dire senza rimettere dentro.
+- **Moltiplicare per la probabilità invece di dividere** quando si cerca il premio equo.
+- **Dimenticare il dato mancante** prima di calcolare la varianza.

@@ -1,0 +1,55 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figura, piano, puntoCon } from '../../../src/exercises/figure';
+
+## L’idea
+
+Un grafico racconta tutta la funzione in un colpo d’occhio. Le domande più comuni sono quattro.
+
+- **Zeri**: dove la funzione vale $0$? Dove il grafico tocca l’asse orizzontale.
+- **Segno**: dove è positiva? Dove il grafico sta **sopra** l’asse orizzontale. Sotto è negativa.
+- **Crescita**: dove cresce? Dove il grafico **sale**, andando da sinistra a destra.
+- **Massimo e minimo**: qual è il punto più alto? E il più basso?
+
+Le risposte sulle prime tre domande sono sempre valori di $x$: si leggono in **orizzontale**.
+
+## Esempi svolti
+
+### Leggere un grafico
+
+<Disegno figura={figura('Grafico formato da tratti dritti tra i punti (−5 ; −2), (−1 ; 2), (3 ; −2), (6 ; 1).', piano(-6, 6), { tipo: 'linea', punti: [[-5, -2], [-1, 2], [3, -2], [6, 1]] }, puntoCon('', [-3, 0]), puntoCon('', [1, 0]), puntoCon('', [5, 0]))} />
+
+- **Zeri**: $-3$, $1$ e $5$.
+- **Crescita**: sale da $-5$ a $-1$, scende da $-1$ a $3$, poi sale di nuovo da $3$ a $6$.
+- **Massimo**: il punto $(-1 \,;\, 2)$.
+
+Controlla che la funzione scenda di $1$ a ogni passo tra $-1$ e $3$: le altezze sono $2$ e $-2$, i passi sono $3 - (-1) = 4$.
+
+$$
+(-2 - 2) : 4 = -1
+$$
+
+### Il segno
+
+Tra $-3$ e $1$ il grafico sta sopra l’asse: la funzione è positiva.
+
+$$
+-3 < x < 1
+$$
+
+Gli estremi sono esclusi, perché lì la funzione vale $0$, che non è positivo. È positiva anche dopo $5$, fino alla fine del grafico.
+
+### Un’altezza diversa da zero
+
+Dove la funzione vale **almeno** $1$, nel tratto a sinistra? Immagina una retta orizzontale all’altezza $1$. Il grafico la incontra un passo prima e un passo dopo il massimo: $-1 - 1 = -2$ e $-1 + 1 = 0$.
+
+$$
+-2 \le x \le 0
+$$
+
+Gli estremi sono compresi, perché «almeno $1$» accetta anche $1$. Controllo salendo dallo zero $-3$: dopo un passo $-3 + 1 = -2$ l’altezza è $0 + 1 = 1$.
+
+## Errori tipici
+
+- **Confondere positiva e crescente.** Una funzione può essere positiva mentre scende: tra $-1$ e $1$ è proprio così.
+- **Rispondere con le altezze.** «Dove cresce» chiede un intervallo di $x$.
+- **Dimenticare gli estremi.** Con «maggiore» sono esclusi, con «maggiore o uguale» sono compresi.

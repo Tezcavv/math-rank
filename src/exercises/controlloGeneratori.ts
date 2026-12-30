@@ -1,6 +1,7 @@
 import katex from 'katex';
 import { describe, expect, test } from 'vitest';
 import argomenti from '../../content/topics.json';
+import { divisioneMinimaDi, type Materia } from '../domain/progressi';
 import { divisioneDaElo, indiceDivisione, inizioDivisione, rankDi } from '../domain/rank';
 import { ingressoDi } from '../features/argomenti';
 import { daA } from './aiuti';
@@ -29,7 +30,11 @@ const TEMPO_MASSIMO = 30_000;
 export function provaLivelli(id: string): void {
   test('esercizi per le divisioni in cui l’argomento può uscire', () => {
     const suoi = GENERATORI.filter(({ argomento }) => argomento === id);
-    const ingresso = ingressoDi(argomenti.find((argomento) => argomento.id === id)!);
+    const argomento = argomenti.find((candidato) => candidato.id === id)!;
+    const ingresso = ingressoDi(argomento);
+    // Dove inizia una materia non ci sono argomenti precedenti: servono anche esercizi un po' più facili.
+    const inizio = divisioneMinimaDi(argomento.materia as Materia);
+    const minima = ingresso === inizio && rankDi(ingresso) !== 'bronze' ? ingresso - 1 : ingresso;
     const ultima = indiceDivisione(rankDi(ingresso), 'I');
     const perSerie = suoi.filter(({ adattoAllaSerie }) => adattoAllaSerie);
     const coperte = [...new Set(perSerie.map(({ elo }) => divisioneDaElo(elo)))].sort((a, b) => a - b);
@@ -37,9 +42,9 @@ export function provaLivelli(id: string): void {
       // In Bronze ogni divisione è una classe: l'argomento vive nella sua, con qualche esercizio più difficile.
       expect(perSerie.filter(({ elo }) => divisioneDaElo(elo) === ingresso).length).toBeGreaterThanOrEqual(3);
       expect(Math.max(...coperte)).toBeLessThanOrEqual(Math.min(ingresso + 1, ultima));
-    } else expect(coperte).toEqual(daA(ingresso, ultima));
+    } else expect(coperte).toEqual(daA(minima, ultima));
     if (ingresso === ultima) expect(perSerie.length).toBeGreaterThanOrEqual(3);
-    for (const { elo } of suoi) expect([ingresso, elo >= inizioDivisione(ingresso)]).toEqual([ingresso, true]);
+    for (const { elo } of suoi) expect([ingresso, elo >= inizioDivisione(minima)]).toEqual([ingresso, true]);
   });
 }
 

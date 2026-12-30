@@ -1,0 +1,49 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figuraLarga } from '../../../src/exercises/figure';
+import { barre, simboli } from '../../../src/exercises/grafici';
+
+## L’idea
+
+Quando i numeri sono grandi non si possono disegnare tutti. Si usa una **scala**: ogni simbolo, o ogni linea, vale più di $1$.
+
+<Disegno figura={figuraLarga('Grafico con i dischetti, ognuno vale 10. Lunedì 4 dischetti, martedì 6 dischetti e mezzo, mercoledì 3 dischetti.', simboli(['lun', 'mar', 'mer'], [4, 6.5, 3]))} />
+
+Qui ogni dischetto vale $10$. Lunedì sono $4 \cdot 10 = 40$. Martedì ci sono $6$ dischetti e mezzo. I sei interi valgono $60$, il mezzo vale $10 : 2 = 5$.
+
+$$
+60 + 5 = 65
+$$
+
+## Esempi svolti
+
+### Quanti dischetti servono
+
+Per rappresentare $70$ con dischetti da $10$:
+
+$$
+70 : 10 = 7
+$$
+
+### Una barra tra due linee
+
+<Disegno figura={figuraLarga('Grafico a barre con una linea ogni 20. Mele 60, pere 30, kiwi 80.', barre(['mele', 'pere', 'kiwi'], [60, 30, 80], 20))} />
+
+La barra delle pere finisce a metà tra $20$ e $40$. Da una linea all’altra ci sono $20$, quindi metà è $10$.
+
+$$
+20 + 10 = 30
+$$
+
+### Una barra che manca
+
+Se in tutto i frutti sono $230$ e le arance non sono disegnate, prima somma le barre che vedi: $60 + 30 + 80 = 170$.
+
+$$
+230 - 170 = 60
+$$
+
+## Errori tipici
+
+- **Dare a ogni simbolo il valore $1$.** Leggi prima la legenda.
+- **Contare il mezzo simbolo come mezzo.** Vale la metà di quello intero: se l’intero vale $10$, il mezzo vale $5$.
+- **Prendere la linea più vicina.** Se la barra finisce tra due linee, il numero sta tra i due.

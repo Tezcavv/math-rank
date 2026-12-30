@@ -1,0 +1,13 @@
+{
+  "tasso": "Una città aveva ${{y1}}$ abitanti nel ${{a}}$ e ${{y2}}$ nel ${{b}}$. Qual è il **tasso di variazione medio**, in abitanti all’anno? Se diminuiscono, usa il segno meno.",
+  "tasso.sol": "Il tasso di variazione medio è la variazione di $y$ divisa per la variazione di $x$.\n\nAbitanti: ${{y2}} - {{y1}} = {{dy}}$. Anni: ${{b}} - {{a}} = {{passo}}$.\n\n${{dy}} : {{passo}} = {{valore}}$",
+  "scala": "Un termometro artigianale ha una scala lineare: segna ${{q}}$ quando l’acqua è a $0$ gradi e ${{fine}}$ quando è a $100$ gradi. Che cosa segna quando l’acqua è a ${{x}}$ gradi?",
+  "scala.sol": "In $100$ gradi la scala cambia di ${{fine}} - {{q}} = {{tutto}}$, quindi di ${{tutto}} : 100 = {{m}}$ per ogni grado. La funzione è lineare: parte da ${{q}}$ e cresce sempre allo stesso ritmo.\n\n${{q}} + {{m}} \\cdot {{x}} = {{q}} + {{p}} = {{valore}}$",
+  "partenza": "La carica di un magazzino di energia cala in modo lineare. Dopo ${{x1}}$ ore è di ${{y1}}$ kWh, dopo ${{x2}}$ ore è di ${{y2}}$ kWh. Quant’era **all’inizio**, in kWh?",
+  "quota": "Una mongolfiera scende in modo lineare. Dopo ${{x1}}$ minuti è a ${{y1}}$ metri, dopo ${{x2}}$ minuti a ${{y2}}$ metri. A che altezza era **all’inizio**, in metri?",
+  "partenza.sol": "Il tasso di variazione è costante. In ${{x2}} - {{x1}} = {{dx}}$ unità di tempo cambia di ${{y2}} - {{y1}} = {{dy}}$, cioè di ${{dy}} : {{dx}} = {{m}}$ per ognuna.\n\nPer tornare all’inizio si tolgono ${{x1}}$ variazioni. Togliere un numero negativo fa aumentare.\n\n${{y1}} - {{mPar}} \\cdot {{x1}} = {{valore}}$",
+  "curva": "Calcola il **tasso di variazione medio** della funzione $f(x) = {{f}}$ tra $x = {{x1}}$ e $x = {{x2}}$.",
+  "curva.sol": "Calcola i due valori della funzione: per ${{x1}}$ vale ${{y1}}$, per ${{x2}}$ vale ${{y2}}$.\n\nVariazione di $y$: ${{dy}}$. Variazione di $x$: ${{dx}}$.\n\nQuesta funzione non è lineare: tra altri due punti il tasso sarebbe diverso.\n\n${{conto}}$",
+  "raggiunge": "Una funzione **lineare** vale ${{y1}}$ per $x$ uguale a ${{x1}}$ e ${{y2}}$ per $x$ uguale a ${{x2}}$. Per quale $x$ vale ${{k}}$?",
+  "raggiunge.sol": "Tasso di variazione: ${{y2}} - {{y1}} = {{dy}}$ in ${{x2}} - {{x1}} = {{dx}}$ passi, cioè ${{dy}} : {{dx}} = {{m}}$ a ogni passo.\n\nDa ${{y2}}$ a ${{k}}$ la variazione è ${{k}} - {{y2}} = {{d}}$: servono ${{d}} : {{mPar}} = {{passi}}$ passi.\n\n$x = {{x2}} + {{passi}} = {{valore}}$"
+}

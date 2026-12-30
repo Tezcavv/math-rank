@@ -82,7 +82,12 @@ export function apriDomanda(progressi: ProgressiMateria, contesto: Contesto): Pr
 }
 
 /** Registra la risposta alla domanda aperta e applica le regole del test, della serie o della classificata. */
-export function rispondi(progressi: ProgressiMateria, esito: Esito, adesso: number): ProgressiMateria {
+export function rispondi(
+  progressi: ProgressiMateria,
+  esito: Esito,
+  adesso: number,
+  divisioneMinima: number = GIOCO.divisioneMinima,
+): ProgressiMateria {
   if (!progressi.domanda) throw new Error('Nessuna domanda aperta');
   const { id, argomento, elo } = esercizioDaId(progressi.domanda.esercizio);
   const modo = modoAttuale(progressi);
@@ -103,10 +108,10 @@ export function rispondi(progressi: ProgressiMateria, esito: Esito, adesso: numb
   const corretta = esito === 'corretta';
 
   if (!progressi.stato) {
-    const test = rispondiAlTest(progressi.test ?? nuovoTest(), corretta);
+    const test = rispondiAlTest(progressi.test ?? nuovoTest(), corretta, divisioneMinima);
     return testFinito(test) ? { ...nuovi, test: null, stato: statoDaTest(test) } : { ...nuovi, test };
   }
-  if (modo === 'classificata') return { ...nuovi, stato: applicaRisposta(progressi.stato, elo, esito) };
+  if (modo === 'classificata') return { ...nuovi, stato: applicaRisposta(progressi.stato, elo, esito, divisioneMinima) };
 
   const stato = registraEsitoSerie(progressi.stato, corretta);
   const completa = stato.serie!.esiti.length === GIOCO.serie.domande;

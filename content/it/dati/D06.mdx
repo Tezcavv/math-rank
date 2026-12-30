@@ -1,0 +1,49 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figuraLarga } from '../../../src/exercises/figure';
+import { insiemi } from '../../../src/exercises/grafici';
+
+## L’idea
+
+Un bambino può avere un cane, un gatto, tutti e due o nessuno dei due. Per non fare confusione si usano due cerchi che si incrociano.
+
+<Disegno figura={figuraLarga('Due insiemi che si incrociano. Solo cane: 7. Tutti e due: 3. Solo gatto: 5. Nessuno dei due: 4.', insiemi(['cane', 'gatto'], ['7', '3', '5', '4']))} />
+
+- Nella parte in comune c’è chi ha un cane **e** un gatto: $3$.
+- Ai lati c’è chi ha solo uno dei due: $7$ e $5$.
+- Fuori dai cerchi c’è chi **non** ha nessuno dei due: $4$.
+
+## Esempi svolti
+
+### Tutto un cerchio
+
+Quanti hanno un cane? Vanno contati anche quelli che hanno pure un gatto.
+
+$$
+7 + 3 = 10
+$$
+
+Chi ha un gatto: $5 + 3 = 8$.
+
+### Un cane oppure un gatto
+
+Sono tutti quelli dentro i cerchi.
+
+$$
+7 + 3 + 5 = 15
+$$
+
+### Senza il disegno
+
+In una classe di $19$ bambini, $10$ hanno un cane, $8$ un gatto, $3$ tutti e due. Quanti non hanno nessuno dei due?
+
+Se sommi $10 + 8 = 18$, i $3$ che hanno entrambi gli animali sono contati due volte. Toglili una volta: $18 - 3 = 15$. Fuori restano:
+
+$$
+19 - 15 = 4
+$$
+
+## Errori tipici
+
+- **Leggere $7$ come «chi ha un cane».** Il $7$ è chi ha **solo** un cane.
+- **Contare due volte la parte in comune.** Succede quando si sommano i due cerchi interi.
+- **Dimenticare chi sta fuori.** Anche chi non ha nessuno dei due fa parte della classe.

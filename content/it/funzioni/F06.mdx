@@ -1,0 +1,45 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figuraLarga } from '../../../src/exercises/figure';
+import { assi } from '../../../src/exercises/grafici';
+
+## L’idea
+
+Due grandezze sono **inversamente proporzionali** se, quando una raddoppia, l’altra si dimezza. A restare uguale è il loro **prodotto**.
+
+Un rettangolo ha area $24$. Le basi e le altezze possibili sono tante: $2$ e $12$, $3$ e $8$, $4$ e $6$.
+
+$$
+3 \cdot 8 = 24
+$$
+
+<Disegno figura={figuraLarga('Curva che scende sempre più piano. Passa per (2 ; 12), (3 ; 8), (4 ; 6), (6 ; 4), (12 ; 2).', assi({ nome: 'base', massimo: 12, passo: 2 }, { nome: 'altezza', massimo: 12, passo: 2 }, { spezzate: [[[2, 12], [2.25, 10.667], [2.5, 9.6], [3, 8], [3.5, 6.857], [4, 6], [5, 4.8], [6, 4], [7, 3.429], [8, 3], [10, 2.4], [12, 2]]], punti: [[2, 12], [3, 8], [4, 6], [6, 4], [12, 2]] }))} />
+
+Il grafico è una **curva**: scende in fretta all’inizio, poi sempre più piano. Non tocca mai gli assi.
+
+## Esempi svolti
+
+### Trovare un valore
+
+$6$ operai finiscono un lavoro in $10$ giorni. E $4$ operai, allo stesso ritmo? Il lavoro vale $6 \cdot 10 = 60$ giornate.
+
+$$
+60 : 4 = 15
+$$
+
+### Una percentuale che sorprende
+
+La velocità aumenta del $25\%$: si moltiplica per $1{,}25$. Il tempo si divide per $1{,}25$. Un viaggio di $100$ minuti ne dura $100 : 1{,}25 = 80$. Il tempo diminuisce del $20\%$, non del $25\%$.
+
+### Arrivano altre persone
+
+$4$ persone finirebbero in $9$ giorni. Dopo $3$ giorni ne arrivano altre $2$. Restano $4 \cdot 6 = 24$ giornate, da dividere tra $4 + 2 = 6$ persone.
+
+$$
+24 : 6 = 4
+$$
+
+## Errori tipici
+
+- **Usare la proporzionalità diretta per abitudine.** Chiediti: se una aumenta, l’altra aumenta o diminuisce?
+- **Credere che «una cresce e l’altra cala» basti.** Deve restare uguale il **prodotto**.
+- **Ripartire da capo** quando cambiano le persone a metà lavoro: una parte è già stata fatta.

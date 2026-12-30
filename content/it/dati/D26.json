@@ -1,0 +1,18 @@
+{
+  "lucchetto": "Un lucchetto ha ${{k}}$ rotelle e ogni rotella ha ${{n}}$ simboli. I simboli si possono ripetere. Quante combinazioni ci sono?",
+  "quiz": "Un quiz ha ${{k}}$ domande e ogni domanda ha ${{n}}$ risposte tra cui scegliere. In quanti modi diversi si può compilare tutto il quiz?",
+  "ripetizione.sol": "Le scelte sono ${{k}}$, una dopo l’altra, e ognuna ha ${{n}}$ possibilità che non dipendono dalle precedenti.\n\n${{prodotto}} = {{n}}^{{{k}}} = {{valore}}$",
+  "cifreDue": "Quanti numeri di **due** cifre diverse tra loro si possono scrivere usando le cifre ${{cifre}}$? Un numero non può cominciare con $0$.",
+  "cifreTre": "Quanti numeri di **tre** cifre diverse tra loro si possono scrivere usando le cifre ${{cifre}}$? Un numero non può cominciare con $0$.",
+  "cifreDue.sol": "Le cifre sono ${{tutte}}$. Comincia dalla scelta con più vincoli: la prima cifra non può essere $0$, quindi ha ${{m}}$ possibilità.\n\nPer la seconda lo $0$ torna utile, ma non si può ripetere la prima: ancora ${{m}}$.\n\n${{prodotto}} = {{valore}}$",
+  "cifreTre.sol": "Le cifre sono ${{tutte}}$. Comincia dalla scelta con più vincoli: la prima cifra non può essere $0$, quindi ha ${{m}}$ possibilità.\n\nPer la seconda lo $0$ torna utile, ma non si può ripetere la prima: ancora ${{m}}$. Per la terza ne restano ${{meno}}$.\n\n${{prodotto}} = {{valore}}$",
+  "pari": "Quanti numeri **pari** di tre cifre diverse tra loro si possono scrivere usando le cifre ${{cifre}}$?",
+  "pari.sol": "Un numero è pari se finisce con una cifra pari: comincia da lì. Le cifre pari sono ${{pari}}$, quindi ${{p}}$ scelte per l’ultimo posto.\n\nPer gli altri due posti restano ${{meno}}$ cifre, poi ${{menoDue}}$.\n\n${{p}} \\cdot {{meno}} \\cdot {{menoDue}} = {{valore}}$",
+  "almenoUna": "Un codice ha ${{k}}$ caratteri, scelti tra ${{n}}$ simboli che si possono ripetere. Uno solo di questi simboli è una stella. Quanti codici contengono **almeno una** stella?",
+  "almeno": "Un codice ha ${{k}}$ caratteri, scelti tra ${{n}}$ simboli che si possono ripetere. Di questi simboli, ${{proibite}}$ sono lettere e gli altri numeri. Quanti codici contengono **almeno una** lettera?",
+  "almeno.sol": "Conviene contare il contrario. Tutti i codici sono ${{n}}^{{{k}}} = {{tutti}}$.\n\nQuelli che non ne contengono nessuna usano solo gli altri ${{altre}}$ simboli: ${{altre}}^{{{k}}} = {{senza}}$.\n\n${{tutti}} - {{senza}} = {{valore}}$",
+  "bandiera": "Una bandiera ha ${{strisce}}$ strisce in fila. Hai ${{c}}$ colori e due strisce **vicine** non possono avere lo stesso colore. Quante bandiere diverse puoi fare?",
+  "bandiera.sol": "La prima striscia ha ${{c}}$ possibilità. Ogni striscia dopo può avere tutti i colori tranne quello della striscia precedente: ${{meno}}$.\n\n${{prodotto}} = {{valore}}$",
+  "bandieraDiverse": "Una bandiera ha ${{strisce}}$ strisce in fila. Hai ${{c}}$ colori. Due strisce **vicine** non possono avere lo stesso colore e neppure la prima e la terza. Quante bandiere diverse puoi fare?",
+  "bandieraDiverse.sol": "La prima striscia ha ${{c}}$ possibilità, la seconda ${{meno}}$. La terza deve essere diversa da tutte e due: ${{menoDue}}$. Le eventuali strisce dopo devono essere diverse solo dalla precedente: ${{meno}}$ possibilità.\n\n${{prodotto}} = {{valore}}$"
+}

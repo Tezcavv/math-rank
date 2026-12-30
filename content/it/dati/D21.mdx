@@ -1,0 +1,54 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figuraLarga } from '../../../src/exercises/figure';
+import { albero } from '../../../src/exercises/grafici';
+
+## L’idea
+
+Quando le prove sono due, i casi sono le **coppie** di risultati. Per non perderne nessuno si usa una tabella oppure un **albero**.
+
+Un sacchetto ha $3$ palline rosse e $2$ blu. Ne prendi una, la rimetti dentro e ne prendi un’altra.
+
+<Disegno figura={figuraLarga('Diagramma ad albero di due estrazioni. A ogni estrazione: rossa con probabilità 3/5, blu con probabilità 2/5.', albero([{ nome: 'rossa', testo: '3/5', rami: [{ nome: 'rossa', testo: '3/5' }, { nome: 'blu', testo: '2/5' }] }, { nome: 'blu', testo: '2/5', rami: [{ nome: 'rossa', testo: '3/5' }, { nome: 'blu', testo: '2/5' }] }]))} />
+
+- **Lungo** un percorso le probabilità si **moltiplicano**.
+- Tra percorsi **diversi** si **sommano**.
+
+## Esempi svolti
+
+### Due rosse
+
+È un solo percorso.
+
+$$
+\frac{3}{5} \cdot \frac{3}{5} = \frac{9}{25}
+$$
+
+### Una rossa e una blu
+
+I percorsi sono due: rossa e poi blu, blu e poi rossa. Ognuno vale $\frac{3}{5} \cdot \frac{2}{5} = \frac{6}{25}$.
+
+$$
+\frac{6}{25} + \frac{6}{25} = \frac{12}{25}
+$$
+
+### Almeno una rossa
+
+Conviene partire dal contrario, due blu: $\frac{2}{5} \cdot \frac{2}{5} = \frac{4}{25}$.
+
+$$
+1 - \frac{4}{25} = \frac{21}{25}
+$$
+
+### La somma di due dadi
+
+Con due dadi le coppie sono $6 \cdot 6 = 36$. La somma $4$ si ottiene con $1$ e $3$, $2$ e $2$, $3$ e $1$: sono $3$ coppie.
+
+$$
+\frac{3}{36} = \frac{1}{12}
+$$
+
+## Errori tipici
+
+- **Dimenticare che l’ordine conta.** $1$ e $3$ è una coppia diversa da $3$ e $1$.
+- **Pensare che tutte le somme siano ugualmente probabili.** Il $7$ esce in $6$ modi, il $2$ in uno solo.
+- **Sommare lungo il percorso.** Due cose che devono succedere **entrambe** sono meno probabili di una sola: si moltiplica.

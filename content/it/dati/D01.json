@@ -1,0 +1,11 @@
+{
+  "non": "In un astuccio ci sono ${{a}}$ matite rosse, ${{b}}$ blu e ${{c}}$ verdi. Quante matite **non** sono rosse?",
+  "non.sol": "Non sono rosse quelle blu e quelle verdi.\n\n${{b}} + {{c}} = {{valore}}$",
+  "restoFrutta": "In un cesto ci sono ${{n}}$ frutti: ${{a}}$ mele, ${{b}}$ pere e il resto arance. Quante sono le **arance**?",
+  "restoCarte": "In un mazzo ci sono ${{n}}$ carte: ${{a}}$ gialle, ${{b}}$ rosse e il resto blu. Quante sono le carte **blu**?",
+  "resto.sol": "Metti insieme i due gruppi che conosci: ${{a}} + {{b}} = {{p}}$.\n\nIl resto è quello che manca per arrivare al totale.\n\n${{n}} - {{p}} = {{valore}}$",
+  "criteri": "In una scatola ci sono ${{a}}$ bottoni rotondi e ${{b}}$ quadrati. In tutto, ${{c}}$ bottoni hanno due buchi. Tutti gli altri ne hanno quattro. Quanti bottoni hanno **quattro** buchi?",
+  "criteri.sol": "La forma qui non conta: servono tutti i bottoni, ${{a}} + {{b}} = {{n}}$.\n\nTogli quelli con due buchi.\n\n${{n}} - {{c}} = {{valore}}$",
+  "confronta": "In un parcheggio ci sono ${{a}}$ auto rosse, ${{b}}$ bianche e ${{c}}$ nere. Quante auto rosse mancano per averne tante quante le bianche e le nere **insieme**?",
+  "confronta.sol": "Le bianche e le nere insieme sono ${{b}} + {{c}} = {{p}}$.\n\nOra confronta con le rosse.\n\n${{p}} - {{a}} = {{valore}}$"
+}

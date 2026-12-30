@@ -1,0 +1,49 @@
+## L’idea
+
+Tre numeri riassumono un gruppo di dati.
+
+- **Media**: la somma divisa per quanti sono i dati.
+- **Mediana**: il dato che sta al centro, dopo averli messi in ordine.
+- **Moda**: il dato più frequente.
+
+Cinque persone aspettano $3$, $4$, $4$, $6$ e $33$ minuti. La moda è $4$ e la mediana è $4$. La media è:
+
+$$
+(3 + 4 + 4 + 6 + 33) : 5 = 10
+$$
+
+Quasi tutti hanno aspettato meno di $10$ minuti. Un solo dato molto grande ha spostato la media, ma non la mediana.
+
+## Esempi svolti
+
+### Mediana con un numero pari di dati
+
+I dati sono $9$, $2$, $7$, $4$. In ordine: $2$, $4$, $7$, $9$. Al centro ce ne sono due.
+
+$$
+(4 + 7) : 2 = 5{,}5
+$$
+
+### Un dato da trovare
+
+{/* verifica: 12 */}
+
+I dati $3$, $8$, $x$, $15$ sono in ordine e la mediana è $10$. I due al centro sono $8$ e $x$. La loro somma è il doppio della mediana, $2 \cdot 10 = 20$.
+
+$$
+x = 20 - 8 = 12
+$$
+
+### Togliere un dato
+
+La media di $5$ numeri è $8$. Senza il più grande diventa $6$. Con tutti la somma è $5 \cdot 8 = 40$, senza il più grande è $4 \cdot 6 = 24$.
+
+$$
+40 - 24 = 16
+$$
+
+## Errori tipici
+
+- **Cercare la mediana senza mettere in ordine.** Il dato al centro dell’elenco disordinato non significa nulla.
+- **Lavorare sulle medie invece che sulle somme.** Quando si aggiungono o tolgono dati, torna alla somma.
+- **Credere che la media sia sempre il valore «tipico».** Con un dato fuori misura la mediana descrive meglio il gruppo.

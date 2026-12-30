@@ -1,0 +1,51 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figuraLarga } from '../../../src/exercises/figure';
+import { assi } from '../../../src/exercises/grafici';
+
+## L’idea
+
+Un grafico può raccontare una storia. Qui in orizzontale c’è il tempo e in verticale la distanza **da casa**.
+
+<Disegno figura={figuraLarga('Grafico della distanza da casa. Sale fino a 12 km in 2 ore, resta a 12 km fino a 3 ore, torna a 0 a 6 ore.', assi({ nome: 'ore', massimo: 7, passo: 1 }, { nome: 'km', massimo: 14, passo: 2 }, { spezzate: [[[0, 0], [2, 12], [3, 12], [6, 0]]] }))} />
+
+- Se la linea **sale**, ci si allontana.
+- Se è **orizzontale**, si è fermi: il tempo passa, la distanza no.
+- Se **scende**, si torna verso casa.
+- Più la linea è **ripida**, più si va veloci.
+
+Il grafico non è la forma della strada. Una linea che sale non vuol dire che la strada è in salita.
+
+## Esempi svolti
+
+### La velocità di un tratto
+
+All’andata si fanno $12$ km in $2$ ore:
+
+$$
+12 : 2 = 6
+$$
+
+Sono $6$ km all’ora. Il ritorno dura $6 - 3 = 3$ ore, quindi la velocità è $12 : 3 = 4$ km all’ora. Infatti l’ultimo tratto è meno ripido.
+
+### La velocità media
+
+Serve tutta la strada, divisa per tutto il tempo, **sosta compresa**.
+
+$$
+(12 + 12) : 6 = 4
+$$
+
+### Chi raggiunge chi
+
+Una bici va a $12$ km all’ora. Dopo $1$ ora parte uno scooter a $18$. La bici ha $12$ km di vantaggio e ogni ora lo scooter ne recupera $18 - 12 = 6$. La raggiunge dopo $12 : 6 = 2$ ore, a questa distanza:
+
+$$
+18 \cdot 2 = 36
+$$
+
+## Errori tipici
+
+- **Leggere il grafico come una mappa.** In orizzontale c’è il tempo, non lo spazio.
+- **Dimenticare la sosta** nella velocità media.
+- **Fare la media delle velocità.** Tra $6$ e $4$ darebbe $5$, ma non è la velocità media del viaggio.
+- **Usare l’orario invece della durata.** Il ritorno finisce a $6$ ore, ma dura $3$ ore.

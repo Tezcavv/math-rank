@@ -36,16 +36,20 @@ const estremi = (e: Elemento): Punto[] => {
 };
 
 /** Ingrandisce o riduce il disegno perché stia nel riquadro, senza deformarlo. */
-export function figura(descrizione: string, ...gruppi: (Elemento | Elemento[])[]): Figura {
-  const elementi = gruppi.flat();
+export const figura = (descrizione: string, ...gruppi: (Elemento | Elemento[])[]): Figura => adatta(descrizione, gruppi.flat(), LATO_MASSIMO, MARGINE_X);
+
+/** Come figura(), ma con più spazio in larghezza: per tabelle e grafici, che hanno molte scritte. */
+export const figuraLarga = (descrizione: string, ...gruppi: (Elemento | Elemento[])[]): Figura => adatta(descrizione, gruppi.flat(), 270, 34);
+
+function adatta(descrizione: string, elementi: Elemento[], lato: number, margineX: number): Figura {
   const punti = elementi.flatMap(estremi);
   const [xs, ys] = [punti.map(([x]) => x), punti.map(([, y]) => y)];
   const [minX, maxX, minY, maxY] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
-  const scala = LATO_MASSIMO / Math.max(maxX - minX, maxY - minY);
+  const scala = lato / Math.max(maxX - minX, maxY - minY);
   const tondo = (valore: number) => Math.round(valore * 100) / 100;
-  const sposta = ([x, y]: Punto): Punto => [tondo((x - minX) * scala + MARGINE_X), tondo((maxY - y) * scala + MARGINE_Y)];
+  const sposta = ([x, y]: Punto): Punto => [tondo((x - minX) * scala + margineX), tondo((maxY - y) * scala + MARGINE_Y)];
   return {
-    larghezza: tondo((maxX - minX) * scala + 2 * MARGINE_X),
+    larghezza: tondo((maxX - minX) * scala + 2 * margineX),
     altezza: tondo((maxY - minY) * scala + 2 * MARGINE_Y),
     descrizione,
     elementi: elementi.map((e): Elemento => {

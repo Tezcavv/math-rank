@@ -1,0 +1,15 @@
+{
+  "stoffa": "${{x1}}$ metri di stoffa costano ${{y1}}$ euro. Il prezzo è **direttamente proporzionale** ai metri. Quanto costano ${{x2}}$ metri, in euro?",
+  "tubo": "${{x1}}$ metri di tubo pesano ${{y1}}$ chili. Il peso è **direttamente proporzionale** alla lunghezza. Quanto pesano ${{x2}}$ metri, in chili?",
+  "manca.sol": "In una proporzionalità diretta il rapporto tra le due grandezze è sempre lo stesso. Trova quanto vale un metro: ${{y1}} : {{x1}} = {{k}}$.\n\n${{k}} \\cdot {{x2}} = {{valore}}$",
+  "costante": "Il grafico di una proporzionalità diretta $y = kx$ passa per il punto {{p}}. Quanto vale la costante $k$? Scrivi una frazione ridotta ai minimi termini.",
+  "costante.fig": "Retta che parte dall’origine e passa per il punto {{p}}.",
+  "costante.sol": "In ogni punto del grafico, tranne l’origine, il rapporto tra $y$ e $x$ è sempre uguale a $k$. Usa il punto {{p}}.\n\n$k = {{y}} : {{x}} = {{valore}}$",
+  "aumento": "$y$ è **direttamente proporzionale** a $x$. Quando $x$ aumenta di ${{dx}}$, $y$ aumenta di ${{dy}}$. Quanto vale $y$ per $x = {{x}}$?",
+  "aumento.sol": "Il grafico è una retta che passa per l’origine: anche gli aumenti hanno sempre lo stesso rapporto. ${{dy}} : {{dx}} = {{k}}$.\n\nCon $x$ uguale a $0$ anche $y$ è $0$, quindi basta moltiplicare.\n\n${{k}} \\cdot {{x}} = {{valore}}$",
+  "somma": "$y$ è **direttamente proporzionale** a $x$, con costante ${{k}}$. La somma di $x$ e $y$ è ${{s}}$. Quanto vale $y$?",
+  "differenza": "$y$ è **direttamente proporzionale** a $x$, con costante ${{k}}$. $y$ supera $x$ di ${{s}}$. Quanto vale $y$?",
+  "somma.sol": "$y$ è ${{k}}$ volte $x$: insieme fanno $1 + {{k}} = {{parti}}$ volte $x$.\n\n$x$ vale quindi ${{s}} : {{parti}} = {{x}}$.\n\n${{k}} \\cdot {{x}} = {{valore}}$",
+  "differenza.sol": "$y$ è ${{k}}$ volte $x$: la differenza è ${{k}} - 1 = {{parti}}$ volte $x$.\n\n$x$ vale quindi ${{s}} : {{parti}} = {{x}}$.\n\n${{k}} \\cdot {{x}} = {{valore}}$",
+  "differenzaDue.sol": "$y$ è il doppio di $x$, quindi la differenza è proprio $x$, cioè ${{x}}$.\n\n$2 \\cdot {{x}} = {{valore}}$"
+}

@@ -1,0 +1,22 @@
+{
+  "base": "Il disegno mostra il grafico della funzione ${{nome}}$, definita per $x$ da ${{da}}$ a ${{a}}$.",
+  "fig": "Grafico formato da tratti dritti tra i punti {{punti}}.",
+  "massimo": "Scrivi le coordinate $x$ e $y$ del punto di **massimo**.",
+  "minimo": "Scrivi le coordinate $x$ e $y$ del punto di **minimo**.",
+  "massimo.sol": "Il massimo è il punto più alto: prima il grafico sale, poi scende.\n\n$x = {{x}}$ e $y = {{y}}$",
+  "minimo.sol": "Il minimo è il punto più basso: prima il grafico scende, poi sale.\n\n$x = {{x}}$ e $y = {{y}}$",
+  "zeri": "Scrivi tutti i suoi **zeri**, separati da un punto e virgola.",
+  "zeri.sol": "Gli zeri sono i valori di $x$ in cui la funzione vale $0$, cioè dove il grafico tocca l’asse orizzontale.\n\n{{zeri}}",
+  "cresce": "Tra quali valori di $x$, da $a$ a $b$, la funzione **cresce** dal punto più basso al punto più alto?",
+  "decresce": "Tra quali valori di $x$, da $a$ a $b$, la funzione **decresce** dal punto più alto al punto più basso?",
+  "cresce.sol": "La funzione cresce quando, andando verso destra, il grafico sale. L’intervallo si legge sull’asse orizzontale, non su quello verticale.\n\n$a = {{a}}$ e $b = {{b}}$",
+  "decresce.sol": "La funzione decresce quando, andando verso destra, il grafico scende. L’intervallo si legge sull’asse orizzontale, non su quello verticale.\n\n$a = {{a}}$ e $b = {{b}}$",
+  "positiva": "Per quali $x$ la funzione è **positiva**? Scrivi una disequazione.",
+  "negativa": "Per quali $x$ la funzione è **negativa**? Scrivi una disequazione.",
+  "positiva.sol": "La funzione è positiva dove il grafico sta **sopra** l’asse orizzontale. Lo attraversa in ${{a}}$ e in ${{b}}$; in quei due punti vale $0$, quindi sono esclusi.\n\n${{a}} < x < {{b}}$",
+  "negativa.sol": "La funzione è negativa dove il grafico sta **sotto** l’asse orizzontale. Lo attraversa in ${{a}}$ e in ${{b}}$; in quei due punti vale $0$, quindi sono esclusi.\n\n${{a}} < x < {{b}}$",
+  "maggiore": "Per quali $x$ il valore della funzione è **maggiore o uguale** a ${{k}}$? Scrivi una disequazione.",
+  "minore": "Per quali $x$ il valore della funzione è **minore o uguale** a ${{k}}$? Scrivi una disequazione.",
+  "maggiore.sol": "Immagina la retta orizzontale all’altezza ${{k}}$: il grafico la incontra in ${{a}}$ e in ${{b}}$. Tra questi due punti sta **sopra** la retta. Gli estremi sono compresi, perché lì il valore è proprio ${{k}}$.\n\n${{a}} \\le x \\le {{b}}$",
+  "minore.sol": "Immagina la retta orizzontale all’altezza ${{k}}$: il grafico la incontra in ${{a}}$ e in ${{b}}$. Tra questi due punti sta **sotto** la retta. Gli estremi sono compresi, perché lì il valore è proprio ${{k}}$.\n\n${{a}} \\le x \\le {{b}}$"
+}

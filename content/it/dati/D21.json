@@ -1,0 +1,16 @@
+{
+  "rossa": "rossa",
+  "blu": "blu",
+  "fig": "Diagramma ad albero di due estrazioni. A ogni estrazione: rossa con probabilità {{r}}, blu con probabilità {{l}}.",
+  "coppia": "(${{a}}$ e ${{b}}$)",
+  "somma": "Fai girare due volte una ruota con i numeri da $1$ a ${{n}}$, tutti ugualmente probabili. Qual è la probabilità che la **somma** sia ${{s}}$? Riduci ai minimi termini.",
+  "somma.sol": "Le coppie possibili sono ${{n}} \\cdot {{n}} = {{n2}}$, tenendo conto dell’ordine.\n\nDanno somma ${{s}}$: {{coppie}}. Sono ${{f}}$.\n\n${{passaggi}}$",
+  "sacchetto": "In un sacchetto ci sono ${{a}}$ palline rosse e ${{b}}$ blu. Ne prendi una, la **rimetti dentro** e ne prendi un’altra.",
+  "sacchettoUna": "In un sacchetto ci sono $1$ pallina rossa e ${{b}}$ blu. Ne prendi una, la **rimetti dentro** e ne prendi un’altra.",
+  "dueRosse": "Qual è la probabilità che esca una rossa **tutte e due** le volte? Riduci ai minimi termini.",
+  "dueRosse.sol": "La pallina torna dentro: ogni volta la probabilità della rossa è ${{f}}$. Lungo i rami dell’albero le probabilità si moltiplicano.\n\n${{passaggi}}$",
+  "diverse": "Qual è la probabilità di prendere **una rossa e una blu**, in qualunque ordine? Riduci ai minimi termini.",
+  "diverse.sol": "Ci sono due percorsi: prima rossa e poi blu, oppure prima blu e poi rossa. Ognuno ha probabilità: ${{uno}}$.\n\nI due percorsi non possono succedere insieme, quindi le probabilità si sommano.\n\n${{due}}$",
+  "almeno": "Qual è la probabilità che esca **almeno una** rossa? Riduci ai minimi termini.",
+  "almeno.sol": "È più facile il contrario: nessuna rossa, cioè due blu.\n\n${{blu}}$\n\n«Almeno una rossa» è tutto il resto.\n\n${{tutto}}$"
+}

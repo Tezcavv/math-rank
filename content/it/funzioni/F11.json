@@ -1,0 +1,13 @@
+{
+  "calcola": "Data la funzione $f(x) = {{f}}$, quanto vale $f({{x}})$?",
+  "calcola.sol": "$f({{x}})$ è il valore della funzione quando al posto di $x$ si mette ${{x}}$. Usa le parentesi per i numeri negativi.\n\n${{conto}} = {{passo}} = {{valore}}$",
+  "contro": "Data la funzione $f(x) = {{f}}$, per quali $x$ si ha $f(x)$ uguale a ${{y}}$?",
+  "contro.sol": "Qui il risultato è noto e si cerca $x$: risolvi l’equazione.\n\n${{equazione}}$\n\n${{passo}}${{quadrato}}\n\nI numeri che al quadrato fanno ${{q}}$ sono due: $x = {{x}}$ e $x = -{{x}}$",
+  "immagine": "La funzione $f(x) = {{f}}$ ha come dominio solo i numeri ${{dominio}}$. Scrivi tutti i valori della sua **immagine**, separati da un punto e virgola.",
+  "immagine.sol": "L’immagine è l’insieme dei risultati. Calcola $f$ per ogni numero del dominio.\n\n{{conti}}\n\n$-{{k}}$ e ${{k}}$ danno lo stesso risultato, ${{y}}$: si scrive una volta sola. L’immagine è ${{immagine}}$",
+  "grafico": "Il disegno mostra il grafico della funzione ${{nome}}$, definita per $x$ da ${{a}}$ a ${{b}}$. L’**immagine** va da un minimo $m$ a un massimo $M$: quali sono?",
+  "grafico.fig": "Grafico formato da tratti dritti tra i punti {{punti}}.",
+  "grafico.sol": "L’immagine si legge sull’asse verticale: è l’insieme delle altezze toccate dal grafico.\n\nIl punto più basso dà $m = {{min}}$, il più alto $M = {{max}}$",
+  "nascosti": "Una funzione ha la forma $f(x) = ax^2 + bx$. Si sa che $f(1)$ vale ${{p}}$ e che $f(2)$ vale ${{q}}$. Quanto vale $f({{k}})$?",
+  "nascosti.sol": "Per $x$ uguale a $1$: $a$ più $b$ fa ${{p}}$. Per $x$ uguale a $2$: $4$ volte $a$ più $2$ volte $b$ fa ${{q}}$.\n\nRaddoppia la prima condizione, ${{doppio}}$, e toglila dalla seconda. Resta $2$ volte $a$: ${{diff}}$. Quindi $a$ vale ${{a}}$.\n\nDalla prima condizione $b$ vale ${{conto}}$.\n\n${{finale}}$"
+}

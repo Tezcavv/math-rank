@@ -1,0 +1,16 @@
+{
+  "treno": "treno",
+  "bici": "bici",
+  "fig": "Due insiemi che si incrociano. Solo treno {{a}}%, tutti e due {{c}}%, solo bici {{b}}%. La parte fuori è da trovare.",
+  "base": "Tra gli abitanti di un quartiere, ${{a}}$ su cento usano il treno e ${{b}}$ su cento la bici.",
+  "unione": "Le persone che usano **tutti e due** sono ${{c}}$ su cento. Scegliendo un abitante a caso, qual è la probabilità, in percentuale, che usi il treno **o** la bici?",
+  "unione.sol": "Sommando ${{a}} + {{b}} = {{s}}$ si conta due volte chi usa tutti e due i mezzi. Va tolto una volta.\n\n${{s}} - {{c}} = {{valore}}$",
+  "intersezione": "Chi non usa **nessuno** dei due mezzi è il ${{fuori}}\\%$. Scegliendo un abitante a caso, qual è la probabilità, in percentuale, che usi **tutti e due**?",
+  "intersezione.sol": "Chi usa almeno un mezzo è $100 - {{fuori}} = {{u}}$ su cento.\n\nSommando treno e bici si ottiene ${{a}} + {{b}} = {{s}}$: la parte in più è quella contata due volte.\n\n${{s}} - {{u}} = {{valore}}$",
+  "multipli": "Si sceglie a caso un numero intero da $1$ a ${{n}}$. Qual è la probabilità che sia multiplo di ${{x}}$ **o** di ${{y}}$? Riduci ai minimi termini.",
+  "multipli.sol": "I multipli di ${{x}}$ sono ${{a}}$, quelli di ${{y}}$ sono ${{b}}$. Quelli di entrambi sono i multipli di ${{m}}$, il loro mcm: sono ${{c}}$ e vanno tolti una volta.\n\n${{a}} + {{b}} - {{c}} = {{f}}$\n\n${{f}} : {{n}} = {{passaggi}}$",
+  "solo": "Le persone che usano **uno solo** dei due mezzi sono ${{esatti}}$ su cento. Scegliendo un abitante a caso, qual è la probabilità, in percentuale, che usi **tutti e due**?",
+  "solo.sol": "Nella somma ${{a}} + {{b}} = {{s}}$ chi usa un solo mezzo è contato una volta, chi li usa tutti e due è contato due volte.\n\nTolti i primi restano ${{s}} - {{esatti}} = {{d}}$, che è il doppio di quello che cerchi.\n\n${{d}} : 2 = {{valore}}$",
+  "tre": "A ${{n}}$ persone si chiede quali lingue parlano: ${{A}}$ inglese, ${{B}}$ francese, ${{C}}$ tedesco. Parlano inglese e francese in ${{AB}}$, francese e tedesco in ${{BC}}$, inglese e tedesco in ${{AC}}$. In questi numeri sono comprese le ${{tutti}}$ che le parlano **tutte e tre**. Quante persone non parlano **nessuna** delle tre lingue?",
+  "tre.sol": "Somma le tre lingue: ${{A}} + {{B}} + {{C}} = {{s}}$. Togli le coppie, contate due volte: ${{AB}} + {{BC}} + {{AC}} = {{d}}$ e ${{s}} - {{d}} = {{r}}$.\n\nChi parla tutte e tre le lingue è stato aggiunto tre volte e tolto tre volte: va rimesso. ${{r}} + {{tutti}} = {{u}}$.\n\n${{n}} - {{u}} = {{valore}}$"
+}

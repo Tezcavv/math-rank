@@ -1,0 +1,14 @@
+{
+  "base": "Il disegno mostra i grafici di $y = {{f}}$ e di $y = {{g}}$.",
+  "fig": "Una parabola rivolta verso l’alto e una retta. Si incontrano nei punti {{a}} e {{b}}.",
+  "intersezioni": "Per quali $x$ le due funzioni hanno **lo stesso valore**?",
+  "intersezioni.sol": "Le funzioni hanno lo stesso valore dove i grafici si incontrano.\n\nDal disegno si leggono ${{p}}$ e ${{q}}$. Per esserne sicuri, mettili nell’equazione: ${{e}}$.\n\n$x = {{p}}$ e $x = {{q}}$",
+  "quante": "Per quali valori di $k$ l’equazione $f(x) = k$, con $f(x) = {{f}}$, ha **due soluzioni diverse**? Scrivi una disequazione con $k$.",
+  "quanteSu.sol": "Le soluzioni sono i punti in cui la parabola incontra la retta orizzontale all’altezza $k$.\n\nLa parabola è rivolta verso l’alto e il vertice è in $x$ uguale a ${{v}}$, all’altezza ${{y}}$. Una retta la taglia in due punti solo se passa **sopra** il vertice.\n\n${{valore}}$",
+  "quanteGiu.sol": "Le soluzioni sono i punti in cui la parabola incontra la retta orizzontale all’altezza $k$.\n\nLa parabola è rivolta verso il basso e il vertice è in $x$ uguale a ${{v}}$, all’altezza ${{y}}$. Una retta la taglia in due punti solo se passa **sotto** il vertice.\n\n${{valore}}$",
+  "disequazione": "Usa il disegno per risolvere la disequazione. $$ {{e}} $$",
+  "minore.sol": "Cerca dove la parabola sta **sotto** la retta. I grafici si incontrano in ${{p}}$ e in ${{q}}$, e tra questi due punti la parabola è più in basso. Il segno comprende l’uguale, quindi gli estremi vanno bene.\n\n${{valore}}$",
+  "maggiore.sol": "Cerca dove la parabola sta **sopra** la retta. I grafici si incontrano in ${{p}}$ e in ${{q}}$: la parabola è più in alto all’esterno di questi due punti. Il segno non comprende l’uguale, quindi gli estremi sono esclusi.\n\n${{valore}}$",
+  "tangente": "La retta $y = {{g}}$ incontra la parabola $y = {{f}}$ in **un solo punto**. Quanto vale $q$?",
+  "tangente.sol": "Uguaglia le due formule e porta tutto a sinistra: si ottiene ${{e}}$ uguale a zero.\n\nC’è una sola soluzione quando il discriminante è zero.\n\n${{delta}}$\n\n${{meta}}$\n\n$q = {{q}}$"
+}
