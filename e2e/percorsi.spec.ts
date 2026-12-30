@@ -151,10 +151,14 @@ test('esportazione: il file si può importare di nuovo; un file estraneo non cam
 const lezioni = (lettera: string, quante: number) =>
   Array.from({ length: quante }, (_, i) => `#/lezione/${lettera}${String(i + 1).padStart(2, '0')}`);
 const PAGINE = {
-  'le schermate': ['', '#/profilo', '#/mappa/numeri', '#/mappa/algebra', '#/gioca/numeri', '#/allenamento/A11'],
+  'le schermate': ['', '#/profilo', '#/mappa/numeri', '#/mappa/algebra', '#/mappa/geometria', '#/gioca/numeri', '#/allenamento/A11'],
+  'gli esercizi con un disegno': ['G02', 'G06', 'G11', 'G23', 'G25', 'G28', 'G30', 'G33'].map((id) => `#/allenamento/${id}`),
   'le lezioni di Numeri, Bronze': lezioni('B', 21),
   'le lezioni di Numeri': lezioni('N', 17),
+  'le lezioni di Algebra, Bronze': lezioni('C', 12),
   'le lezioni di Algebra': lezioni('A', 14),
+  'le lezioni di Geometria, prima parte': lezioni('G', 37).slice(0, 18),
+  'le lezioni di Geometria, seconda parte': lezioni('G', 37).slice(18),
 };
 for (const [nome, percorsi] of Object.entries(PAGINE)) {
   test(`non scorrono in orizzontale: ${nome}`, async ({ page }) => {
@@ -168,6 +172,21 @@ for (const [nome, percorsi] of Object.entries(PAGINE)) {
     expect(larghe).toEqual([]);
   });
 }
+
+test('geometria: il disegno ha una descrizione e π si scrive con il suo tasto', async ({ page }) => {
+  await page.goto('./#/allenamento/G21');
+  await expect(page.locator('math-field')).toBeVisible();
+  const { module } = await runnerImport<typeof import('../src/exercises')>('./src/exercises/index.ts');
+  const id = await page.locator('[data-esercizio]').getAttribute('data-esercizio');
+  const { figura, risposta } = module.esercizioDaId(id!);
+  if (figura) await expect(page.getByRole('img', { name: figura.descrizione })).toBeVisible();
+  await scrivi(page, (risposta as { valore: string }).valore.replace('\\pi', ''));
+  await page.locator('math-field').evaluate(() => window.mathVirtualKeyboard.show());
+  await page.locator('.ML__keyboard').getByText('π', { exact: true }).click();
+  await page.evaluate(() => window.mathVirtualKeyboard.hide());
+  await page.getByRole('button', { name: 'Conferma' }).click();
+  await expect(corretta(page)).toBeVisible();
+});
 
 test('un indirizzo sbagliato è gestito', async ({ page }) => {
   await page.goto('./#/lezione/Z99');
@@ -232,5 +251,5 @@ test('un vecchio salvataggio con il rank Iron riparte da Bronze V', async ({ pag
   await rispondi(page, 'numeri', false);
   await expect(page.getByText(/LP$/).first()).toBeVisible();
   const progressi = await leggiProgressi(page);
-  expect(progressi).toMatchObject({ versione: 2, materie: { numeri: { stato: { elo: 500, divisione: 5 } } } });
+  expect(progressi).toMatchObject({ versione: 3, materie: { numeri: { stato: { elo: 500, divisione: 5 } } } });
 });

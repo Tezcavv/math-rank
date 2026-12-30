@@ -1,7 +1,7 @@
 import { expect, type Page } from '@playwright/test';
 import { runnerImport } from 'vite';
 import type { Esercizio } from '../src/exercises';
-import type { Progressi } from '../src/domain/progressi';
+import type { Materia, Progressi } from '../src/domain/progressi';
 
 /** Il codice degli esercizi importa file JSON e passa da Vite: qui lo si carica allo stesso modo. */
 const esercizi = runnerImport<typeof import('../src/exercises')>('./src/exercises/index.ts');
@@ -26,7 +26,7 @@ export function leggiProgressi(page: Page): Promise<Progressi | null> {
 }
 
 /** La domanda mostrata, già salvata e ricreata dal suo identificativo. */
-export async function domandaAperta(page: Page, materia: 'numeri' | 'algebra'): Promise<Esercizio> {
+export async function domandaAperta(page: Page, materia: Materia): Promise<Esercizio> {
   await page.getByRole('button', { name: 'Conferma' }).waitFor();
   const id = (await page.locator('[data-esercizio]').getAttribute('data-esercizio'))!;
   // Il salvataggio finisce un attimo dopo che la domanda è comparsa: qui si aspetta che sia concluso.
@@ -49,7 +49,7 @@ function rispostaGiusta({ risposta }: Esercizio): string {
 }
 
 /** Risponde alla domanda aperta, in modo giusto o sbagliato, e conferma. */
-export async function rispondi(page: Page, materia: 'numeri' | 'algebra', corretta: boolean) {
+export async function rispondi(page: Page, materia: Materia, corretta: boolean) {
   const esercizio = await domandaAperta(page, materia);
   const { risposta } = esercizio;
   if (risposta.modo === 'scelta') {

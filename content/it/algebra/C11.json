@@ -1,0 +1,12 @@
+{
+  "riso": "Per ${{persone}}$ persone servono ${{q}}$ g di riso. Quanti grammi servono per ${{molte}}$ persone?",
+  "farina": "Per ${{persone}}$ pizze servono ${{q}}$ g di farina. Quanti grammi servono per ${{molte}}$ pizze?",
+  "multiplo.sol": "Da ${{persone}}$ a ${{molte}}$ si passa moltiplicando per ${{k}}$: ${{persone}} \\cdot {{k}} = {{molte}}$. Anche i grammi si moltiplicano per ${{k}}$.\n\n${{q}} \\cdot {{k}} = {{valore}}$",
+  "penne": "${{a}}$ penne uguali costano ${{tot}}$ €. Quanti euro costano ${{b}}$ penne?",
+  "biglietti": "${{a}}$ biglietti uguali costano ${{tot}}$ €. Quanti euro costano ${{b}}$ biglietti?",
+  "uno.sol": "Da ${{a}}$ non si passa facilmente a ${{b}}$: passa da **uno**. Uno solo costa ${{tot}} : {{a}} = {{uno}}$ €.\n\n${{b}} \\cdot {{uno}} = {{valore}}$",
+  "treno": "Un treno, sempre alla stessa velocità, percorre ${{d}}$ km in ${{a}}$ ore. Quanti chilometri percorre in ${{b}}$ ore?",
+  "treno.sol": "In un’ora percorre ${{d}} : {{a}} = {{v}}$ km.\n\n${{b}} \\cdot {{v}} = {{valore}}$",
+  "quante": "Per ${{a}}$ persone servono ${{q}}$ g di pasta. Tu ne hai ${{r}}$ g. Per quante persone bastano?",
+  "quante.sol": "Per una persona servono ${{q}} : {{a}} = {{uno}}$ g.\n\nQuante volte ${{uno}}$ sta in ${{r}}$? ${{r}} : {{uno}} = {{valore}}$"
+}

@@ -1,0 +1,16 @@
+{
+  "piatto": "Due angoli, uno accanto all’altro, formano una linea dritta. Uno misura ${{a}}$°. Quanti gradi misura l’altro?",
+  "piatto.fig": "Due angoli vicini che insieme formano una linea dritta: {{a}} gradi e uno da trovare.",
+  "piatto.sol": "Una linea dritta corrisponde a mezzo giro, $180$°.\n\n$180 - {{a}} = {{valore}}$",
+  "triangolo": "Due angoli di un triangolo misurano ${{a}}$° e ${{b}}$°. Quanti gradi misura il terzo?",
+  "triangolo.fig": "Un triangolo con due angoli di {{a}} e {{b}} gradi e il terzo da trovare.",
+  "triangolo.sol": "I tre angoli di un triangolo fanno sempre $180$°. I due che conosci: ${{a}} + {{b}} = {{s}}$.\n\n$180 - {{s}} = {{valore}}$",
+  "puntaDaBase": "Un triangolo isoscele ha gli angoli alla base di ${{base}}$° ciascuno. Quanti gradi misura l’angolo in alto?",
+  "puntaDaBase.fig": "Un triangolo isoscele con un angolo alla base di {{base}} gradi e quello in alto da trovare.",
+  "puntaDaBase.sol": "I due angoli alla base sono uguali: insieme fanno $2 \\cdot {{base}} = {{doppio}}$°.\n\n$180 - {{doppio}} = {{valore}}$",
+  "baseDaPunta": "In un triangolo isoscele l’angolo in alto, tra i due lati uguali, misura ${{punta}}$°. Quanti gradi misura **ognuno** degli angoli alla base?",
+  "baseDaPunta.fig": "Un triangolo isoscele con l’angolo in alto di {{punta}} gradi e quelli alla base da trovare.",
+  "baseDaPunta.sol": "Per i due angoli alla base restano $180 - {{punta}} = {{doppio}}$°. Sono uguali: dividi per $2$.\n\n${{doppio}} : 2 = {{valore}}$",
+  "quadrilatero": "Tre angoli di un quadrilatero misurano ${{a}}$°, ${{b}}$° e ${{c}}$°. Quanti gradi misura il quarto?",
+  "quadrilatero.sol": "Una diagonale divide il quadrilatero in due triangoli: gli angoli fanno in tutto $2 \\cdot 180 = 360$°. I tre che conosci: ${{a}} + {{b}} + {{c}} = {{s}}$.\n\n$360 - {{s}} = {{valore}}$"
+}

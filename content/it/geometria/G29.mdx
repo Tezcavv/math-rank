@@ -1,0 +1,65 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figura, poligono, segmento, scritta } from '../../../src/exercises/figure';
+
+## L’idea
+
+In un **parallelogramma** i lati opposti sono paralleli. Da questo seguono altre proprietà:
+
+- i lati opposti sono uguali;
+- gli angoli opposti sono uguali;
+- le diagonali si tagliano **a metà**.
+
+Il **teorema di Talete** riguarda invece più rette parallele tagliate da due trasversali: i segmenti che si formano su una sono **proporzionali** a quelli sull’altra.
+
+<Disegno figura={figura('Triangolo ABC con DE parallelo a BC; AD misura 6 cm, DB 3 cm, AE 8 cm.', poligono([[0, 0], [2, 0], [0.8, 1.5]], { vertici: ['B', 'C', 'A'] }), segmento([0.267, 0.5], [1.6, 0.5]), scritta('D', [0.267, 0.5], [-0.9, 0]), scritta('E', [1.6, 0.5], [0.9, 0]), scritta('6 cm', [0.53, 1], [-1, 0.4]), scritta('3 cm', [0.13, 0.25], [-1, 0.4]), scritta('8 cm', [1.2, 1], [1, 0.4]))} />
+
+Se DE è parallelo a BC, allora AD sta a DB come AE sta a EC.
+
+$$
+3 \cdot 8 : 6 = 4
+$$
+
+EC misura $4$ cm.
+
+## Esempi svolti
+
+### Le diagonali
+
+{/* verifica: 4 */}
+
+In un parallelogramma con le diagonali che si incontrano in O, AO misura $5x - 3$ e OC misura $2x + 9$.
+
+$$
+5x - 3 = 2x + 9
+$$
+
+$$
+x = 4
+$$
+
+AO misura $5 \cdot 4 - 3 = 17$ cm. Tutta la diagonale è il doppio, $34$ cm.
+
+### I punti medi
+
+Unendo i punti medi di due lati di un triangolo si ottiene un segmento parallelo al terzo lato e lungo **la metà**.
+
+Per questo, unendo i punti medi dei lati di un quadrilatero qualsiasi, si forma sempre un parallelogramma. I suoi lati sono metà delle diagonali. Con diagonali di $14$ cm e $10$ cm il perimetro è:
+
+$$
+2 \cdot 7 + 2 \cdot 5 = 24
+$$
+
+### Dentro un trapezio
+
+Le basi misurano $20$ cm e $8$ cm. Una parallela alle basi parte da un punto a $\frac{1}{4}$ del lato obliquo, contando dalla base minore. La larghezza cresce da $8$ a $20$, cioè di $12$ cm. A un quarto del percorso è cresciuta di un quarto.
+
+$$
+8 + \frac{1}{4} \cdot 12 = 11
+$$
+
+## Errori tipici
+
+- **Confondere una parte con il tutto.** Con Talete, AD sta a **DB** come AE sta a **EC**. Se usi il lato intero AB, devi usare anche AC intero.
+- **Rispondere EC quando si chiede AC.**
+- **Credere che le diagonali di un parallelogramma siano uguali.** Lo sono solo nel rettangolo. In generale si dimezzano soltanto.
+- **Partire dalla base sbagliata nel trapezio.** Controlla da quale base si conta la frazione.

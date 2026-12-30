@@ -1,0 +1,12 @@
+{
+  "coefficiente": "Una retta passa per i punti A {{a}} e B {{b}}. Qual è il suo coefficiente angolare?",
+  "coefficiente.sol": "Il coefficiente angolare dice di quanto cambia la $y$ quando la $x$ aumenta di $1$: è il rapporto tra le differenze. La $y$ passa da ${{ay}}$ a ${{y2}}$, la $x$ da ${{ax}}$ a ${{x2}}$.\n\n$\\frac{{{y2}} - {{y1}}}{{{x2}} - {{x1}}} = {{valore}}$",
+  "quota": "Una retta ha coefficiente angolare ${{m}}$ e passa per il punto {{p}}. Qual è l’ordinata del punto in cui taglia l’asse $y$?",
+  "quota.sol": "Nell’equazione della retta la $y$ è il coefficiente angolare per la $x$, più il termine noto: quello che si cerca. Con la $x$ del punto: ${{m}} \\cdot {{x}} = {{mx}}$. Il termine noto è quello che manca per arrivare a ${{y}}$.\n\n${{y}} - {{pmx}} = {{valore}}$",
+  "duePunti": "Una retta passa per i punti A {{a}} e B {{b}}. Qual è l’ordinata del punto in cui taglia l’asse $y$?",
+  "duePunti.sol": "Prima il coefficiente angolare: $\\frac{{{y2}} - {{y1}}}{{{x2}} - {{x1}}} = {{m}}$.\n\nPoi il termine noto, con le coordinate di A: dalla sua ordinata si toglie ${{m}} \\cdot {{x1}}$.\n\n${{ay}} - {{pmx}} = {{valore}}$",
+  "intersezione": "Le rette di equazione $y = {{r}}$ e $y = {{s}}$ si incontrano in un punto. Quali sono le sue coordinate? Separale con un punto e virgola.",
+  "intersezione.sol": "Nel punto comune le due $y$ sono uguali.\n\n${{r}} = {{s}}$\n\n${{eq}} = {{d}}$, quindi $x = {{x}}$\n\n$y = {{m1}} \\cdot {{px}} + {{q1}} = {{y}}$",
+  "area": "La retta di equazione $y = {{r}}$ forma con gli assi un triangolo. Quanto vale la sua area?",
+  "area.sol": "La retta taglia l’asse $y$ nel punto di ordinata ${{q}}$. Taglia l’asse $x$ dove la $y$ vale zero, cioè nel punto di ascissa ${{x}}$.\n\nIl triangolo è rettangolo nell’origine e i cateti misurano ${{ax}}$ e ${{aq}}$: le lunghezze sono sempre positive.\n\n${{ax}} \\cdot {{aq}} : 2 = {{valore}}$"
+}

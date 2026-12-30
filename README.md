@@ -27,6 +27,7 @@ Servono a chi scrive argomenti ed esercizi. L'app non li usa.
 | `node strumenti/indice.ts` | Riscrive l'elenco dei generatori, dopo aver aggiunto un file in `src/exercises/generatori` |
 | `node strumenti/campioni.ts B21` | Stampa un esercizio per ogni tipo, da rileggere. Con un numero in fondo cambia variante; con la sola lettera (`B`) li mostra tutti |
 | `node strumenti/simula.ts numeri bronze` | Mostra quali argomenti escono in ogni divisione e la probabilità di rispondere bene |
+| `node strumenti/disegni.ts G27 disegni.html` | Crea una pagina con i disegni degli esercizi, da aprire nel browser |
 
 ## Uso senza rete
 

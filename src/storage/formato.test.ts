@@ -5,6 +5,7 @@ import { DatiNonValidi, leggiFile, leggiFormato, migra, scriviFile } from './for
 const completi: Progressi = {
   ...nuoviProgressi(),
   materie: {
+    ...nuoviProgressi().materie,
     numeri: { stato: null, test: { stima: 1450, esiti: [true] }, domanda: null, registro: [] },
     algebra: {
       stato: {
@@ -75,7 +76,7 @@ describe('dati rifiutati', () => {
   });
 
   test('una versione più recente si distingue da un file rovinato', () => {
-    expect(motivo(() => leggiFormato({ ...completi, versione: 3 }))).toBe('futura');
+    expect(motivo(() => leggiFormato({ ...completi, versione: 4 }))).toBe('futura');
   });
 });
 
@@ -105,6 +106,11 @@ describe('dalla versione 1, con il rank Iron', () => {
     expect(motivo(() => leggiFormato(vecchi({ ...iron, elo: -5 })))).toBe('formato');
     expect(motivo(() => leggiFormato({ versione: 1 }))).toBe('formato');
   });
+});
+
+test('dalla versione 2 si aggiunge Geometria e il resto non cambia', () => {
+  const { numeri, algebra } = completi.materie;
+  expect(leggiFormato({ ...completi, versione: 2, materie: { numeri, algebra } })).toEqual(completi);
 });
 
 test('le migrazioni si applicano in ordine', () => {

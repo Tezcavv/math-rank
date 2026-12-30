@@ -1,0 +1,18 @@
+{
+  "scala": "Su una pianta in scala 1:{{scala}} un muro è lungo ${{cm}}$ cm. Quanti **metri** è lungo nella realtà?",
+  "scala.sol": "Nella realtà ogni misura è ${{scala}}$ volte più grande: ${{cm}} \\cdot {{scala}} = {{tot}}$ cm.\n\nIn metri: ${{tot}} : 100 = {{valore}}$",
+  "scalaContrario": "Un muro è lungo ${{m}}$ m. Quanti **centimetri** è lungo su una pianta in scala 1:{{scala}}?",
+  "scalaContrario.sol": "In centimetri il muro misura ${{m}} \\cdot 100 = {{tot}}$ cm. Sulla pianta è ${{scala}}$ volte più piccolo.\n\n${{tot}} : {{scala}} = {{valore}}$",
+  "simili": "Due triangoli sono simili. Il primo ha la base di ${{x}}$ cm e un altro lato di ${{l}}$ cm. Il secondo ha la base di ${{y}}$ cm. Quanti centimetri misura, nel secondo, il lato che corrisponde a quello di ${{l}}$ cm?",
+  "simili.fig": "Due triangoli simili: il primo ha la base di {{x}} cm e il lato sinistro di {{l}} cm; il secondo ha la base di {{y}} cm e il lato sinistro da trovare.",
+  "simili.sol": "I lati corrispondenti sono in proporzione: ${{x}}$ sta a ${{y}}$ come ${{l}}$ sta al lato cercato.\n\n${{y}} \\cdot {{l}} : {{x}} = {{valore}}$",
+  "albero": "Un albero",
+  "torre": "Una torre",
+  "lampione": "Un lampione",
+  "ombra": "Un palo verticale alto ${{palo}}$ m proietta un’ombra di ${{ombra}}$ m. {{cosa}}, alla stessa ora, proietta un’ombra di ${{lunga}}$ m. Quanti metri è l’altezza di quest’ultimo oggetto?",
+  "ombra.sol": "Alla stessa ora i raggi del sole hanno la stessa inclinazione: i due triangoli formati da oggetto e ombra sono simili. La seconda ombra è ${{lunga}} : {{ombra}} = {{k}}$ volte la prima.\n\n${{palo}} \\cdot {{k}} = {{valore}}$",
+  "aree": "Ingrandisci una figura moltiplicando tutte le lunghezze per ${{k}}$. L’area di partenza è ${{a}}$ centimetri quadrati. Quanti centimetri quadrati è quella nuova?",
+  "aree.sol": "L’area dipende da due dimensioni, e ognuna diventa ${{k}}$ volte più grande: si moltiplica per ${{k}}^2 = {{k2}}$.\n\n${{a}} \\cdot {{k2}} = {{valore}}$",
+  "areePerimetro": "Due figure simili hanno aree di ${{a}}$ e ${{grande}}$ centimetri quadrati. Il perimetro della più piccola è ${{p}}$ cm. Quanti centimetri misura il perimetro della più grande?",
+  "areePerimetro.sol": "Il rapporto tra le aree è ${{grande}} : {{a}} = {{k2}}$. Quello tra le lunghezze è la sua radice: $\\sqrt{{{k2}}} = {{k}}$. Il perimetro è una lunghezza.\n\n${{p}} \\cdot {{k}} = {{valore}}$"
+}

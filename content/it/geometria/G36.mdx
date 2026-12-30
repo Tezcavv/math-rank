@@ -1,0 +1,68 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figura, piano, segmento, puntoCon } from '../../../src/exercises/figure';
+
+## L’idea
+
+Una **isometria** sposta le figure senza cambiarne misure e forma: lunghezze e angoli restano uguali. Le principali sono quattro.
+
+- **Traslazione**: tutto si sposta della stessa quantità nella stessa direzione.
+- **Simmetria assiale**: la figura si ribalta come in uno specchio.
+- **Simmetria centrale**: la figura fa mezzo giro intorno a un punto.
+- **Rotazione**: la figura gira di un certo angolo intorno a un punto.
+
+<Disegno figura={figura('Piano cartesiano con P (1 ; 3) e il suo simmetrico P’ (5 ; 3) rispetto alla retta verticale di ascissa 3.', piano(-6, 6), segmento([3, -6], [3, 6], true), segmento([1, 3], [5, 3]), puntoCon('P', [1, 3], [-0.6, 0.8]), puntoCon('P’', [5, 3], [0.6, 0.8]))} />
+
+Nel piano cartesiano ogni isometria diventa un calcolo sulle coordinate.
+
+## Esempi svolti
+
+### Simmetria rispetto a una retta verticale
+
+L’asse sta **a metà** tra il punto e il suo simmetrico. Quindi la nuova ascissa è il doppio di quella dell’asse, meno quella di partenza. Per P (1 ; 3) e l’asse di ascissa $3$:
+
+$$
+2 \cdot 3 - 1 = 5
+$$
+
+L’ordinata non cambia: P’ è (5 ; 3).
+
+### Simmetria rispetto a un punto
+
+Qui il centro è il punto medio, e il calcolo si fa su tutte e due le coordinate. P (1 ; 3), centro C (−1 ; 2):
+
+$$
+2 \cdot (-1) - 1 = -3
+$$
+
+$$
+2 \cdot 2 - 3 = 1
+$$
+
+Il simmetrico è (−3 ; 1).
+
+### Un quarto di giro
+
+Ruotando di $90$° in senso antiorario intorno all’origine, (4 ; 1) diventa (−1 ; 4): le coordinate si scambiano e la nuova ascissa cambia segno.
+
+Se il centro non è l’origine, si ragiona sugli **spostamenti dal centro**. P (5 ; 3), centro (1 ; 2). Gli spostamenti sono:
+
+$$
+5 - 1 = 4
+$$
+
+$$
+3 - 2 = 1
+$$
+
+Dopo il quarto di giro diventano $-1$ e $4$. Si riparte dal centro: $1 + (-1) = 0$ e $2 + 4 = 6$. Il punto è (0 ; 6).
+
+### Due simmetrie di seguito
+
+Due simmetrie con assi verticali, uno in $1$ e uno in $4$. L’ascissa $0$ va prima in $2 \cdot 1 - 0 = 2$, poi in $2 \cdot 4 - 2 = 6$. In tutto è una traslazione di $6$: il doppio della distanza tra gli assi.
+
+## Errori tipici
+
+- **Cambiare la coordinata sbagliata.** Con un asse verticale cambia la $x$.
+- **Cambiare solo il segno.** Vale quando l’asse passa per l’origine, non sempre.
+- **Scambiare l’ordine di due trasformazioni.** Il risultato può cambiare.
+- **Confondere orario e antiorario.** L’antiorario va dall’asse $x$ positivo verso l’asse $y$ positivo.

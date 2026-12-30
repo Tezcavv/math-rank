@@ -1,0 +1,12 @@
+{
+  "avanti": "Una macchina prende un numero, lo moltiplica per ${{a}}$ e poi aggiunge ${{b}}$. Entra ${{n}}$. Quale numero esce?",
+  "avanti.sol": "Segui l’ordine. Prima la moltiplicazione: ${{n}} \\cdot {{a}} = {{p}}$.\n\nPoi l’addizione: ${{p}} + {{b}} = {{valore}}$",
+  "erano": "Una macchina moltiplica per ${{a}}$ il numero che entra. È uscito ${{esce}}$. Quale numero era entrato?",
+  "erano.sol": "Per tornare indietro usa l’operazione contraria: la divisione.\n\n${{esce}} : {{a}} = {{valore}}$",
+  "divide": "Una macchina divide per ${{a}}$ il numero che entra. È uscito ${{esce}}$. Quale numero era entrato?",
+  "divide.sol": "Per tornare indietro usa l’operazione contraria: la moltiplicazione.\n\n${{esce}} \\cdot {{a}} = {{valore}}$",
+  "due": "Una macchina prende un numero, lo moltiplica per ${{a}}$ e poi aggiunge ${{b}}$. È uscito ${{esce}}$. Quale numero era entrato?",
+  "due.sol": "Torna indietro partendo dall’**ultima** operazione. Togli quello che era stato aggiunto: ${{esce}} - {{b}} = {{p}}$.\n\nPoi annulla la moltiplicazione: ${{p}} : {{a}} = {{valore}}$",
+  "regola": "Una macchina usa sempre la stessa regola: moltiplica per un numero e poi ne aggiunge un altro. Entra $1$ ed esce ${{e1}}$; entra $2$ ed esce ${{e2}}$; entra $3$ ed esce ${{e3}}$. Se entra ${{n}}$, che cosa esce?",
+  "regola.sol": "Quando il numero che entra aumenta di $1$, quello che esce aumenta di ${{e2}} - {{e1}} = {{a}}$: la macchina moltiplica per ${{a}}$. Con $1$ farebbe ${{a}}$, ma esce ${{e1}}$: poi aggiunge ${{e1}} - {{a}} = {{b}}$.\n\nCon ${{n}}$: ${{n}} \\cdot {{a}} + {{b}} = {{p}} + {{b}} = {{valore}}$"
+}

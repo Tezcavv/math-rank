@@ -1,0 +1,67 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figura, poligono, segmento } from '../../../src/exercises/figure';
+
+## L’idea
+
+Due triangoli sono **congruenti** se si possono sovrapporre esattamente: stessi lati, stessi angoli. Per esserne sicuri non serve controllare tutte e sei le misure. Bastano tre misure, quelle giuste.
+
+- **Primo criterio**: due lati e l’angolo **compreso** tra loro.
+- **Secondo criterio**: un lato e due angoli, nelle stesse posizioni.
+- **Terzo criterio**: tre lati.
+
+Tre angoli invece non bastano: fissano la forma, non la grandezza.
+
+Quando due triangoli sono congruenti, tutto il resto è uguale di conseguenza. È questo che rende utili i criteri: con tre informazioni se ne ottengono altre tre.
+
+## Esempi svolti
+
+### Lati corrispondenti
+
+{/* verifica: 5 */}
+
+ABC e DEF sono congruenti, con i vertici nello stesso ordine. AB misura $3x + 2$ e DE misura $17$. A corrisponde a D e B a E, quindi:
+
+$$
+3x + 2 = 17
+$$
+
+$$
+x = 5
+$$
+
+### Il triangolo isoscele
+
+<Disegno figura={figura('Triangolo isoscele ABC con l’altezza AH tratteggiata.', poligono([[0, 0], [1.4, 0], [0.7, 1.3]], { vertici: ['B', 'C', 'A'] }), segmento([0.7, 0], [0.7, 1.3], true))} />
+
+Se AB e AC sono uguali, l’altezza da A forma due triangoli congruenti. Da qui seguono tre fatti: gli angoli in B e in C sono uguali, l’altezza cade nel punto medio di BC, e divide a metà l’angolo in A.
+
+Vale anche il contrario: se due angoli sono uguali, il triangolo è isoscele.
+
+Con AB di $13$ cm e il perimetro di $36$ cm, la base è $36 - 26 = 10$ cm. Metà base:
+
+$$
+10 : 2 = 5
+$$
+
+### Due triangoli isosceli insieme
+
+<Disegno figura={figura('Triangolo ABC con D sul lato BC; AD, BD e AC sono uguali.', poligono([[0, 0], [2.2, 0], [1.6, 0.95]], { vertici: ['B', 'C', 'A'], angoli: ['30°'] }), segmento([1.08, 0], [1.6, 0.95]))} />
+
+D sta su BC, e AD, BD e AC sono uguali. L’angolo in B è di $30$°. Anche BAD è di $30$°, perché ABD è isoscele. L’angolo ADC è esterno ad ABD:
+
+$$
+30 + 30 = 60
+$$
+
+Anche ACD è isoscele, quindi l’angolo in C è di $60$°. L’angolo BAC è:
+
+$$
+180 - 30 - 60 = 90
+$$
+
+## Errori tipici
+
+- **Usare un angolo non compreso.** Due lati e un angolo qualsiasi non bastano: possono esistere due triangoli diversi.
+- **Accoppiare i lati sbagliati.** L’ordine delle lettere dice quale vertice corrisponde a quale.
+- **Fidarsi del disegno.** Due lati che sembrano uguali non lo sono finché non c’è un motivo.
+- **Fermarsi a $x$** quando la domanda chiede una lunghezza.

@@ -1,0 +1,70 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figura, poligono, segmento, scritta } from '../../../src/exercises/figure';
+
+## L’idea
+
+Due triangoli sono **simili** se hanno la stessa forma. Per esserne sicuri basta uno di questi **criteri**:
+
+- **due angoli** uguali (il terzo lo è di conseguenza);
+- due lati in proporzione e l’angolo compreso uguale;
+- tre lati in proporzione.
+
+Il primo è il più usato: basta trovare angoli uguali, per esempio grazie a rette parallele o ad angoli opposti al vertice.
+
+<Disegno figura={figura('I segmenti AC e BD si incrociano in O; AB è parallelo a CD e si formano due triangoli simili.', poligono([[0, 1.2], [1, 0.55], [1.1, 1.4]]), poligono([[1, 0.55], [2.2, -0.23], [0.88, -0.47]]), scritta('A', [0, 1.2], [-0.9, 0]), scritta('B', [1.1, 1.4], [0.7, 0.7]), scritta('O', [1, 0.55], [1.2, 0.1]), scritta('C', [2.2, -0.23], [0.9, 0]), scritta('D', [0.88, -0.47], [-0.7, -0.7]))} />
+
+Se AB è parallelo a CD, i triangoli OAB e OCD sono simili. Con AO di $6$ cm, OC di $9$ cm e AB di $4$ cm:
+
+$$
+9 \cdot 4 : 6 = 6
+$$
+
+CD misura $6$ cm.
+
+## Esempi svolti
+
+### Lati e aree
+
+Se i lati sono nel rapporto $\frac{3}{2}$, le aree sono nel rapporto del **quadrato**.
+
+$$
+\left(\frac{3}{2}\right)^2 = \frac{9}{4}
+$$
+
+Con un’area di $20$ centimetri quadrati, l’altra è $20 \cdot \frac{9}{4} = 45$.
+
+### Un triangolo tagliato da una parallela
+
+<Disegno figura={figura('Triangolo ABC tagliato dalla parallela DE a BC.', poligono([[0, 0], [2, 0], [0.8, 1.5]], { vertici: ['B', 'C', 'A'] }), segmento([0.267, 0.5], [1.6, 0.5]), scritta('D', [0.267, 0.5], [-0.9, 0]), scritta('E', [1.6, 0.5], [0.9, 0]))} />
+
+AD misura $4$ cm, DB $2$ cm, e tutto il triangolo ha area $36$. Il rapporto tra i lati è tra AD e **tutto** AB: $\frac{4}{6} = \frac{2}{3}$. Quello tra le aree è $\frac{4}{9}$.
+
+$$
+36 \cdot \frac{4}{9} = 16
+$$
+
+Il trapezio sotto è la differenza: $36 - 16 = 20$.
+
+### Un quadrato in un triangolo
+
+{/* verifica: 4 */}
+
+Un triangolo ha base $12$ cm e altezza $6$ cm. Dentro c’è un quadrato appoggiato sulla base, con lato $x$. Sopra resta un triangolo simile, con base $x$ e altezza $6 - x$.
+
+$$
+6x = 12 \cdot (6 - x)
+$$
+
+$$
+18x = 72
+$$
+
+$$
+x = 4
+$$
+
+## Errori tipici
+
+- **Confrontare AD con DB per trovare il rapporto tra i triangoli.** I triangoli sono ADE e ABC, quindi servono AD e AB.
+- **Usare lo stesso rapporto per lati e aree.** Per le aree va elevato al quadrato.
+- **Accoppiare i lati a occhio.** Si corrispondono quelli di fronte ad angoli uguali. Nella figura a farfalla OA corrisponde a OC, non a OD.

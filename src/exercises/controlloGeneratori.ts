@@ -61,6 +61,7 @@ export function provaArgomento(id: string) {
       for (const esercizio of esercizi) {
         const problemi = [
           ...scrittura(esercizio),
+          ...disegno(esercizio),
           ...accettazione(esercizio),
           ...consegna(esercizio),
           ...passaggi(esercizio),
@@ -103,6 +104,21 @@ function scrittura({ testo, soluzione }: Esercizio): string[] {
     }
   }
   if ((tutto.match(/\$/g) ?? []).length % 2 === 1) problemi.push('un $ non è chiuso');
+  return problemi;
+}
+
+/** Il disegno sta nel riquadro e si può capire anche senza vederlo. */
+function disegno({ figura }: Esercizio): string[] {
+  if (!figura) return [];
+  const { larghezza, altezza, descrizione, elementi } = figura;
+  const problemi: string[] = [];
+  if (descrizione.length < 10 || /[$\\{}]|undefined|NaN/.test(descrizione)) problemi.push(`descrizione: ${descrizione}`);
+  for (const elemento of elementi) {
+    const punti = 'punti' in elemento ? elemento.punti : [elemento.tipo === 'ellisse' ? elemento.centro : elemento.in];
+    const dentro = punti.every(([x, y]) => x >= 0 && x <= larghezza && y >= 0 && y <= altezza);
+    if (!dentro) problemi.push(`fuori dal disegno: ${JSON.stringify(elemento)}`);
+    if (elemento.tipo === 'testo' && /[$\\{}]|undefined|NaN/.test(elemento.testo)) problemi.push(`scritta: ${elemento.testo}`);
+  }
   return problemi;
 }
 

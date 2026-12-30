@@ -1,0 +1,18 @@
+{
+  "traslazione": "Una traslazione porta il punto A {{a}} in {{fine}}. In quale punto porta B {{b}}? Scrivi le due coordinate separate da un punto e virgola.",
+  "traslazione.sol": "Tutti i punti si spostano allo stesso modo. La $x$ cambia di ${{fx}} - {{ax}} = {{dx}}$, la $y$ di ${{fy}} - {{ay}} = {{dy}}$.\n\n$x = {{bx}} + {{pdx}} = {{x}}$\n\n$y = {{by}} + {{pdy}} = {{y}}$",
+  "verticale": "Qual è il simmetrico del punto P {{p}} rispetto alla retta verticale formata dai punti con ascissa ${{k}}$? Scrivi le due coordinate separate da un punto e virgola.",
+  "verticale.sol": "La $y$ non cambia. La retta sta a metà tra P e il suo simmetrico: la nuova $x$ è il doppio di quella della retta, meno quella di P.\n\n$x = 2 \\cdot {{k}} - {{px}} = {{x}}$\n\n$y = {{y}}$",
+  "orizzontale": "Qual è il simmetrico del punto P {{p}} rispetto alla retta orizzontale formata dai punti con ordinata ${{k}}$? Scrivi le due coordinate separate da un punto e virgola.",
+  "orizzontale.sol": "La $x$ non cambia. La retta sta a metà tra P e il suo simmetrico: la nuova $y$ è il doppio di quella della retta, meno quella di P.\n\n$x = {{x}}$\n\n$y = 2 \\cdot {{k}} - {{py}} = {{y}}$",
+  "centrale": "Qual è il simmetrico del punto P {{p}} rispetto al punto C {{c}}? Scrivi le due coordinate separate da un punto e virgola.",
+  "centrale.sol": "C è il punto medio tra P e il suo simmetrico: ogni nuova coordinata è il doppio di quella di C, meno quella di P.\n\n$x = 2 \\cdot {{cx}} - {{px}} = {{x}}$\n\n$y = 2 \\cdot {{cy}} - {{py}} = {{y}}$",
+  "bisettrice": "Qual è il simmetrico del punto P {{p}} rispetto alla bisettrice del primo e terzo quadrante, cioè la retta dei punti con ascissa e ordinata uguali? Scrivi le due coordinate separate da un punto e virgola.",
+  "bisettrice.sol": "Questa simmetria scambia i due assi, quindi scambia le due coordinate.\n\n$x = {{x}}$\n\n$y = {{y}}$",
+  "rotazione": "Il punto P {{p}} ruota di $90$° in senso **antiorario** intorno all’origine. Dove arriva? Scrivi le due coordinate separate da un punto e virgola.",
+  "rotazione.sol": "Con un quarto di giro antiorario il semiasse positivo delle $x$ va su quello delle $y$, e quello positivo delle $y$ sul semiasse negativo delle $x$. La vecchia $y$, cambiata di segno, diventa la nuova $x$; la vecchia $x$ diventa la nuova $y$.\n\n$x = -{{py}} = {{x}}$\n\n$y = {{y}}$",
+  "dueAssi": "Il punto P {{p}} si trasforma prima con la simmetria rispetto alla retta verticale di ascissa ${{a}}$, poi con quella rispetto alla retta verticale di ascissa ${{b}}$. Dove arriva? Scrivi le due coordinate separate da un punto e virgola.",
+  "dueAssi.sol": "La $y$ non cambia mai. Dopo la prima simmetria l’ascissa è $2 \\cdot {{a}} - {{px}} = {{mezzo}}$. Dopo la seconda:\n\n$x = 2 \\cdot {{b}} - {{pm}} = {{x}}$\n\n$y = {{py}}$\n\nIn tutto è una traslazione orizzontale di ${{d}}$, il doppio della distanza tra le due rette.",
+  "ruotaCentro": "Il punto P {{p}} ruota di $90$° in senso **antiorario** intorno al punto C {{c}}. Dove arriva? Scrivi le due coordinate separate da un punto e virgola.",
+  "ruotaCentro.sol": "Guarda P a partire da C: in orizzontale ${{px}} - {{pcx}} = {{u}}$, in verticale ${{py}} - {{pcy}} = {{v}}$. Con un quarto di giro antiorario questi spostamenti diventano ${{meno}}$ in orizzontale e ${{u}}$ in verticale. Riparti da C.\n\n$x = {{cx}} + {{pmeno}} = {{x}}$\n\n$y = {{cy}} + {{pu}} = {{y}}$"
+}

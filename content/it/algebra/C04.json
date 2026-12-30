@@ -1,0 +1,12 @@
+{
+  "manca": "Quale numero manca? ${{lista}}$",
+  "avanti.sol": "Il salto è ${{b}} - {{a}} = {{d}}$, sempre uguale.\n\n${{prima}} + {{d}} = {{valore}}$",
+  "indietro.sol": "I numeri diminuiscono: il salto è ${{a}} - {{b}} = {{d}}$, sempre uguale.\n\n${{prima}} - {{d}} = {{valore}}$",
+  "prossimo": "Quale numero viene dopo? ${{lista}} ;\\; \\ldots$",
+  "doppio.sol": "I salti non sono uguali: ogni numero è il **doppio** del precedente.\n\n$2 \\cdot {{ultimo}} = {{valore}}$",
+  "meta.sol": "I salti non sono uguali: ogni numero è la **metà** del precedente.\n\n${{ultimo}} : 2 = {{valore}}$",
+  "posto": "Una sequenza comincia da ${{a}}$ e aumenta ogni volta di ${{d}}$. Qual è il numero al posto ${{posto}}$? (Il posto $1$ è ${{a}}$.)",
+  "posto.sol": "Per arrivare al posto ${{posto}}$ partendo dal primo servono ${{salti}}$ salti, non ${{posto}}$. In tutto: ${{salti}} \\cdot {{d}} = {{tot}}$.\n\n${{a}} + {{tot}} = {{valore}}$",
+  "lontano": "La sequenza continua con la stessa regola: ${{lista}} ;\\; \\ldots$ Qual è il numero al posto ${{posto}}$?",
+  "lontano.sol": "Scriverli tutti è lungo. Ogni salto è di ${{d}}$ e dal primo al posto ${{posto}}$ i salti sono ${{salti}}$: ${{salti}} \\cdot {{d}} = {{tot}}$.\n\n${{a}} + {{tot}} = {{valore}}$"
+}

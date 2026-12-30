@@ -1,0 +1,66 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figura, parallelepipedo } from '../../../src/exercises/figure';
+
+## L’idea
+
+Un solido occupa spazio in tre direzioni: lunghezza, larghezza, altezza. Una scatola ha:
+
+- $6$ **facce**, i rettangoli che la chiudono;
+- $12$ **spigoli**, i segmenti in cui due facce si incontrano;
+- $8$ **vertici**, le punte.
+
+Il **volume** dice quanto spazio occupa. Si misura contando quanti cubetti uguali contiene.
+
+<Disegno figura={figura('Una scatola di 5 cm per 4 cm per 3 cm.', parallelepipedo(5, 4, 3, ['5 cm', '4 cm', '3 cm']))} />
+
+Lo strato in basso contiene $5 \cdot 4 = 20$ cubetti con il lato di $1$ cm. Gli strati sono $3$.
+
+$$
+20 \cdot 3 = 60
+$$
+
+Il volume è $60$ **centimetri cubi** (cm³).
+
+## Esempi svolti
+
+### Il filo per gli spigoli
+
+Quanto filo serve per costruire lo scheletro della stessa scatola? Gli spigoli sono $4$ per ogni misura.
+
+$$
+4 \cdot (5 + 4 + 3) = 4 \cdot 12 = 48
+$$
+
+### Quanti litri
+
+Un litro occupa un cubo con il lato di $10$ cm, cioè $10 \cdot 10 \cdot 10 = 1000$ centimetri cubi.
+
+Un acquario misura $50$ cm per $30$ cm per $40$ cm.
+
+$$
+50 \cdot 30 \cdot 40 = 60000
+$$
+
+$$
+60000 : 1000 = 60
+$$
+
+Contiene $60$ litri.
+
+### Dal volume all’altezza
+
+Una scatola ha il volume di $210$ centimetri cubi e la base di $7$ cm per $5$ cm.
+
+$$
+7 \cdot 5 = 35
+$$
+
+$$
+210 : 35 = 6
+$$
+
+## Errori tipici
+
+- **Sommare le tre misure.** $5 + 4 + 3$ non è un volume: si contano i cubetti, quindi si moltiplica.
+- **Contare solo i cubetti che si vedono.** Quelli all’interno e dietro ci sono anche se il disegno li nasconde.
+- **Pensare che $1$ litro siano $100$ centimetri cubi.** Sono $1000$.

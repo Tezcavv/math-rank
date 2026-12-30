@@ -1,0 +1,20 @@
+{
+  "triangolo": "triangolo",
+  "quadrato": "quadrato",
+  "rettangolo": "rettangolo",
+  "pentagono": "pentagono",
+  "esagono": "esagono",
+  "ettagono": "ettagono",
+  "ottagono": "ottagono",
+  "lati": "Disegni un {{f1}} e un {{f2}}, staccati tra loro. Quanti **lati** ci sono in tutto?",
+  "lati.fig": "Due figure staccate: un {{f1}} e un {{f2}}.",
+  "lati.sol": "I lati sono i segmenti che formano il contorno. Un {{f1}} ne ha ${{a}}$, un {{f2}} ne ha ${{b}}$.\n\n${{a}} + {{b}} = {{valore}}$",
+  "vertici": "Disegni un {{f1}}, un altro {{f1}} e un {{f2}}, staccati tra loro. Quanti **vertici** ci sono in tutto?",
+  "vertici.fig": "Tre figure staccate: due volte un {{f1}} e una volta un {{f2}}.",
+  "vertici.sol": "I vertici sono le punte, e una figura ne ha tanti quanti sono i lati. Un {{f1}} ne ha ${{a}}$, un {{f2}} ne ha ${{b}}$.\n\n${{a}} + {{a}} + {{b}} = {{valore}}$",
+  "cannucce": "Hai ${{n}}$ cannucce. Costruisci una figura usando una cannuccia per ogni lato e te ne avanzano ${{avanzo}}$. Quanti lati ha la figura?",
+  "cannucce.sol": "Le cannucce usate sono tante quanti i lati.\n\n${{n}} - {{avanzo}} = {{valore}}$",
+  "taglio": "Da un foglio a forma di {{f}} tagli via una punta, con un taglio dritto. Quanti lati ha adesso il foglio?",
+  "tagli": "Da un foglio a forma di {{f}} tagli via ${{tagli}}$ punte, ognuna con un piccolo taglio dritto. Quanti lati ha adesso il foglio?",
+  "tagli.sol": "Tagliando una punta non sparisce nessun lato: quelli vecchi si accorciano soltanto. In più, ogni taglio crea un lato nuovo.\n\n${{lati}} + {{tagli}} = {{valore}}$"
+}

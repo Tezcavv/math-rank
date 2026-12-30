@@ -1,0 +1,50 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figura, regolare, sposta } from '../../../src/exercises/figure';
+
+## L’idea
+
+Una figura piana è una parte di foglio chiusa da una linea. Quando la linea è fatta di tratti dritti, la figura si chiama **poligono**.
+
+- I tratti dritti sono i **lati**.
+- Le punte in cui due lati si incontrano sono i **vertici**.
+
+<Disegno figura={figura('Un triangolo, un quadrato e un esagono, uno accanto all’altro.', regolare(3), sposta(regolare(4), 2.4, 0), sposta(regolare(6), 4.9, 0))} />
+
+Girando intorno alla figura incontri un lato, un vertice, un lato, un vertice… Per questo i lati e i vertici sono sempre **in numero uguale**.
+
+Il nome dice quanti lati ci sono: triangolo $3$, quadrilatero $4$, pentagono $5$, esagono $6$, ettagono $7$, ottagono $8$.
+
+## Esempi svolti
+
+### Contare i lati di due figure
+
+Un pentagono e un triangolo staccati hanno in tutto:
+
+$$
+5 + 3 = 8
+$$
+
+### Contare i vertici
+
+Due quadrati e un esagono. Ogni quadrato ha $4$ vertici, l’esagono $6$.
+
+$$
+4 + 4 + 6 = 14
+$$
+
+### Tagliare le punte
+
+Da un foglio quadrato tagli via una punta. I quattro lati ci sono ancora, solo un po’ più corti. Il taglio ne ha creato uno nuovo.
+
+$$
+4 + 1 = 5
+$$
+
+Se tagli anche un’altra punta: $5 + 1 = 6$. Con tutte e quattro: $4 + 4 = 8$, un ottagono.
+
+## Errori tipici
+
+- **Pensare che tagliare una punta tolga un lato.** Ne aggiunge uno: prova con un foglio.
+- **Confondere lati e vertici.** Il lato è un tratto, il vertice è un punto.
+- **Contare due volte lo stesso lato.** Segna da dove parti e fai un solo giro.
+- **Dire che il cerchio è un poligono.** Il suo bordo è curvo: non ha lati né vertici.

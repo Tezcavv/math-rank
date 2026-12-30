@@ -1,0 +1,54 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figura, righello, segmento, scritta } from '../../../src/exercises/figure';
+
+## L’idea
+
+Misurare vuol dire contare **quante volte** una lunghezza scelta, l’unità, sta in quella da misurare. Sul righello l’unità è il centimetro, che si scrive cm.
+
+Non conta il numero su cui l’oggetto finisce, ma lo **spazio** tra dove comincia e dove finisce.
+
+<Disegno figura={figura('Un righello in centimetri con una matita dalla tacca 3 alla tacca 11.', righello(15, 3, 11))} />
+
+$$
+11 - 3 = 8
+$$
+
+La matita è lunga $8$ cm.
+
+## Esempi svolti
+
+### Mettere in fila
+
+Due nastri di $6$ cm e $7$ cm, uno dopo l’altro:
+
+$$
+6 + 7 = 13
+$$
+
+### Trovare un pezzo
+
+Un’asta di $15$ cm è divisa in tre pezzi. I primi due sono di $4$ cm e $5$ cm.
+
+<Disegno figura={figura('Un’asta di 15 cm divisa in tre pezzi: 4 cm, 5 cm e uno da trovare.', segmento([0, 0], [15, 0]), segmento([0, -0.3], [0, 0.3]), segmento([4, -0.3], [4, 0.3]), segmento([9, -0.3], [9, 0.3]), segmento([15, -0.3], [15, 0.3]), scritta('4 cm', [2, 0], [0, 1]), scritta('5 cm', [6.5, 0], [0, 1]), scritta('?', [12, 0], [0, 1]))} />
+
+$$
+4 + 5 = 9
+$$
+
+$$
+15 - 9 = 6
+$$
+
+### La stessa misura più volte
+
+Quattro mattonelle larghe $5$ cm, in fila:
+
+$$
+4 \cdot 5 = 20
+$$
+
+## Errori tipici
+
+- **Leggere solo il numero finale.** Vale solo se l’oggetto parte dallo zero.
+- **Partire dal bordo del righello.** Spesso lo zero è un po’ più avanti del bordo.
+- **Contare le tacche invece degli spazi.** Dalla tacca $3$ alla $5$ ci sono tre tacche, ma due centimetri.

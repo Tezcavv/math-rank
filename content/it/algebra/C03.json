@@ -1,0 +1,15 @@
+{
+  "piu": "Marco ha ${{a}}$ libri. Elena ne ha ${{d}}$ **in più** di Marco. Quanti libri ha Elena?",
+  "meno": "Marco ha ${{a}}$ libri. Elena ne ha ${{d}}$ **in meno** di Marco. Quanti libri ha Elena?",
+  "piu.sol": "Elena ha tanti libri quanti Marco, più altri ${{d}}$.\n\n${{a}} + {{d}} = {{valore}}$",
+  "meno.sol": "Elena ha tanti libri quanti Marco, ma ${{d}}$ le mancano.\n\n${{a}} - {{d}} = {{valore}}$",
+  "contrarioPiu": "Marco ha ${{a}}$ €, cioè ${{d}}$ € **in più** di Elena. Quanti euro ha Elena?",
+  "contrarioMeno": "Marco ha ${{a}}$ €, cioè ${{d}}$ € **in meno** di Elena. Quanti euro ha Elena?",
+  "contrarioPiu.sol": "Attenzione a chi ha di più: è Marco. Quindi Elena ha **meno** di ${{a}}$ €.\n\n${{a}} - {{d}} = {{valore}}$",
+  "contrarioMeno.sol": "Attenzione a chi ha di meno: è Marco. Quindi Elena ha **più** di ${{a}}$ €.\n\n${{a}} + {{d}} = {{valore}}$",
+  "insiemeLibri": "Marco ha ${{a}}$ libri. Elena ne ha ${{d}}$ in più di lui. Quanti libri hanno **insieme**?",
+  "insiemeEuro": "Marco spende ${{a}}$ €. Elena spende ${{d}}$ € più di lui. Quanti euro spendono **insieme**?",
+  "insieme.sol": "Prima trova la quantità di Elena: ${{a}} + {{d}} = {{b}}$.\n\nPoi metti insieme: ${{a}} + {{b}} = {{valore}}$",
+  "somma": "Marco ed Elena hanno insieme ${{totale}}$ €. Elena ne ha ${{d}}$ più di Marco. Quanti euro ha **Marco**?",
+  "somma.sol": "Togli la parte in più di Elena: ${{totale}} - {{d}} = {{doppio}}$. Adesso i due hanno la stessa quantità.\n\nMarco ne ha la metà: ${{doppio}} : 2 = {{valore}}$"
+}

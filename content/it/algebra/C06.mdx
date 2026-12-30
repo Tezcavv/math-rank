@@ -1,0 +1,56 @@
+## L’idea
+
+Immagina una macchina: entra un numero, la macchina fa sempre le stesse operazioni, esce un altro numero.
+
+Una macchina moltiplica per $3$ e poi aggiunge $5$. Se entra $4$:
+
+$$
+4 \cdot 3 + 5 = 12 + 5 = 17
+$$
+
+Si può anche andare **al contrario**: dal numero uscito a quello entrato. Ogni operazione ha la sua **inversa**, che la annulla.
+
+- L’inversa dell’addizione è la sottrazione, e viceversa.
+- L’inversa della moltiplicazione è la divisione, e viceversa.
+
+## Esempi svolti
+
+### Una sola operazione al contrario
+
+Una macchina moltiplica per $7$. È uscito $56$. Che cosa era entrato?
+
+$$
+56 : 7 = 8
+$$
+
+### Due operazioni al contrario
+
+Una macchina moltiplica per $4$ e poi aggiunge $9$. È uscito $37$.
+
+L’ultima cosa che ha fatto è aggiungere $9$: si annulla per prima.
+
+$$
+37 - 9 = 28
+$$
+
+$$
+28 : 4 = 7
+$$
+
+È come vestirsi: metti prima le calze e poi le scarpe, ma per spogliarti cominci dalle scarpe.
+
+### Scoprire la regola
+
+Entra $1$ ed esce $7$, entra $2$ ed esce $12$, entra $3$ ed esce $17$.
+
+Ogni volta che il numero che entra aumenta di $1$, quello che esce aumenta di $5$: la macchina moltiplica per $5$. Con $1$ farebbe $5$, ma esce $7$, quindi aggiunge $2$. Controlla con $3$:
+
+$$
+3 \cdot 5 + 2 = 17
+$$
+
+## Errori tipici
+
+- **Tornare indietro nello stesso ordine dell’andata.** Si comincia dall’**ultima** operazione.
+- **Ripetere le operazioni invece di invertirle.** Se la macchina aveva aggiunto, per tornare indietro si toglie.
+- **Provare la regola su un numero solo.** Con $1$ che diventa $7$ andrebbe bene anche «aggiungi $6$». Serve controllare anche gli altri.

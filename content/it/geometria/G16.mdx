@@ -1,0 +1,64 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figura, retteIncrociate, angoliVicini } from '../../../src/exercises/figure';
+
+## L’idea
+
+Conoscendo un solo angolo, spesso se ne trovano altri senza misurare.
+
+- Due angoli sono **complementari** se insieme fanno $90$°, un angolo retto.
+- Sono **supplementari** se insieme fanno $180$°, un angolo piatto.
+- Quando due rette si incrociano, gli angoli uno di fronte all’altro si dicono **opposti al vertice** e sono **uguali**.
+
+<Disegno figura={figura('Due rette che si incrociano formando angoli di 65, 115, 65 e 115 gradi.', retteIncrociate(65, ['65°', '115°', '65°', '115°']))} />
+
+Perché gli opposti sono uguali? L’angolo di $65$° e quello di $115$° formano una retta. Anche l’altro angolo di $65$° forma una retta con lo stesso angolo di $115$°. Tutti e due sono quindi:
+
+$$
+180 - 115 = 65
+$$
+
+## Esempi svolti
+
+### Uno è il triplo dell’altro
+
+Due angoli supplementari sono uno il triplo dell’altro. Il minore è una parte, il maggiore tre: in tutto quattro.
+
+$$
+180 : 4 = 45
+$$
+
+$$
+3 \cdot 45 = 135
+$$
+
+### Se si conosce la differenza
+
+Due angoli complementari differiscono di $20$°. Togli la differenza: restano due angoli uguali al minore.
+
+$$
+90 - 20 = 70
+$$
+
+$$
+70 : 2 = 35
+$$
+
+Il maggiore è $35 + 20 = 55$.
+
+### Parti proporzionali
+
+<Disegno figura={figura('Un angolo piatto diviso in tre angoli di 40, 60 e 80 gradi.', angoliVicini([40, 60, 80], ['40°', '60°', '80°']))} />
+
+Un angolo piatto è diviso in parti proporzionali a $2$, $3$ e $4$. Le parti uguali sono $9$.
+
+$$
+180 : 9 = 20
+$$
+
+Gli angoli misurano $2 \cdot 20 = 40$, $3 \cdot 20 = 60$ e $4 \cdot 20 = 80$ gradi.
+
+## Errori tipici
+
+- **Scambiare complementare e supplementare.** Il complementare completa l’angolo retto, il supplementare quello piatto.
+- **Dividere per il numero sbagliato di parti.** Se uno è il triplo dell’altro, le parti sono $4$, non $3$.
+- **Pensare che angoli vicini siano sempre supplementari.** Lo sono solo se i lati esterni formano una retta.

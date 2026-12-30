@@ -1,0 +1,16 @@
+{
+  "scatola": "Una scatola misura ${{a}}$ cm per ${{b}}$ cm per ${{c}}$ cm. Quanti cubetti di lato $1$ cm contiene?",
+  "scatola.fig": "Una scatola di {{a}} cm per {{b}} cm per {{c}} cm.",
+  "scatola.sol": "Uno strato contiene ${{a}} \\cdot {{b}} = {{p}}$ cubetti. Gli strati sono ${{c}}$.\n\n${{p}} \\cdot {{c}} = {{valore}}$",
+  "cubo": "Vuoi costruire con il filo di ferro lo scheletro di un cubo, con lo spigolo di ${{a}}$ cm. Quanti centimetri di filo servono?",
+  "cubo.sol": "Un cubo ha $12$ spigoli, tutti uguali.\n\n$12 \\cdot {{a}} = {{valore}}$",
+  "filo": "Vuoi costruire con il filo di ferro lo scheletro di una scatola di ${{a}}$ cm per ${{b}}$ cm per ${{c}}$ cm. Quanti centimetri di filo servono?",
+  "filo.fig": "Una scatola di {{a}} cm per {{b}} cm per {{c}} cm.",
+  "filo.sol": "Gli spigoli sono $12$: quattro per ogni misura. Somma le tre misure: ${{a}} + {{b}} + {{c}} = {{s}}$.\n\n$4 \\cdot {{s}} = {{valore}}$",
+  "acquario": "Un acquario misura ${{a}}$ cm per ${{b}}$ cm per ${{c}}$ cm. Quanti **litri** d’acqua contiene quando è pieno?",
+  "vasca": "Una cassetta misura ${{a}}$ cm per ${{b}}$ cm per ${{c}}$ cm. Quanti **litri** contiene, riempita fino al bordo?",
+  "litri.sol": "Il volume: ${{a}} \\cdot {{b}} \\cdot {{c}} = {{v}}$ centimetri cubi. Un litro occupa un cubo di $10$ cm di lato, cioè $1000$ centimetri cubi.\n\n${{v}} : 1000 = {{valore}}$",
+  "altezza": "Una scatola ha il volume di ${{v}}$ centimetri cubi. La base misura ${{a}}$ cm per ${{b}}$ cm. Quanti centimetri è alta?",
+  "altezza.fig": "Una scatola di volume {{v}} centimetri cubi, con la base di {{a}} cm per {{b}} cm e l’altezza da trovare.",
+  "altezza.sol": "L’area della base: ${{a}} \\cdot {{b}} = {{p}}$. Il volume è l’area della base per l’altezza, quindi si divide.\n\n${{v}} : {{p}} = {{valore}}$"
+}

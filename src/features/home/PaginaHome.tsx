@@ -10,7 +10,6 @@ import { nomeRank } from '../../ui/rank';
 import { Stemma } from '../../ui/Stemma';
 
 const IN_ARRIVO = [
-  { nome: 'geometria', simbolo: '△' },
   { nome: 'funzioni', simbolo: '∫' },
   { nome: 'dati', simbolo: 'σ' },
 ] as const;
@@ -25,7 +24,7 @@ export function PaginaHome({ progressi }: { progressi: Progressi }) {
         <SchedaMateria key={materia} materia={materia} progressi={progressi.materie[materia]} />
       ))}
       <h2 className="mt-10 mb-3 text-xl font-bold">{t('home.inArrivo')}</h2>
-      <ul className="grid grid-cols-3 gap-3 text-center text-sm">
+      <ul className="grid grid-cols-2 gap-3 text-center text-sm">
         {IN_ARRIVO.map(({ nome, simbolo }) => (
           <li key={nome} className="rounded-riquadro border border-bordo p-3 text-tenue">
             <Stemma divisione={null} simbolo={simbolo} className="mx-auto mb-2 h-16" />

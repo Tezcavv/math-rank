@@ -1,0 +1,17 @@
+{
+  "piramide": "Una piramide ha la base quadrata con il lato di ${{l}}$ cm ed è alta ${{h}}$ cm. Quanti centimetri cubi è il volume?",
+  "piramide.fig": "Una piramide a base quadrata con il lato di {{l}} cm e l’altezza di {{h}} cm.",
+  "piramide.sol": "Una piramide occupa un terzo del prisma con la stessa base e la stessa altezza. Area di base: ${{l}}^2 = {{base}}$. Il prisma: ${{base}} \\cdot {{h}} = {{p}}$.\n\n${{p}} : 3 = {{valore}}$",
+  "cono": "Un cono ha il raggio di base di ${{r}}$ cm e l’altezza di ${{h}}$ cm. Quanti centimetri cubi è il volume? Lascia $\\pi$ nel risultato.",
+  "cono.fig": "Un cono con il raggio di {{r}} cm e l’altezza di {{h}} cm.",
+  "cono.sol": "Un cono occupa un terzo del cilindro con la stessa base e la stessa altezza. Area di base: ${{base}}\\pi$. Il cilindro: ${{base}}\\pi \\cdot {{h}} = {{p}}$.\n\n${{p}} : 3 = {{valore}}$",
+  "superficieSfera": "Una sfera ha il raggio di ${{r}}$ cm. Quanti centimetri quadrati è la sua **superficie**? Lascia $\\pi$ nel risultato.",
+  "superficieSfera.sol": "La superficie della sfera è quattro volte l’area del cerchio con lo stesso raggio.\n\n$4\\pi \\cdot {{r}}^2 = 4\\pi \\cdot {{r2}} = {{valore}}$",
+  "sfera": "Una sfera ha il raggio di ${{r}}$ cm. Quanti centimetri cubi è il suo **volume**? Lascia $\\pi$ nel risultato.",
+  "sfera.fig": "Una sfera con il raggio di {{r}} cm.",
+  "sfera.sol": "Il volume della sfera è $\\frac{4}{3}\\pi$ per il cubo del raggio. Il cubo del raggio: ${{r}}^3 = {{r3}}$.\n\n$\\frac{4}{3}\\pi \\cdot {{r3}} = {{valore}}$",
+  "laterale": "Una piramide regolare ha la base quadrata con il lato di ${{l}}$ cm ed è alta ${{h}}$ cm. Quanti centimetri quadrati è la superficie **laterale**?",
+  "laterale.sol": "Serve l’altezza delle facce, l’apotema. È l’ipotenusa di un triangolo rettangolo con cateti l’altezza e metà lato, ${{l}} : 2 = {{a}}$ cm. ${{h}}^2 + {{a}}^2 = {{s}}$, quindi l’apotema è $\\sqrt{{{s}}} = {{c}}$ cm.\n\nOgni faccia è un triangolo: ${{l}} \\cdot {{c}} : 2 = {{faccia}}$. Le facce sono quattro.\n\n$4 \\cdot {{faccia}} = {{valore}}$",
+  "lateraleCono": "Un cono ha il raggio di base di ${{r}}$ cm ed è alto ${{h}}$ cm. Quanti centimetri quadrati è la superficie **laterale**? Lascia $\\pi$ nel risultato.",
+  "lateraleCono.sol": "Serve l’apotema, il segmento dalla punta al bordo della base. È l’ipotenusa di un triangolo rettangolo: ${{h}}^2 + {{r}}^2 = {{s}}$, quindi misura $\\sqrt{{{s}}} = {{c}}$ cm.\n\nLa superficie laterale è $\\pi$ per il raggio per l’apotema: $\\pi \\cdot {{r}} \\cdot {{c}} = {{valore}}\\pi$"
+}

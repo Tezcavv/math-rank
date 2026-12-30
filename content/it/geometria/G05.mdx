@@ -1,0 +1,52 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figura, segmento, puntoCon, poligono, triangoloRettangolo, sposta } from '../../../src/exercises/figure';
+
+## L’idea
+
+- Una **retta** è una linea dritta che non finisce, né da una parte né dall’altra.
+- Un **segmento** è un pezzo di retta tra due punti, gli estremi. Si può misurare.
+- Più segmenti uno dopo l’altro, con direzioni diverse, formano una **linea spezzata**.
+
+Quando due linee si incontrano formano degli angoli. L’angolo **retto** è quello dell’angolo di un foglio: si segna con un quadratino.
+
+<Disegno figura={figura('Un rettangolo con quattro angoli retti e un triangolo rettangolo con uno.', poligono([[0, 0], [1.6, 0], [1.6, 1], [0, 1]], { retti: [0, 1, 2, 3] }), sposta(triangoloRettangolo(1.3, 1), 2.3, 0))} />
+
+Un rettangolo ha $4$ angoli retti. Un triangolo ne può avere al massimo uno, e allora si chiama triangolo rettangolo.
+
+## Esempi svolti
+
+### Lunghezza di una spezzata
+
+Tre segmenti di $12$ cm, $9$ cm e $15$ cm:
+
+$$
+12 + 9 + 15 = 36
+$$
+
+### Punti in fila
+
+Segni $5$ punti su una retta, ognuno a $4$ cm dal precedente. Quanto dista l’ultimo dal primo? Gli spazi tra $5$ punti sono $5 - 1 = 4$.
+
+$$
+4 \cdot 4 = 16
+$$
+
+### Il punto a metà
+
+<Disegno figura={figura('Un segmento AB con il punto a metà M; C è tra M e B.', segmento([0, 0], [4, 0]), puntoCon('A', [0, 0], [0, 1]), puntoCon('M', [2, 0], [0, 1]), puntoCon('C', [3, 0], [0, 1]), puntoCon('B', [4, 0], [0, 1]))} />
+
+AB è lungo $20$ cm, M sta a metà e C è a $5$ cm da M. Quanto misura AC?
+
+$$
+20 : 2 = 10
+$$
+
+$$
+10 + 5 = 15
+$$
+
+## Errori tipici
+
+- **Contare i punti al posto degli spazi.** Tra $5$ punti ci sono $4$ spazi.
+- **Pensare che un angolo retto debba essere «dritto» sul foglio.** Resta retto anche se il disegno è ruotato.
+- **Voler misurare una retta.** Non ha una fine: si misurano i segmenti.

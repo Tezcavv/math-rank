@@ -4,6 +4,7 @@ import type { Esercizio } from '../exercises';
 import { verifica, type RispostaAttesa } from '../exercises/verifica';
 import { t } from '../i18n';
 import { CampoRisposta } from './CampoRisposta';
+import { Disegno } from './Disegno';
 import { Pulsante } from './Pulsante';
 import { TestoConFormule } from './TestoConFormule';
 
@@ -66,6 +67,7 @@ export function RiquadroDomanda({ esercizio, onEsito, dopo = 'soluzione', riepil
       <div className="text-lg">
         <TestoConFormule testo={esercizio.testo} />
       </div>
+      {esercizio.figura && <Disegno figura={esercizio.figura} />}
 
       {esito === null ? (
         <>

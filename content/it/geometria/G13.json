@@ -1,0 +1,22 @@
+{
+  "piatto": "Un piatto rotondo",
+  "tavolo": "Un tavolo rotondo",
+  "ruota": "Una ruota",
+  "diametro": "{{oggetto}} ha il raggio di ${{r}}$ cm. Quanti centimetri misura il diametro?",
+  "diametro.fig": "Un cerchio con il raggio di {{r}} cm.",
+  "diametro.sol": "Il diametro attraversa tutto il cerchio passando dal centro: è due volte il raggio.\n\n$2 \\cdot {{r}} = {{d}}$",
+  "raggio": "{{oggetto}} ha il diametro di ${{d}}$ cm. Quanti centimetri misura il raggio?",
+  "raggio.fig": "Un cerchio con il diametro di {{d}} cm.",
+  "raggio.sol": "Il raggio va dal centro al bordo: è la metà del diametro.\n\n${{d}} : 2 = {{r}}$",
+  "circonferenza": "Un cerchio ha il diametro di ${{d}}$ cm. Quanti centimetri misura la circonferenza? Usa $3{,}14$ al posto di $\\pi$.",
+  "circonferenza.sol": "La circonferenza è circa $3{,}14$ volte il diametro.\n\n${{d}} \\cdot 3{,}14 = {{valore}}$",
+  "circonferenzaRaggio": "Un cerchio ha il raggio di ${{r}}$ cm. Quanti centimetri misura la circonferenza? Usa $3{,}14$ al posto di $\\pi$.",
+  "circonferenzaRaggio.sol": "Serve il diametro: $2 \\cdot {{r}} = {{d}}$ cm. La circonferenza è circa $3{,}14$ volte il diametro.\n\n${{d}} \\cdot 3{,}14 = {{valore}}$",
+  "giri": "La ruota di una bici ha il diametro di ${{d}}$ cm. Quanti **metri** percorre in ${{giri}}$ giri? Usa $3{,}14$ al posto di $\\pi$.",
+  "giri.sol": "A ogni giro la bici avanza di una circonferenza: ${{d}} \\cdot 3{,}14 = {{c}}$ cm. In ${{giri}}$ giri: ${{c}} \\cdot {{giri}} = {{tot}}$ cm.\n\nIn metri: ${{tot}} : 100 = {{valore}}$",
+  "contrario": "Una circonferenza misura ${{c}}$ cm. Quanti centimetri misura il diametro? Usa $3{,}14$ al posto di $\\pi$.",
+  "contrario.sol": "La circonferenza è $3{,}14$ volte il diametro: per tornare indietro si divide.\n\n${{c}} : 3{,}14 = {{valore}}$",
+  "pista": "Una pista è formata da due tratti dritti di ${{l}}$ m e da due semicerchi con il diametro di ${{d}}$ m. Quanti metri misura un giro? Usa $3{,}14$ al posto di $\\pi$.",
+  "pista.fig": "Una pista: due tratti dritti di {{l}} m uniti da due semicerchi con il diametro di {{d}} m.",
+  "pista.sol": "I due semicerchi insieme formano una circonferenza intera: ${{d}} \\cdot 3{,}14 = {{c}}$ m. I tratti dritti sono $2 \\cdot {{l}} = {{p}}$ m.\n\n${{p}} + {{c}} = {{valore}}$"
+}

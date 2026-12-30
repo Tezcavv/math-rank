@@ -1,0 +1,17 @@
+{
+  "moltiplicoPiu": "Penso un numero. Lo moltiplico per ${{a}}$, poi aggiungo ${{b}}$. Ottengo ${{esce}}$. Quale numero ho pensato?",
+  "moltiplicoMeno": "Penso un numero. Lo moltiplico per ${{a}}$, poi tolgo ${{b}}$. Ottengo ${{esce}}$. Quale numero ho pensato?",
+  "moltiplico.sol": "Torna indietro, dall’ultima operazione alla prima, usando ogni volta quella contraria: ${{p1}}$.\n\nPoi ${{p2}}$",
+  "divido": "Penso un numero. Lo divido per ${{a}}$, poi aggiungo ${{b}}$. Ottengo ${{esce}}$. Quale numero ho pensato?",
+  "divido.sol": "Torna indietro, dall’ultima operazione alla prima: ${{p1}}$.\n\nIl numero era stato diviso, quindi ora si moltiplica: ${{p2}}$",
+  "tre": "Penso un numero. Aggiungo ${{a}}$, moltiplico il risultato per ${{b}}$ e infine tolgo ${{c}}$. Ottengo ${{esce}}$. Quale numero ho pensato?",
+  "tre.sol": "Torna indietro un passo alla volta, cominciando dall’ultimo.\n\n${{p1}}$\n\n${{p2}}$\n\n${{p3}}$",
+  "volte.2": "doppio",
+  "volte.3": "triplo",
+  "volte.4": "quadruplo",
+  "volte.5": "quintuplo",
+  "multiplo": "Penso un numero. Gli sommo il suo {{nome}} e ottengo ${{tot}}$. Quale numero ho pensato?",
+  "multiplo.sol": "Il numero è una parte, l’altro addendo sono ${{k}}$ parti uguali. In tutto le parti sono $1 + {{k}} = {{parti}}$.\n\n${{tot}} : {{parti}} = {{valore}}$",
+  "multiploPiu": "Penso un numero. Gli sommo il suo {{nome}} e poi ancora ${{b}}$. Ottengo ${{tot}}$. Quale numero ho pensato?",
+  "multiploPiu.sol": "Togli l’ultima aggiunta: ${{esce}} - {{b}} = {{tot}}$.\n\nRestano il numero, che è una parte, e altre ${{k}}$ parti uguali: in tutto $1 + {{k}} = {{parti}}$.\n\n${{tot}} : {{parti}} = {{valore}}$"
+}

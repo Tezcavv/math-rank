@@ -1,0 +1,15 @@
+{
+  "tabella": "Un noleggio costa ${{c1}}$ € per $1$ ora, ${{c2}}$ € per $2$ ore, ${{c3}}$ € per $3$ ore, e continua con la stessa regola. Quanti euro costa per ${{n}}$ ore?",
+  "tabella.sol": "Ogni ora in più costa ${{c2}} - {{c1}} = {{a}}$ €. La prima costa ${{c1}}$ €, quindi c’è una quota fissa di ${{c1}} - {{a}} = {{b}}$ €.\n\nPer ${{n}}$ ore: ${{n}} \\cdot {{a}} + {{b}} = {{p}} + {{b}} = {{valore}}$",
+  "bici": "Per noleggiare una bici si pagano ${{f}}$ € fissi più ${{p}}$ € per ogni ora. Quanti euro costano ${{h}}$ ore?",
+  "taxi": "Una corsa in taxi costa ${{f}}$ € fissi più ${{p}}$ € per ogni chilometro. Quanti euro costa una corsa di ${{h}}$ km?",
+  "quota.sol": "La parte che cambia: ${{p}} \\cdot {{h}} = {{tot}}$ €. La parte fissa si paga una volta sola.\n\n${{f}} + {{tot}} = {{valore}}$",
+  "quante": "Per noleggiare una bici si pagano ${{f}}$ € fissi più ${{p}}$ € per ogni ora. Hai speso ${{tot}}$ €. Quante ore hai noleggiato la bici?",
+  "quante.sol": "Togli la parte fissa: ${{tot}} - {{f}} = {{resto}}$ €. Quello che resta è il costo delle ore.\n\n${{resto}} : {{p}} = {{valore}}$",
+  "fila": "Con degli stuzzicadenti costruisci una fila di {{figure}}, uno attaccato all’altro: due vicini hanno un lato in comune. Per $1$ servono ${{s1}}$ stuzzicadenti, per $2$ ne servono ${{s2}}$, per $3$ ne servono ${{s3}}$. Quanti ne servono per ${{n}}$?",
+  "f.3": "triangoli",
+  "f.4": "quadrati",
+  "f.5": "pentagoni",
+  "f.6": "esagoni",
+  "fila.sol": "Ogni figura aggiunge ${{d}}$ stuzzicadenti. Solo la prima ne ha bisogno di uno in più, per cominciare.\n\nPer ${{n}}$ figure: ${{n}} \\cdot {{d}} = {{tot}}$, più quello iniziale: ${{tot}} + 1 = {{valore}}$"
+}

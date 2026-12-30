@@ -1,5 +1,5 @@
 import { stesseSoluzioni } from './disequazione';
-import { incognite, leggi, NonInterpretabile, type Espressione, type MotivoIlleggibile } from './espressione';
+import { incognite, leggi, PI_GRECO, NonInterpretabile, type Espressione, type MotivoIlleggibile } from './espressione';
 import { haForma, type Forma } from './forme';
 import { aNumero, daDecimale, opposto, razionale, somma, type Razionale } from './razionale';
 import { equivalenti, valuta } from './valuta';
@@ -56,6 +56,7 @@ function confronta(attesa: RispostaAttesa, risposta: string): EsitoVerifica {
       return esito(equivalenti(leggiValore(senzaPercento(attesa, risposta), attesa.incognita), leggi(attesa.valore)));
     case 'forma': {
       const data = leggiValore(senzaPercento(attesa, risposta), attesa.incognita);
+      if (attesa.forma.tipo === 'pi-greco' && approssimaPi(data, leggi(attesa.valore))) return { esito: 'forma-sbagliata' };
       if (!equivalenti(data, leggi(attesa.valore))) return esito(false);
       return haForma(data, attesa.forma) ? esito(true) : { esito: 'forma-sbagliata' };
     }
@@ -81,6 +82,21 @@ function confronta(attesa: RispostaAttesa, risposta: string): EsitoVerifica {
       return esito(tutteGiuste && tutteTrovate);
     }
   }
+}
+
+/** Vero per 78,5 al posto di 25π: il calcolo è giusto, ma π andava lasciato. */
+function approssimaPi(data: Espressione, attesa: Espressione): boolean {
+  if (incognite(data).size > 0) return false;
+  const conPi = (e: Espressione): Espressione =>
+    e.tipo === 'incognita' && e.nome === PI_GRECO
+      ? { tipo: 'numero', testo: String(Math.PI) }
+      : 'argomenti' in e
+        ? { ...e, argomenti: e.argomenti.map(conPi) }
+        : e;
+  const [dato, esatto] = [valuta(data), valuta(conPi(attesa))];
+  if (!dato || !esatto) return false;
+  const [a, b] = [dato, esatto].map((v) => ('esatto' in v ? aNumero(v.esatto) : v.reale)) as [number, number];
+  return Math.abs(a - b) <= 0.005 * Math.abs(b);
 }
 
 const CONFRONTI = new Set(['minore', 'minore-uguale', 'maggiore', 'maggiore-uguale', 'e', 'o']);

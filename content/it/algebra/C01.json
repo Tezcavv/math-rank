@@ -1,0 +1,10 @@
+{
+  "ripete": "I numeri si ripetono sempre nello stesso ordine. Quale viene dopo? ${{lista}} ;\\; \\ldots$",
+  "ripete1.sol": "Il gruppo che si ripete è ${{gruppo}}$: sono $3$ numeri. Due gruppi interi fanno $3 + 3 = 6$ numeri, poi si ricomincia.\n\nDel terzo gruppo c’è già il primo numero: serve il secondo, ${{valore}}$",
+  "ripete2.sol": "Il gruppo che si ripete è ${{gruppo}}$: sono $3$ numeri. Due gruppi interi fanno $3 + 3 = 6$ numeri, poi si ricomincia.\n\nDel terzo gruppo ci sono già i primi due numeri: serve il terzo, ${{valore}}$",
+  "buco": "Quale numero manca? ${{lista}}$",
+  "buco.sol": "Guarda due numeri vicini: si aumenta ogni volta di ${{d}}$. Fai lo stesso salto dal numero prima del buco.\n\n${{prima}} + {{d}} = {{valore}}$",
+  "prossimo": "Quale numero viene dopo? ${{lista}} ;\\; \\ldots$",
+  "salti.sol": "I salti non sono tutti uguali, ma si alternano: prima $+{{a}}$, poi $+{{b}}$, poi di nuovo $+{{a}}$. Adesso tocca a $+{{a}}$.\n\n${{ultimo}} + {{a}} = {{valore}}$",
+  "crescenti.sol": "Guarda i salti: $+{{s1}}$, $+{{s2}}$, $+{{s3}}$. Ogni salto è più grande di $1$ del precedente. Il prossimo è $+{{s4}}$.\n\n${{ultimo}} + {{s4}} = {{valore}}$"
+}

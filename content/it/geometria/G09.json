@@ -1,0 +1,18 @@
+{
+  "quadretti": "Un rettangolo occupa ${{b}}$ quadretti per lungo e ${{h}}$ per largo. Quanti quadretti contiene?",
+  "quadretti.fig": "Un rettangolo di quadretti, {{b}} per lungo e {{h}} per largo.",
+  "quadretti.sol": "Ci sono ${{h}}$ righe, ognuna con ${{b}}$ quadretti.\n\n${{h}} \\cdot {{b}} = {{valore}}$",
+  "rettangolo": "Un terreno rettangolare misura ${{b}}$ m per ${{h}}$ m. Quanti metri quadrati è la sua area?",
+  "rettangolo.fig": "Un rettangolo con i lati di {{b}} m e {{h}} m.",
+  "rettangolo.sol": "L’area del rettangolo si trova moltiplicando i due lati.\n\n${{b}} \\cdot {{h}} = {{valore}}$",
+  "quadrato": "Una piazza quadrata ha il lato di ${{b}}$ m. Quanti metri quadrati è la sua area?",
+  "quadrato.sol": "Nel quadrato i lati sono uguali.\n\n${{b}} \\cdot {{b}} = {{valore}}$",
+  "lato": "Una stanza rettangolare ha l’area di ${{area}}$ metri quadrati. Un lato misura ${{b}}$ m. Quanti metri misura l’altro?",
+  "lato.fig": "Un rettangolo di area {{area}} metri quadrati, con un lato di {{b}} m e l’altro da trovare.",
+  "lato.sol": "L’area è il prodotto dei due lati: per tornare indietro si divide.\n\n${{area}} : {{b}} = {{valore}}$",
+  "elle": "Un terreno a L si ottiene togliendo da un rettangolo di ${{b}}$ m per ${{h}}$ m un angolo rettangolare di ${{c}}$ m per ${{k}}$ m. Quanti metri quadrati è la sua area?",
+  "elle.fig": "Terreno a L: un rettangolo di {{b}} m per {{h}} m senza un angolo di {{c}} m per {{k}} m.",
+  "elle.sol": "Tutto il rettangolo: ${{b}} \\cdot {{h}} = {{tot}}$. La parte tolta: ${{c}} \\cdot {{k}} = {{via}}$.\n\n${{tot}} - {{via}} = {{valore}}$",
+  "piastrelle": "Un pavimento rettangolare misura ${{a}}$ m per ${{b}}$ m. Quante piastrelle quadrate di lato ${{l}}$ cm servono per coprirlo?",
+  "piastrelle.sol": "Metti tutto in centimetri: ${{ca}}$ per ${{cb}}$. Lungo un lato stanno ${{ca}} : {{l}} = {{n}}$ piastrelle, lungo l’altro ${{cb}} : {{l}} = {{m}}$.\n\n${{n}} \\cdot {{m}} = {{valore}}$"
+}

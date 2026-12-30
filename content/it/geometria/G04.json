@@ -1,0 +1,14 @@
+{
+  "lancetta": "Sono passate le ${{ore}}$ e la lancetta dei minuti, quella lunga, è sul ${{tacca}}$. Quanti minuti sono passati dopo le ${{ore}}$?",
+  "lancettaUna": "È passata l’una e la lancetta dei minuti, quella lunga, è sul ${{tacca}}$. Quanti minuti sono passati dopo l’una?",
+  "lancetta.fig": "Un orologio con la lancetta lunga sul numero {{tacca}}.",
+  "lancetta.sol": "Da un numero al successivo la lancetta lunga impiega $5$ minuti.\n\n${{tacca}} \\cdot 5 = {{valore}}$",
+  "durata": "Un programma comincia alle {{inizio}} e finisce alle {{fine}}. Quanti minuti dura?",
+  "stessa.sol": "L’ora è la stessa: basta la differenza tra i minuti.\n\n${{a}} - {{da}} = {{valore}}$",
+  "unaOra": "Un film dura $1$ ora e ${{minuti}}$ minuti. Quanti minuti dura in tutto?",
+  "inMinuti": "Un viaggio dura ${{ore}}$ ore e ${{minuti}}$ minuti. Quanti minuti dura in tutto?",
+  "inMinuti.sol": "Un’ora sono $60$ minuti: ${{ore}} \\cdot 60 = {{p}}$.\n\n${{p}} + {{minuti}} = {{valore}}$",
+  "passa.sol": "Fermati alle {{intera}}. Per arrivarci servono $60 - {{da}} = {{r}}$ minuti. Poi ce ne sono altri ${{a}}$.\n\n${{r}} + {{a}} = {{valore}}$",
+  "treno": "Un treno parte alle {{inizio}} e arriva alle {{fine}}. Quanti **minuti** dura il viaggio?",
+  "treno.sol": "Procedi a pezzi. Fino alle {{prima}}: $60 - {{da}} = {{r}}$ minuti.\n\nFino alle {{ultima}}: ${{n}} \\cdot 60 = {{intere}}$ minuti. Poi ancora ${{a}}$.\n\n${{r}} + {{intere}} + {{a}} = {{valore}}$"
+}

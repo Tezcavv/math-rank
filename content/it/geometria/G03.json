@@ -1,0 +1,13 @@
+{
+  "righello": "Una matita è appoggiata su un righello: comincia alla tacca ${{da}}$ e finisce alla tacca ${{a}}$. Quanti centimetri è lunga?",
+  "righello.fig": "Un righello in centimetri. La matita va dalla tacca {{da}} alla tacca {{a}}.",
+  "righello.sol": "La matita non parte da zero: conta solo lo spazio tra le due tacche.\n\n${{a}} - {{da}} = {{valore}}$",
+  "nastri": "Unisci due nastri, uno di ${{a}}$ cm e uno di ${{b}}$ cm, senza sovrapporli. Quanti centimetri è lungo il nastro finale?",
+  "tavolette": "Metti in fila due tavolette, una di ${{a}}$ cm e una di ${{b}}$ cm. Quanti centimetri occupano?",
+  "unisci.sol": "Le lunghezze messe in fila si sommano.\n\n${{a}} + {{b}} = {{valore}}$",
+  "pezzi": "Un’asta di ${{tot}}$ cm è divisa in tre pezzi. Il primo è lungo ${{a}}$ cm, il secondo ${{b}}$ cm. Quanti centimetri è lungo il terzo?",
+  "pezzi.fig": "Un’asta di {{tot}} cm divisa in tre pezzi: {{a}} cm, {{b}} cm e uno da trovare.",
+  "pezzi.sol": "I primi due pezzi insieme: ${{a}} + {{b}} = {{s}}$ cm.\n\nIl terzo è quello che resta: ${{tot}} - {{s}} = {{valore}}$",
+  "ripeti": "Metti in fila ${{n}}$ mattonelle, ognuna larga ${{l}}$ cm. Quanti centimetri è lunga la fila?",
+  "ripeti.sol": "La stessa lunghezza si ripete ${{n}}$ volte.\n\n${{n}} \\cdot {{l}} = {{valore}}$"
+}

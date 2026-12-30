@@ -1,0 +1,57 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figura, poligono, scritta } from '../../../src/exercises/figure';
+
+## L’idea
+
+Nei problemi di geometria la prima domanda è: **che cosa mi serve davvero?**
+
+- Il contorno (recinzioni, bordi, cornici sottili): **perimetro**.
+- La superficie (pavimenti, pareti, prati): **area**.
+- Lo spazio dentro (scatole, acquari): **volume**.
+
+La seconda è: **quali misure mi mancano per calcolarlo?** Un disegno, anche fatto male, di solito le fa vedere.
+
+## Esempi svolti
+
+### Una cornice
+
+Una foto di $20$ cm per $10$ cm ha intorno una cornice larga $5$ cm. Quanto è grande la sola cornice?
+
+<Disegno figura={figura('Una foto di 20 cm per 10 cm con intorno una cornice larga 5 cm.', poligono([[0, 0], [30, 0], [30, 20], [0, 20]]), poligono([[5, 5], [25, 5], [25, 15], [5, 15]]), scritta('20 cm', [15, 5], [0, 1]), scritta('10 cm', [5, 10], [0.6, 0]), scritta('5 cm', [30, 2.5], [0.8, 0]))} />
+
+La cornice è su tutti e due i lati: l’esterno misura $20 + 2 \cdot 5 = 30$ cm per $10 + 2 \cdot 5 = 20$ cm.
+
+$$
+30 \cdot 20 - 20 \cdot 10 = 600 - 200 = 400
+$$
+
+### Stesso perimetro, area diversa
+
+Un quadrato con il lato di $10$ m e un rettangolo di $13$ m per $7$ m hanno lo stesso perimetro.
+
+$$
+4 \cdot 10 = 2 \cdot (13 + 7) = 40
+$$
+
+Le aree però sono diverse: $10 \cdot 10 = 100$ e $13 \cdot 7 = 91$. A parità di contorno, il quadrato racchiude più spazio di ogni altro rettangolo.
+
+### Le pareti di una stanza
+
+Una stanza di $5$ m per $4$ m è alta $3$ m. Immagina di aprire le quattro pareti e di metterle in fila: formano un unico rettangolo, lungo quanto il perimetro del pavimento.
+
+$$
+2 \cdot (5 + 4) = 18
+$$
+
+$$
+18 \cdot 3 = 54
+$$
+
+Se porte e finestre occupano $6$ metri quadrati, da dipingere restano $54 - 6 = 48$ metri quadrati.
+
+## Errori tipici
+
+- **Calcolare l’area quando serve il contorno, o viceversa.** Immagina di fare il lavoro: cammini lungo il bordo o copri la superficie?
+- **Aggiungere la cornice da una parte sola.** Sta a destra e a sinistra, sopra e sotto.
+- **Contare due pareti invece di quattro.**
+- **Pensare che lo stesso perimetro voglia dire stessa area.**

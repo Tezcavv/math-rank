@@ -1,0 +1,14 @@
+{
+  "somma": "Quanti {{piccola}} sono ${{a}}$ {{grande}} e ${{b}}$ {{piccola}}?",
+  "somma.sol": "$1$ {{grande}} sono ${{k}}$ {{piccola}}: ${{a}} \\cdot {{k}} = {{p}}$.\n\n${{p}} + {{b}} = {{valore}}$",
+  "grandi": "Quanti {{grande}} sono ${{n}}$ {{piccola}}?",
+  "grandi.sol": "Servono ${{k}}$ {{piccola}} per fare $1$ {{grande}}: dividi.\n\n${{n}} : {{k}} = {{valore}}$",
+  "asse": "Da un’asse di ${{a}}$ m tagli un pezzo di ${{taglio}}$ cm. Quanti **centimetri** restano?",
+  "corda": "Una corda è lunga ${{a}}$ m. Ne usi ${{taglio}}$ cm. Quanti **centimetri** restano?",
+  "resta.sol": "Prima metti tutto nella stessa unità: ${{a}} \\cdot 100 = {{p}}$ cm.\n\n${{p}} - {{taglio}} = {{valore}}$",
+  "unLitro": "Quanti bicchieri da ${{bicchiere}}$ ml si riempiono con una bottiglia da $1$ litro?",
+  "bicchieri": "Quanti bicchieri da ${{bicchiere}}$ ml si riempiono con ${{litri}}$ litri d’acqua?",
+  "bicchieri.sol": "Un litro sono $1000$ ml: ${{litri}} \\cdot 1000 = {{p}}$ ml.\n\n${{p}} : {{bicchiere}} = {{valore}}$",
+  "pacco": "In uno zaino metti ${{n}}$ barattoli da ${{g}}$ g e un pacco da ${{kg}}$ kg. Quanti **grammi** pesa il contenuto?",
+  "pacco.sol": "I barattoli: ${{n}} \\cdot {{g}} = {{p}}$ g. Il pacco: ${{kg}} \\cdot 1000 = {{q}}$ g.\n\n${{p}} + {{q}} = {{valore}}$"
+}

@@ -1,0 +1,14 @@
+{
+  "parallela": "Qual è il coefficiente angolare di una retta **parallela** a quella di equazione ${{r}} = 0$?",
+  "parallela.sol": "Rette parallele hanno lo stesso coefficiente angolare. In un’equazione scritta così vale l’opposto del coefficiente di $x$ diviso per quello di $y$.\n\n$-\\frac{{{a}}}{{{b}}} = {{valore}}$",
+  "perpendicolare": "Qual è il coefficiente angolare di una retta **perpendicolare** a quella di equazione ${{r}} = 0$?",
+  "perpendicolare.sol": "Il coefficiente angolare della retta data è l’opposto del coefficiente di $x$ diviso per quello di $y$: $-\\frac{{{a}}}{{{b}}} = {{m}}$. Quello di una perpendicolare è il suo inverso, cambiato di segno.\n\n$\\frac{{{b}}}{{{a}}} = {{valore}}$",
+  "passaParallela": "La retta s passa per il punto {{p}} ed è **parallela** alla retta di equazione $y = {{r}}$. Qual è l’ordinata del punto in cui s taglia l’asse $y$?",
+  "passaParallela.sol": "Rette parallele hanno lo stesso coefficiente angolare: quello di s è ${{m}}$. Con la $x$ del punto: ${{m}} \\cdot {{x}} = {{mx}}$.\n\nIl termine noto è quello che manca per arrivare alla $y$ del punto: ${{y}} - {{pmx}} = {{valore}}$",
+  "passaPerpendicolare": "La retta s passa per il punto {{p}} ed è **perpendicolare** alla retta di equazione $y = {{r}}$. Qual è l’ordinata del punto in cui s taglia l’asse $y$?",
+  "passaPerpendicolare.sol": "Il prodotto dei due coefficienti angolari deve essere $-1$: quello di s è ${{inv}}$. Con la $x$ del punto: ${{inv}} \\cdot {{x}} = {{mx}}$.\n\nIl termine noto è quello che manca per arrivare alla $y$ del punto: ${{y}} - {{pmx}} = {{valore}}$",
+  "distanza": "Quanto dista il punto {{p}} dalla retta di equazione ${{r}} = 0$?",
+  "distanza.sol": "Metti le coordinate del punto al posto di $x$ e $y$: ${{a}} \\cdot {{x}} + {{b}} \\cdot {{y}} + {{c}} = {{s}}$. Il valore assoluto è ${{as}}$.\n\nSi divide per la radice della somma dei quadrati dei coefficienti: $\\sqrt{{{a}}^2 + {{b}}^2 } = \\sqrt{{{q}}} = {{n}}$.\n\n${{as}} : {{n}} = {{valore}}$",
+  "piede": "Dal punto P {{p}} si traccia la perpendicolare alla retta di equazione $y = {{r}}$. In quale punto la incontra? Scrivi le due coordinate separate da un punto e virgola.",
+  "piede.sol": "La perpendicolare ha coefficiente angolare ${{inv}}$ e passa per P. La sua equazione si può scrivere così:\n\n${{somma}} = {{c}}$\n\nMetti ${{r}}$ al posto di $y$:\n\n${{sost}} = {{c}}$\n\n$x = {{x}}$\n\n$y = {{m}} \\cdot {{hx}} + {{q}} = {{y}}$"
+}

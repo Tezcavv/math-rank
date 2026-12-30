@@ -1,0 +1,50 @@
+## L’idea
+
+Quando due quantità sono legate, i valori si mettono in una **tabella** e si cerca la regola che porta dall’una all’altra.
+
+Un noleggio costa $9$ € per $1$ ora, $13$ € per $2$ ore, $17$ € per $3$ ore.
+
+Ogni ora in più costa $13 - 9 = 4$ €. Ma la prima ora costa $9$ €, non $4$: c’è una parte **fissa**.
+
+$$
+9 - 4 = 5
+$$
+
+La regola è: $5$ € fissi più $4$ € per ogni ora. Con la regola puoi calcolare qualunque caso.
+
+$$
+5 + 4 \cdot 10 = 5 + 40 = 45
+$$
+
+## Esempi svolti
+
+### Dalla spesa alle ore
+
+Con la stessa regola hai pagato $33$ €. Per quante ore?
+
+Togli la parte fissa, poi dividi per il costo di un’ora.
+
+$$
+33 - 5 = 28
+$$
+
+$$
+28 : 4 = 7
+$$
+
+### Una regola nelle figure
+
+Costruisci una fila di quadrati con gli stuzzicadenti, uno attaccato all’altro. Ne servono $4$, poi $7$, poi $10$.
+
+Ogni quadrato ne aggiunge $3$, perché un lato c’è già. Solo all’inizio ne serve uno in più. Per $20$ quadrati:
+
+$$
+20 \cdot 3 + 1 = 60 + 1 = 61
+$$
+
+## Errori tipici
+
+- **Moltiplicare il primo valore.** Se $1$ ora costa $9$ €, $10$ ore non costano $90$ €: la parte fissa si paga una volta sola.
+- **Dividere prima di togliere la parte fissa.** Per tornare dal costo alle ore si toglie, poi si divide.
+- **Controllare la regola su un solo caso.** Provala almeno su due valori della tabella.
+- **Contare due volte i lati in comune.** $20$ quadrati attaccati non hanno bisogno di $80$ stuzzicadenti.

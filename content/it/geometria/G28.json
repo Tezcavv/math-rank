@@ -1,0 +1,20 @@
+{
+  "corrispondenti": "Due rette parallele sono tagliate da una trasversale. Un angolo misura ${{a}}$°. Quanti gradi misura il suo **corrispondente**?",
+  "alterni": "Due rette parallele sono tagliate da una trasversale. Un angolo interno misura ${{a}}$°. Quanti gradi misura il suo **alterno interno**?",
+  "coniugati": "Due rette parallele sono tagliate da una trasversale. Un angolo interno misura ${{a}}$°. Quanti gradi misura l’altro angolo interno dalla **stessa parte** della trasversale?",
+  "trasversale.fig": "Due rette parallele tagliate da una trasversale; un angolo misura {{a}} gradi e uno è da trovare.",
+  "uguali.sol": "Se le rette sono parallele, gli angoli corrispondenti sono uguali e lo sono anche gli alterni interni: la misura è ancora ${{a}}$°. Puoi controllare passando dall’angolo vicino, che è $180 - {{a}} = {{vicino}}$°.\n\n$180 - {{vicino}} = {{valore}}$",
+  "coniugati.sol": "Due angoli interni dalla stessa parte (coniugati) sono supplementari quando le rette sono parallele.\n\n$180 - {{a}} = {{valore}}$",
+  "alterniX": "Due rette sono tagliate da una trasversale. Due angoli **alterni interni** misurano $({{e1}})$° e $({{e2}})$°. Per quale valore di $x$ le rette sono parallele?",
+  "alterniX.sol": "Le rette sono parallele quando gli alterni interni sono uguali.\n\n${{e1}} = {{e2}}$\n\n${{eq}} = {{d}}$\n\n$x = {{x}}$",
+  "coniugatiX": "Due rette parallele sono tagliate da una trasversale. Due angoli interni dalla **stessa parte** misurano $({{e1}})$° e $({{e2}})$°. Quanti gradi misura il **primo**?",
+  "coniugatiX.sol": "Sono supplementari: la somma ${{somma}}$ deve valere $180$. Quindi ${{n}}$ volte $x$ vale ${{resto}}$, e ${{resto}} : {{n}} = {{x}}$.\n\nIl primo angolo: ${{m}} \\cdot {{x}} + {{q}} = {{valore}}$",
+  "spezzata": "Le rette r e s sono parallele. P sta tra le due rette, A è su r e B è su s, tutti e due dalla stessa parte rispetto a P. PA forma con r un angolo acuto di ${{a}}$° e PB forma con s un angolo acuto di ${{b}}$°. Quanti gradi misura l’angolo APB?",
+  "spezzata.fig": "Due rette parallele r e s; da un punto P tra le due partono un segmento fino ad A su r e uno fino a B su s, dalla stessa parte.",
+  "spezzata.sol": "Traccia per P la parallela a r e s: divide l’angolo APB in due. Ogni parte è alterna interna a uno degli angoli dati.\n\n${{a}} + {{b}} = {{valore}}$",
+  "spezzataContrario": "Le rette r e s sono parallele. P sta tra le due rette, A è su r e B è su s, tutti e due dalla stessa parte rispetto a P. L’angolo APB misura ${{p}}$° e PA forma con r un angolo acuto di ${{a}}$°. Quanti gradi misura l’angolo acuto tra PB e s?",
+  "spezzataContrario.sol": "Traccia per P la parallela a r e s: divide l’angolo APB in due parti, alterne interne agli angoli con r e con s. Una misura ${{a}}$°.\n\n${{p}} - {{a}} = {{valore}}$",
+  "incentro": "Nel triangolo ABC i lati misurano: AB ${{ab}}$ cm, AC ${{ac}}$ cm, BC ${{bc}}$ cm. Le bisettrici di B e di C si incontrano in P. La parallela a BC che passa per P taglia AB in D e AC in E. Quanti centimetri misura il perimetro del triangolo ADE?",
+  "incentro.fig": "Triangolo ABC con AB di {{ab}} cm, AC di {{ac}} cm e BC di {{bc}} cm; per P, punto d’incontro delle bisettrici di B e C, passa la parallela DE a BC.",
+  "incentro.sol": "L’angolo DPB è alterno interno a PBC, che è uguale a PBD per la bisettrice: il triangolo DBP è isoscele e DP è uguale a DB. Allo stesso modo EP è uguale a EC.\n\nIl perimetro di ADE è AD + DB + AE + EC, cioè AB + AC. Il lato BC non serve.\n\n${{ab}} + {{ac}} = {{valore}}$"
+}

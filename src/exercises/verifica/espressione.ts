@@ -68,6 +68,8 @@ const OPERAZIONI: Record<string, Operazione> = {
   Or: 'o',
 };
 
+export const PI_GRECO = 'π';
+
 /** Legge una risposta in LaTeX. Lancia NonInterpretabile se ci sono dubbi sul significato. */
 export function leggi(latex: string): Espressione {
   return converti(lettore.parse(prepara(latex)));
@@ -78,6 +80,8 @@ function prepara(latex: string): string {
   const testo = latex
     .replace(/\\[,:;! ]|~/g, ' ')
     .replace(/−/g, '-')
+    // 40° vale come 40: le domande sugli angoli chiedono sempre i gradi.
+    .replace(/(\d)\s*(\^\s*\{?\s*(\\circ|°)\s*\}?|\\degree|°)\s*$/, '$1')
     .trim();
   if (testo === '') throw new NonInterpretabile('vuota');
   if (testo.length > LUNGHEZZA_MASSIMA) throw new NonInterpretabile('illeggibile');
@@ -115,6 +119,8 @@ function converti(nodo: unknown): Espressione {
 }
 
 function incognita(nome: string): Espressione {
+  // π si tratta come una lettera: 25π resta esatto e si confronta come un monomio.
+  if (nome === 'Pi') return { tipo: 'incognita', nome: PI_GRECO };
   if (!/^[a-zA-Z](_\w+)?$/.test(nome)) throw new NonInterpretabile('illeggibile');
   return { tipo: 'incognita', nome };
 }

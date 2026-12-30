@@ -1,0 +1,60 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figura, rettangolo, triangolo, segmento, regolare, verso } from '../../../src/exercises/figure';
+
+## L’idea
+
+Alcuni triangoli rettangoli compaiono così spesso che conviene conoscerne i rapporti tra i lati. Si ricavano tutti da Pitagora.
+
+**Metà quadrato.** Gli angoli sono di $45$°, $45$° e $90$°. La diagonale è il lato per $\sqrt{2}$.
+
+<Disegno figura={figura('Un quadrato con il lato di 6 cm e una diagonale.', rettangolo(1, 1, { lati: ['6 cm'] }), segmento([0, 0], [1, 1]))} />
+
+$$
+\sqrt{6^2 + 6^2} = \sqrt{72} = 6\sqrt{2}
+$$
+
+**Metà triangolo equilatero.** Gli angoli sono di $30$°, $60$° e $90$°.
+
+<Disegno figura={figura('Un triangolo equilatero con il lato di 8 cm diviso a metà dall’altezza.', triangolo(60, 60, { lati: ['8 cm'], angoli: ['60°', '60°'] }), segmento([0.5, 0], [0.5, 0.866], true))} />
+
+- Il cateto minore, di fronte a $30$°, è **metà ipotenusa**.
+- Il cateto maggiore è il minore per $\sqrt{3}$.
+
+$$
+\sqrt{8^2 - 4^2} = \sqrt{48} = 4\sqrt{3}
+$$
+
+## Esempi svolti
+
+### Area del triangolo equilatero
+
+Lato $8$ cm, altezza $4\sqrt{3}$ cm.
+
+$$
+\frac{8 \cdot 4\sqrt{3}}{2} = 16\sqrt{3}
+$$
+
+### L’esagono regolare
+
+<Disegno figura={figura('Un esagono regolare diviso in sei triangoli equilateri.', regolare(6), segmento(verso([0, 0], 0, 1), verso([0, 0], 180, 1), true), segmento(verso([0, 0], 60, 1), verso([0, 0], 240, 1), true), segmento(verso([0, 0], 120, 1), verso([0, 0], 300, 1), true))} />
+
+È formato da sei triangoli equilateri con lo stesso lato. Con il lato di $8$ cm:
+
+$$
+6 \cdot 16\sqrt{3} = 96\sqrt{3}
+$$
+
+### Un trapezio con angoli di 60°
+
+Un trapezio isoscele ha le basi di $10$ cm e $6$ cm e gli angoli alla base maggiore di $60$°. Le altezze staccano due triangoli con il cateto minore di $(10 - 6) : 2 = 2$ cm. L’altezza è $2\sqrt{3}$ cm.
+
+$$
+\frac{10 + 6}{2} \cdot 2\sqrt{3} = 16\sqrt{3}
+$$
+
+## Errori tipici
+
+- **Scambiare $\sqrt{2}$ e $\sqrt{3}$.** $\sqrt{2}$ va con gli angoli di $45$°, $\sqrt{3}$ con quelli di $30$° e $60$°.
+- **Mettere $\sqrt{3}$ sull’ipotenusa.** L’ipotenusa è il **doppio** del cateto minore.
+- **Approssimare.** Se si chiede il risultato esatto, la radice resta.
+- **Dimenticare la metà nell’altezza.** Con il lato di $8$ cm è $4\sqrt{3}$, non $8\sqrt{3}$.

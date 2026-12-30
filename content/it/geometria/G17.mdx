@@ -1,0 +1,63 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figura, triangolo, segmento, arco, scritta } from '../../../src/exercises/figure';
+
+## L’idea
+
+In ogni triangolo gli angoli interni fanno in tutto $180$°. Da questa sola informazione seguono molte altre.
+
+Se prolunghi un lato, fuori dal triangolo compare un **angolo esterno**.
+
+<Disegno figura={figura('Un triangolo con angoli interni di 60, 70 e 50 gradi; l’angolo esterno accanto a quello di 50 misura 130 gradi.', triangolo(60, 50, { angoli: ['60°', '50°', '70°'] }), segmento([1, 0], [1.45, 0]), arco([1, 0], 0, 130, 0.1), scritta('130°', [1, 0], [1.8, 1.4]))} />
+
+L’esterno e l’interno vicino fanno $180$°. Anche i tre interni fanno $180$°. Quindi l’esterno vale quanto **gli altri due interni** messi insieme.
+
+$$
+60 + 70 = 130
+$$
+
+Anche i lati hanno un vincolo: ognuno è **più corto della somma degli altri due**. La strada dritta è sempre la più breve.
+
+## Esempi svolti
+
+### Quali misure può avere il terzo lato
+
+Due lati misurano $5$ cm e $8$ cm. Il terzo deve essere minore della loro somma e maggiore della loro differenza.
+
+$$
+8 + 5 = 13
+$$
+
+$$
+8 - 5 = 3
+$$
+
+Può andare da poco più di $3$ cm a poco meno di $13$ cm.
+
+### Angoli legati tra loro
+
+In un triangolo il secondo angolo è il doppio del primo, il terzo supera il primo di $20$°. Togli i $20$°: restano $1 + 2 + 1 = 4$ parti uguali.
+
+$$
+180 - 20 = 160
+$$
+
+$$
+160 : 4 = 40
+$$
+
+Gli angoli misurano $40$°, $80$° e $60$°: infatti $40 + 80 + 60 = 180$.
+
+### Le bisettrici
+
+La **bisettrice** divide un angolo in due parti uguali. Se due angoli misurano $70$° e $50$°, le loro bisettrici formano, con il lato in comune, un triangolo più piccolo con angoli di $35$° e $25$°. Il terzo è:
+
+$$
+180 - 35 - 25 = 120
+$$
+
+## Errori tipici
+
+- **Credere che tre lunghezze qualsiasi formino un triangolo.** Con $2$ cm, $3$ cm e $6$ cm i lati corti non riescono a toccarsi.
+- **Accettare il caso in cui la somma è uguale.** Con $5$, $8$ e $13$ il triangolo si schiaccia in un segmento.
+- **Sommare all’angolo esterno quello interno vicino.** L’esterno è la somma dei due **lontani**.
+- **Dividere $180$° per due negli isosceli.** Prima si toglie l’angolo diverso.

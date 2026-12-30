@@ -1,0 +1,15 @@
+{
+  "paralleli": "I punti sono A {{a}} e B {{b}}. Quanto è lungo il segmento AB?",
+  "paralleli.fig": "Piano cartesiano con i punti A {{a}} e B {{b}} uniti da un segmento.",
+  "paralleliO.sol": "I due punti hanno la stessa $y$: basta la differenza tra le $x$.\n\n${{x2}} - ({{x1}}) = {{valore}}$",
+  "paralleliV.sol": "I due punti hanno la stessa $x$: basta la differenza tra le $y$.\n\n${{x2}} - ({{x1}}) = {{valore}}$",
+  "medio": "I punti sono A {{a}} e B {{b}}. Quali sono le coordinate del punto medio del segmento AB? Separale con un punto e virgola.",
+  "medio.sol": "Il punto medio ha per coordinate le medie delle coordinate.\n\n$x = \\frac{{{x1}} + {{x2}}}{2} = {{mx}}$\n\n$y = \\frac{{{y1}} + {{y2}}}{2} = {{my}}$",
+  "estremo": "Il punto medio del segmento AB è M {{m}} e un estremo è A {{a}}. Quali sono le coordinate di B? Separale con un punto e virgola.",
+  "estremo.sol": "Da A a M la $x$ cambia di ${{mx}} - {{ax}} = {{dx}}$ e la $y$ di ${{my}} - {{ay}} = {{dy}}$. Da M a B si fa lo stesso spostamento.\n\n$x = {{mx}} + {{pdx}} = {{bx}}$\n\n$y = {{my}} + {{pdy}} = {{by}}$",
+  "distanza": "I punti sono A {{a}} e B {{b}}. Quanto è lungo il segmento AB?",
+  "distanza.sol": "AB è l’ipotenusa di un triangolo rettangolo. Un cateto è la differenza tra le $x$, ${{x2}} - {{x1}} = {{dx}}$; l’altro la differenza tra le $y$, ${{y2}} - {{y1}} = {{dy}}$.\n\n${{dx}}^2 + {{dy}}^2 = {{dx2}} + {{dy2}} = {{s}}$\n\n$\\sqrt{{{s}}} = {{valore}}$",
+  "area": "Un triangolo ha i vertici A {{a}}, B {{b}} e C {{c}}. Quanto vale la sua area?",
+  "area.fig": "Piano cartesiano con il triangolo di vertici A {{a}}, B {{b}} e C {{c}}.",
+  "area.sol": "A e B hanno la stessa $y$: la base AB misura ${{x2}} - {{x1}} = {{b}}$. L’altezza è la distanza verticale di C dalla base: ${{y2}} - {{y1}} = {{h}}$.\n\n${{b}} \\cdot {{h}} : 2 = {{valore}}$"
+}

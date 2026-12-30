@@ -1,0 +1,9 @@
+{
+  "calcola": "Calcola. $$ {{e}} $$",
+  "somma.sol": "In un’addizione puoi cambiare l’ordine. ${{a}}$ e ${{c}}$ insieme fanno $100$: sommali per primi.\n\n${{passaggi}}$",
+  "raccogli.sol": "${{a}}$ è preso ${{b}}$ volte e poi altre ${{c}}$ volte: in tutto $10$ volte.\n\n${{passaggi}}$",
+  "prodotto.sol": "In una moltiplicazione puoi cambiare l’ordine. Comincia da ${{p}}$ e ${{q}}$, che danno un numero tondo.\n\n${{passaggi}}$",
+  "manca": "Quale numero va al posto di $x$? $$ {{e}} $$",
+  "manca.sol": "Dividi ${{n}}$ in ${{d}} + {{u}}$ e moltiplica entrambi i pezzi per ${{a}}$. Il primo dà ${{a}} \\cdot {{d}} = {{p}}$ e c’è già. Manca il secondo.\n\n$x = {{a}} \\cdot {{u}} = {{valore}}$",
+  "quasi.sol": "${{n}}$ è quasi ${{d}}$. Prendi ${{a}}$ per ${{d}}$ volte e togline una.\n\n${{passaggi}}$"
+}

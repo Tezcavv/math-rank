@@ -1,0 +1,23 @@
+{
+  "triangolo": "triangolo",
+  "quadrato": "quadrato",
+  "pentagono": "pentagono",
+  "esagono": "esagono",
+  "ottagono": "ottagono",
+  "rettangolo": "Un rettangolo ha i lati di ${{b}}$ cm e ${{h}}$ cm. Quanti centimetri misura il perimetro?",
+  "rettangolo.fig": "Un rettangolo con i lati di {{b}} cm e {{h}} cm.",
+  "rettangolo.sol": "Il perimetro è la lunghezza del contorno: due volte ogni lato. Somma i due lati diversi: ${{b}} + {{h}} = {{s}}$.\n\n$2 \\cdot {{s}} = {{valore}}$",
+  "regolare": "Un {{nome}} ha tutti i lati uguali, di ${{l}}$ cm. Quanti centimetri misura il perimetro?",
+  "regolare.fig": "Un {{nome}} con {{n}} lati uguali.",
+  "regolare.sol": "I lati sono ${{n}}$, tutti uguali.\n\n${{n}} \\cdot {{l}} = {{p}}$",
+  "latoRegolare": "Un {{nome}} ha tutti i lati uguali e il perimetro di ${{p}}$ cm. Quanti centimetri misura un lato?",
+  "latoRegolare.sol": "Il perimetro è diviso in ${{n}}$ lati uguali.\n\n${{p}} : {{n}} = {{l}}$",
+  "manca": "Un giardino rettangolare ha il perimetro di ${{p}}$ m. Un lato misura ${{b}}$ m. Quanti metri misura l’altro lato?",
+  "manca.fig": "Un rettangolo con un lato di {{b}} m e l’altro da trovare.",
+  "manca.sol": "Metà del perimetro è fatta di un lato lungo e uno corto: ${{p}} : 2 = {{s}}$.\n\n${{s}} - {{b}} = {{valore}}$",
+  "recinto": "Vuoi recintare un orto rettangolare di ${{b}}$ m per ${{h}}$ m, lasciando un’apertura di ${{c}}$ m per il cancello. Quanti metri di rete servono?",
+  "recinto.sol": "Il perimetro: $2 \\cdot ({{b}} + {{h}}) = {{p}}$ m.\n\nDove c’è il cancello la rete non serve: ${{p}} - {{c}} = {{valore}}$",
+  "elle": "Da un cartoncino rettangolare di ${{b}}$ cm per ${{h}}$ cm si taglia via un angolo, a forma di rettangolo di ${{c}}$ cm per ${{k}}$ cm. Quanti centimetri misura il perimetro della figura a L che resta?",
+  "elle.fig": "Figura a L: un rettangolo di {{b}} cm per {{h}} cm senza un angolo rettangolare di {{c}} cm per {{k}} cm.",
+  "elle.sol": "I due lati nuovi, dentro l’angolo, sono lunghi quanto i due pezzi di contorno tolti. Il perimetro quindi **non cambia**: è quello del rettangolo intero.\n\n$2 \\cdot ({{b}} + {{h}}) = 2 \\cdot {{s}} = {{valore}}$"
+}

@@ -1,0 +1,61 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figura, triangolo, sposta } from '../../../src/exercises/figure';
+
+## L’idea
+
+Due figure sono **simili** quando hanno la stessa forma, anche se una è più grande. Gli angoli sono uguali e le lunghezze corrispondenti sono tutte moltiplicate per lo **stesso numero**, il rapporto di similitudine.
+
+<Disegno figura={figura('Due triangoli simili: basi di 4 cm e 6 cm, lati sinistri di 3 cm e 4,5 cm.', sposta(triangolo(65, 45, { lati: ['4 cm', '', '3 cm'] }), 0, 0, 0.65), sposta(triangolo(65, 45, { lati: ['6 cm', '', '4,5 cm'] }), 1.15, 0))} />
+
+$$
+6 : 4 = 1{,}5
+$$
+
+$$
+3 \cdot 1{,}5 = 4{,}5
+$$
+
+Le mappe funzionano così: nella scala 1:200 ogni lunghezza vera è $200$ volte quella disegnata.
+
+## Esempi svolti
+
+### Dalla pianta alla realtà
+
+In scala 1:200 un muro è lungo $4$ cm.
+
+$$
+4 \cdot 200 = 800
+$$
+
+Sono $800$ cm, cioè $8$ m.
+
+### Le ombre
+
+Un palo di $2$ m fa un’ombra di $1{,}5$ m. Nello stesso momento un albero fa un’ombra di $9$ m. Il sole è lo stesso, quindi i triangoli sono simili.
+
+$$
+9 : 1{,}5 = 6
+$$
+
+$$
+2 \cdot 6 = 12
+$$
+
+L’albero è alto $12$ m.
+
+### Che cosa succede alle aree
+
+Se tutte le lunghezze triplicano, l’area non diventa tripla. Triplicano sia la base sia l’altezza:
+
+$$
+3 \cdot 3 = 9
+$$
+
+L’area diventa $9$ volte più grande. Al contrario, se il rapporto tra le aree è $16$, quello tra le lunghezze è $\sqrt{16} = 4$.
+
+## Errori tipici
+
+- **Aggiungere invece di moltiplicare.** Se la base passa da $4$ a $6$, gli altri lati non aumentano di $2$ cm: si moltiplicano per $1{,}5$.
+- **Moltiplicare l’area per il rapporto dei lati.** Va moltiplicata per il suo **quadrato**.
+- **Mescolare le unità nelle scale.** Il risultato della moltiplicazione è nella stessa unità della pianta: di solito centimetri.
+- **Accoppiare i lati sbagliati.** Si corrispondono i lati di fronte ad angoli uguali.

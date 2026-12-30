@@ -1,0 +1,62 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figura, triangolo, angoliVicini, poligono, segmento } from '../../../src/exercises/figure';
+
+## L’idea
+
+Due angoli uno accanto all’altro che formano una linea dritta fanno insieme mezzo giro: $180$°.
+
+<Disegno figura={figura('Due angoli vicini che formano una linea dritta: 50 e 130 gradi.', angoliVicini([50, 130], ['50°', '130°']))} />
+
+$$
+50 + 130 = 180
+$$
+
+Succede una cosa simile nei triangoli. Se strappi i tre angoli di un triangolo di carta e li metti vicini, formano una linea dritta. In **ogni** triangolo i tre angoli fanno in tutto $180$°.
+
+## Esempi svolti
+
+### Il terzo angolo
+
+<Disegno figura={figura('Un triangolo con angoli di 70 e 50 gradi e il terzo da trovare.', triangolo(70, 50, { angoli: ['70°', '50°', '?'] }))} />
+
+$$
+70 + 50 = 120
+$$
+
+$$
+180 - 120 = 60
+$$
+
+### Il triangolo isoscele
+
+Un triangolo **isoscele** ha due lati uguali e i due angoli alla base uguali. Se l’angolo in alto è di $40$°, per gli altri due restano:
+
+$$
+180 - 40 = 140
+$$
+
+$$
+140 : 2 = 70
+$$
+
+### Il quadrilatero
+
+<Disegno figura={figura('Un quadrilatero diviso in due triangoli da una diagonale.', poligono([[0, 0], [2, 0], [2.4, 1.3], [0.4, 1.5]]), segmento([0, 0], [2.4, 1.3], true))} />
+
+Una diagonale lo divide in due triangoli, quindi i quattro angoli fanno:
+
+$$
+2 \cdot 180 = 360
+$$
+
+Con tre angoli di $80$°, $95$° e $110$° il quarto è:
+
+$$
+360 - 80 - 95 - 110 = 75
+$$
+
+## Errori tipici
+
+- **Pensare che in un triangolo grande gli angoli facciano di più.** La somma è sempre $180$°: conta la forma, non la dimensione.
+- **Dimenticare di dividere per due nel triangolo isoscele.** Quello che resta va diviso tra due angoli uguali.
+- **Scambiare gli angoli uguali.** Nell’isoscele sono uguali quelli **alla base**, dalla parte del lato diverso.

@@ -1,7 +1,7 @@
 import { MathfieldElement, type VirtualKeyboardLayout } from 'mathlive';
 import 'mathlive/fonts.css';
 import { useEffect, useRef } from 'react';
-import { incognite, leggi } from '../exercises/verifica/espressione';
+import { incognite, leggi, PI_GRECO } from '../exercises/verifica/espressione';
 import { chiedeEsponente, type RispostaAttesa } from '../exercises/verifica';
 import { t } from '../i18n';
 
@@ -26,12 +26,12 @@ function tastiera(attesa: RispostaAttesa): VirtualKeyboardLayout {
   };
 }
 
-function lettere(attesa: RispostaAttesa): string[] {
+function lettere(attesa: RispostaAttesa) {
   if (attesa.modo === 'coppia') return attesa.incognite;
   const nomi = new Set<string>();
   if ('incognita' in attesa && attesa.incognita) nomi.add(attesa.incognita);
   if ('valore' in attesa) for (const nome of incognite(leggi(attesa.valore))) nomi.add(nome);
-  return [...nomi].sort();
+  return [...nomi].sort().map((nome) => (nome === PI_GRECO ? { latex: '\\pi', label: nome } : nome));
 }
 
 type Props = {

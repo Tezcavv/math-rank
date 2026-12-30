@@ -1,0 +1,68 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figura, prismaTriangolare, cilindro, parallelepipedo } from '../../../src/exercises/figure';
+
+## L’idea
+
+Un **prisma** ha due basi uguali e parallele, unite da facce laterali. Un **cilindro** è la stessa cosa con due basi circolari.
+
+Affettandoli parallelamente alla base, ogni fetta è uguale alle altre. Per questo il volume si trova sempre allo stesso modo:
+
+- **volume** = area della base per altezza.
+
+<Disegno figura={figura('Un cilindro con il raggio di 3 cm e l’altezza di 10 cm.', cilindro('3 cm', '10 cm'))} />
+
+L’area della base è $\pi \cdot 3^2 = 9\pi$.
+
+$$
+9\pi \cdot 10 = 90\pi
+$$
+
+Per la **superficie** immagina di aprire il solido e di stenderlo sul tavolo. La parte laterale del cilindro diventa un rettangolo, lungo quanto la circonferenza.
+
+$$
+2\pi \cdot 3 \cdot 10 = 60\pi
+$$
+
+## Esempi svolti
+
+### Un prisma con la base triangolare
+
+<Disegno figura={figura('Un prisma con la base a triangolo rettangolo, cateti di 6 cm e 4 cm, alto 11 cm.', prismaTriangolare(['6 cm', '4 cm', '11 cm']))} />
+
+$$
+6 \cdot 4 : 2 = 12
+$$
+
+$$
+12 \cdot 11 = 132
+$$
+
+### La superficie di una scatola
+
+Una scatola misura $5$ cm per $4$ cm per $3$ cm. Le facce diverse sono tre, ognuna presente due volte.
+
+$$
+2 \cdot (5 \cdot 4 + 5 \cdot 3 + 4 \cdot 3) = 2 \cdot 47 = 94
+$$
+
+### La superficie totale del cilindro
+
+Alla parte laterale del primo cilindro si aggiungono le due basi: $2 \cdot 9\pi = 18\pi$.
+
+$$
+60\pi + 18\pi = 78\pi
+$$
+
+### Dal volume all’altezza
+
+Un cilindro ha il volume di $200\pi$ centimetri cubi e il raggio di $5$ cm. L’area della base è $25\pi$. Il fattore $\pi$ si semplifica.
+
+$$
+200 : 25 = 8
+$$
+
+## Errori tipici
+
+- **Confondere volume e superficie.** Il volume dice quanto contiene, la superficie quanta carta serve per rivestirlo.
+- **Contare una base sola.** Nella superficie totale le basi sono due.
+- **Prendere per base la faccia appoggiata.** La base di un prisma è una delle due facce uguali e parallele, anche se il solido è sdraiato.

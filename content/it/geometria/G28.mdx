@@ -1,0 +1,64 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figura, parallele, segmento, puntoCon, scritta } from '../../../src/exercises/figure';
+
+## L’idea
+
+Due rette **parallele** non si incontrano mai. Se un’altra retta le attraversa, la **trasversale**, forma con tutte e due gli stessi angoli.
+
+<Disegno figura={figura('Due rette parallele tagliate da una trasversale; due angoli alterni interni di 60 gradi.', parallele(60, { sotto: '60°', sopra: '60°' }, 'alterni'))} />
+
+- Gli angoli **corrispondenti** (nella stessa posizione) sono uguali.
+- Gli angoli **alterni interni** (tra le parallele, da parti opposte della trasversale) sono uguali. Sono quelli del disegno.
+- Gli angoli **coniugati interni** (tra le parallele, dalla stessa parte) sono supplementari.
+
+$$
+180 - 60 = 120
+$$
+
+Funziona anche al contrario: se gli alterni interni sono uguali, le rette **sono** parallele.
+
+## Esempi svolti
+
+### Per quale valore le rette sono parallele
+
+{/* verifica: 15 */}
+
+Due alterni interni misurano $(4x + 5)$ e $(2x + 35)$ gradi. Devono essere uguali.
+
+$$
+4x + 5 = 2x + 35
+$$
+
+$$
+2x = 30
+$$
+
+$$
+x = 15
+$$
+
+### Aggiungere una parallela
+
+<Disegno figura={figura('Rette parallele r e s; da P, tra le due, partono i segmenti PA e PB; per P passa una parallela tratteggiata.', segmento([0, 1], [2.4, 1]), segmento([0, 0], [2.4, 0]), segmento([0, 0.45], [2.4, 0.45], true), segmento([0.9, 0.45], [1.9, 1]), segmento([0.9, 0.45], [1.5, 0]), puntoCon('A', [1.9, 1], [0, 1]), puntoCon('B', [1.5, 0], [0, -1]), puntoCon('P', [0.9, 0.45], [-0.6, 0.9]), scritta('r', [2.4, 1], [1, 0]), scritta('s', [2.4, 0], [1, 0]))} />
+
+PA forma con r un angolo di $30$°, PB forma con s un angolo di $40$°. Quanto misura APB? Traccia per P la parallela alle due rette: l’angolo si divide in due pezzi, ognuno alterno interno a un angolo noto.
+
+$$
+30 + 40 = 70
+$$
+
+### Una bisettrice e una parallela
+
+Se da un punto della bisettrice di un angolo tracci la parallela a un lato, si forma un triangolo **isoscele**. Un angolo è uguale per la bisettrice, l’altro perché è alterno interno.
+
+In un triangolo con AB di $9$ cm e AC di $7$ cm, le bisettrici di B e di C si incontrano in P. La parallela a BC per P taglia AB in D e AC in E. DP è uguale a DB ed EP è uguale a EC. Il perimetro di ADE è quindi AB più AC.
+
+$$
+9 + 7 = 16
+$$
+
+## Errori tipici
+
+- **Dire sempre «uguali».** I coniugati sono supplementari. Se uno è acuto e l’altro ottuso, non possono essere uguali.
+- **Usare queste regole con rette non parallele.** Gli angoli hanno gli stessi nomi, ma le misure non sono legate.
+- **Guardare solo le linee già disegnate.** Spesso la chiave è una parallela da aggiungere.
