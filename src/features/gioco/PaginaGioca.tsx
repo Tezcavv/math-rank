@@ -10,7 +10,7 @@ import {
 } from '../../domain/progressi';
 import { lpMostrati, type StatoMateria } from '../../domain/rank';
 import { serieGiocabile } from '../../domain/serie';
-import { candidatiPer, esercizioDaId } from '../../exercises';
+import { esercizioDaId } from '../../exercises';
 import { t } from '../../i18n';
 import { BarraLp } from '../../ui/BarraLp';
 import { SIMBOLI } from '../../ui/materie';
@@ -21,8 +21,9 @@ import { RiquadroDomanda } from '../../ui/RiquadroDomanda';
 import { Stemma } from '../../ui/Stemma';
 import { TitoloConFocus } from '../../ui/TitoloConFocus';
 import { suonaDivisione } from '../animazioni/suoni';
-import { argomentiDi, ingressoDi, titoloArgomento } from '../argomenti';
+import { titoloArgomento } from '../argomenti';
 import type { Aggiorna } from '../useProgressi';
+import { creaCatalogo } from './catalogo';
 import { apriDomanda, modoAttuale, rispondi, type Catalogo, type Modo } from './flusso';
 import { RisultatoSerie } from './RisultatoSerie';
 
@@ -31,19 +32,6 @@ type Conclusa = { esercizio: string; esito: Esito; modo: Modo; prima: ProgressiM
 /** Stato prima dell'ultima risposta della serie. */
 type SerieFinita = { stato: StatoMateria; domande: string[]; esiti: boolean[] };
 
-function creaCatalogo(materia: Materia): Catalogo {
-  const argomenti = argomentiDi(materia);
-  const ids = argomenti.map(({ id }) => id);
-  return {
-    candidati: candidatiPer(ids),
-    candidatiSerie: candidatiPer(ids, true),
-    argomenti: argomenti.map((argomento) => ({
-      id: argomento.id,
-      ingresso: ingressoDi(argomento),
-      finale: argomento.finale ?? false,
-    })),
-  };
-}
 const CATALOGHI: Record<Materia, Catalogo> = {
   numeri: creaCatalogo('numeri'),
   algebra: creaCatalogo('algebra'),
