@@ -1,0 +1,44 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figuraLarga } from '../../../src/exercises/figure';
+import { assi } from '../../../src/exercises/grafici';
+
+## L’idea
+
+Un grafico mostra come cambia una grandezza al variare di un’altra. Sull’asse **orizzontale** sta quella che si sceglie, per esempio l’ora. Sull’asse **verticale** sta quella che si legge, per esempio la temperatura.
+
+<Disegno figura={figuraLarga('Grafico della temperatura. Punti: (0 ; 4), (2 ; 8), (4 ; 14), (6 ; 10), (8 ; 6).', assi({ nome: 'ore', massimo: 8, passo: 1 }, { nome: 'gradi', massimo: 16, passo: 2 }, { spezzate: [[[0, 4], [2, 8], [4, 14], [6, 10], [8, 6]]], punti: [[0, 4], [2, 8], [4, 14], [6, 10], [8, 6]] }))} />
+
+Ogni punto del grafico unisce due informazioni. Il punto (4 ; 14) dice: dopo $4$ ore ci sono $14$ gradi.
+
+Si può leggere in due direzioni:
+
+- da $x$ a $y$: «quanti gradi dopo $2$ ore?» Si sale dal $2$ e si va a sinistra: $8$;
+- da $y$ a $x$: «quando ci sono $10$ gradi?» Si parte dal $10$ e si va a destra. Qui le risposte possono essere più di una.
+
+## Esempi svolti
+
+### Quanto è cambiata
+
+Da $0$ a $4$ ore la temperatura passa da $4$ a $14$ gradi.
+
+$$
+14 - 4 = 10
+$$
+
+### Un valore tra due punti
+
+Tra $2$ e $4$ ore il tratto è dritto: aumenta di $14 - 8 = 6$ gradi in $2$ ore, cioè di $6 : 2 = 3$ all’ora. Dopo $3$ ore:
+
+$$
+8 + 3 = 11
+$$
+
+### Per quanto tempo sopra un valore
+
+Sopra i $10$ gradi si entra in salita e si esce a $6$ ore. In salita servono $2$ gradi in più di $8$, e se ne guadagnano $3$ all’ora: circa $2{,}7$ ore dall’inizio. Il tempo sopra i $10$ gradi è di circa $6 - 2{,}7 = 3{,}3$ ore.
+
+## Errori tipici
+
+- **Scambiare gli assi.** Prima di leggere, guarda che cosa c’è scritto accanto a ciascuno.
+- **Non controllare la scala.** Un quadretto può valere $1$, $2$ o $10$.
+- **Fermarsi alla prima risposta.** Una stessa altezza può essere raggiunta più volte.

@@ -9,7 +9,7 @@ import type {
 import { ELO_MINIMO, GRANDMASTER, type StatoMateria } from '../domain/rank';
 import type { StatoTest } from '../domain/testIniziale';
 
-const VERSIONE = 4;
+const VERSIONE = 5;
 
 /** Una materia aggiunta da un aggiornamento, ancora da iniziare. */
 const MATERIA_NUOVA = { stato: null, test: null, domanda: null, registro: [] };
@@ -60,6 +60,8 @@ const MIGRAZIONI: Record<number, (dati: Grezzo) => Grezzo> = {
   2: (dati) => ({ ...dati, materie: { ...oggetto(dati['materie'], 'materie'), geometria: MATERIA_NUOVA } }),
   // Si aggiunge Dati e Probabilità.
   3: (dati) => ({ ...dati, materie: { ...oggetto(dati['materie'], 'materie'), dati: MATERIA_NUOVA } }),
+  // Si aggiunge Funzioni e Analisi.
+  4: (dati) => ({ ...dati, materie: { ...oggetto(dati['materie'], 'materie'), funzioni: MATERIA_NUOVA } }),
 };
 
 export function migra(dati: Grezzo, migrazioni = MIGRAZIONI, versioneAttuale = VERSIONE): Grezzo {
@@ -89,6 +91,7 @@ export function leggiFormato(dati: unknown): Progressi {
       algebra: leggiMateria(oggetto(materie['algebra'], 'algebra')),
       geometria: leggiMateria(oggetto(materie['geometria'], 'geometria')),
       dati: leggiMateria(oggetto(materie['dati'], 'dati')),
+      funzioni: leggiMateria(oggetto(materie['funzioni'], 'funzioni')),
     },
     padronanza: Object.fromEntries(
       Object.entries(oggetto(radice['padronanza'], 'padronanza')).map(([id, valore]) => [

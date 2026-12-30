@@ -79,6 +79,16 @@ import { GENERATORI_D30 } from './D30';
 import { GENERATORI_D31 } from './D31';
 import { GENERATORI_D32 } from './D32';
 import { GENERATORI_D33 } from './D33';
+import { GENERATORI_F01 } from './F01';
+import { GENERATORI_F02 } from './F02';
+import { GENERATORI_F03 } from './F03';
+import { GENERATORI_F04 } from './F04';
+import { GENERATORI_F05 } from './F05';
+import { GENERATORI_F06 } from './F06';
+import { GENERATORI_F07 } from './F07';
+import { GENERATORI_F08 } from './F08';
+import { GENERATORI_F09 } from './F09';
+import { GENERATORI_F10 } from './F10';
 import { GENERATORI_G01 } from './G01';
 import { GENERATORI_G02 } from './G02';
 import { GENERATORI_G03 } from './G03';
@@ -269,4 +279,14 @@ export const GENERATORI: readonly Generatore[] = [
   ...GENERATORI_D31,
   ...GENERATORI_D32,
   ...GENERATORI_D33,
+  ...GENERATORI_F01,
+  ...GENERATORI_F02,
+  ...GENERATORI_F03,
+  ...GENERATORI_F04,
+  ...GENERATORI_F05,
+  ...GENERATORI_F06,
+  ...GENERATORI_F07,
+  ...GENERATORI_F08,
+  ...GENERATORI_F09,
+  ...GENERATORI_F10,
 ];

@@ -220,3 +220,20 @@ export function albero(rami: Ramo[]): Elemento[] {
   const n = foglie(rami);
   return disegna(rami, [0, n / 2], n, 0);
 }
+
+/**
+ * Grafico di una funzione su piano(minimo, massimo), tra le ascisse da e a.
+ * Si interrompe dove esce dal piano o dove la funzione non è definita.
+ */
+export function curva(f: (x: number) => number, minimo: number, massimo: number, da = minimo, a = massimo): Elemento[] {
+  const PASSI_PER_UNITA = 40;
+  const tratti: Punto[][] = [[]];
+  for (let i = Math.round(da * PASSI_PER_UNITA); i <= Math.round(a * PASSI_PER_UNITA); i++) {
+    const x = i / PASSI_PER_UNITA;
+    const y = f(x);
+    // Con NaN il confronto è falso: anche lì il tratto finisce.
+    if (y >= minimo && y <= massimo) tratti.at(-1)!.push([x, y]);
+    else if (tratti.at(-1)!.length > 0) tratti.push([]);
+  }
+  return tratti.filter((tratto) => tratto.length > 1).map((punti): Elemento => ({ tipo: 'linea', punti }));
+}

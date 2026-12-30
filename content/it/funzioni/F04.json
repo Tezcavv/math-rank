@@ -1,0 +1,17 @@
+{
+  "calcola": "Il punto con $x = {{x}}$ sta sul grafico di $y = {{f}}$. Quanto vale la sua $y$?",
+  "positiva.sol": "Metti ${{x}}$ al posto di $x$ nella formula. Un numero davanti a $x$ la moltiplica.\n\n${{conto}} = {{y}}$",
+  "calcola.sol": "Metti ${{x}}$ al posto di $x$ nella formula. Se il numero è negativo, usa le parentesi.\n\n${{conto}} = {{y}}$",
+  "trovaX": "Un punto del grafico di $y = {{f}}$ ha $y$ uguale a ${{y}}$. Quanto vale la sua $x$?",
+  "trovaX.sol": "Metti ${{y}}$ al posto di $y$ e risolvi l’equazione.\n\n${{f}} = {{y}}$\n\n${{ax}} = {{d}}$\n\n$x = {{x}}$",
+  "asseX": "Per quale valore di $x$ il grafico di $y = {{f}}$ taglia l’**asse $x$**?",
+  "asseY": "Per quale valore di $y$ il grafico di $y = {{f}}$ taglia l’**asse $y$**?",
+  "asseX.sol": "Sull’asse $x$ tutti i punti hanno $y$ uguale a $0$.\n\n${{f}} = 0$\n\n${{ax}} = {{meno}}$\n\n$x = {{x}}$",
+  "asseY.sol": "Sull’asse $y$ tutti i punti hanno $x$ uguale a $0$. Resta solo il numero senza $x$.\n\n$y = {{a}} \\cdot 0 + ({{b}}) = {{b}}$",
+  "leggi": "Il disegno mostra il grafico di una formula del tipo $y = mx + q$. Passa per {{p}} e {{r}}. Scrivi la formula (solo la parte dopo «$y =$»).",
+  "leggiBis": "Quale formula del tipo $y = mx + q$ ha questo grafico, che passa per {{p}} e {{r}}? Scrivi solo la parte dopo «$y =$».",
+  "leggi.fig": "Retta sul piano, con i punti {{p}} e {{r}} segnati.",
+  "leggi.sol": "Per $x$ uguale a $0$ il grafico è all’altezza ${{q}}$: è il numero senza $x$.\n\nPassando da $x$ uguale a $0$ a $x$ uguale a $1$, l’altezza cambia di ${{conto}}$: la parte con la $x$ è ${{m}}$.\n\nLa formula è ${{formula}}$",
+  "duePunti": "Il grafico di una formula del tipo $y = mx + q$ passa per {{p}} e {{r}}. Scrivi la formula (solo la parte dopo «$y =$»).",
+  "duePunti.sol": "Tra i due punti $x$ cambia di ${{cx}}$ e $y$ di ${{cy}}$. Per ogni passo di $x$ la $y$ cambia di ${{dy}} : {{dx}} = {{m}}$: è il numero davanti a $x$.\n\nOra la parte senza $x$: dalla $y$ del primo punto togli ${{m}}$ volte la sua $x$.\n\n${{cq}}$\n\nLa formula è ${{formula}}$"
+}

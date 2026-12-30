@@ -4,6 +4,7 @@ import type { Esito } from '../../domain/elo';
 import {
   aggiornaPadronanza,
   conMateria,
+  divisioneMinimaDi,
   type Materia,
   type Progressi,
   type ProgressiMateria,
@@ -37,6 +38,7 @@ const CATALOGHI: Record<Materia, Catalogo> = {
   algebra: creaCatalogo('algebra'),
   geometria: creaCatalogo('geometria'),
   dati: creaCatalogo('dati'),
+  funzioni: creaCatalogo('funzioni'),
 };
 
 type Props = { materia: Materia; progressi: Progressi; aggiorna: Aggiorna };
@@ -65,7 +67,7 @@ export default function PaginaGioca({ materia, progressi, aggiorna }: Props) {
     if (!domanda) return;
     const modo = modoAttuale(attuali);
     const { argomento } = esercizioDaId(domanda.esercizio);
-    const dopo = rispondi(attuali, esito, Date.now());
+    const dopo = rispondi(attuali, esito, Date.now(), divisioneMinimaDi(materia));
     aggiorna((prima) => {
       const nuovi = conMateria(prima, materia, dopo);
       return modo === 'test' ? nuovi : aggiornaPadronanza(nuovi, argomento, esito);

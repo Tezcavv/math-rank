@@ -1,5 +1,5 @@
 import { GIOCO } from './config';
-import { divisioneDaElo, ELO_MINIMO, type StatoMateria } from './rank';
+import { divisioneDaElo, inizioDivisione, type StatoMateria } from './rank';
 
 /** La stima è anche il livello della prossima domanda. */
 export type StatoTest = { stima: number; esiti: boolean[] };
@@ -15,14 +15,18 @@ export function testFinito({ esiti }: StatoTest): boolean {
   return ultimi.includes(true) && ultimi.includes(false);
 }
 
-/** "Non lo so" si registra come risposta non corretta. */
-export function rispondiAlTest(stato: StatoTest, corretta: boolean): StatoTest {
+/** "Non lo so" si registra come risposta non corretta. La stima non va sotto la divisione minima della materia. */
+export function rispondiAlTest(
+  stato: StatoTest,
+  corretta: boolean,
+  divisioneMinima: number = GIOCO.divisioneMinima,
+): StatoTest {
   if (testFinito(stato)) throw new Error('Il test è già finito');
   const passi = GIOCO.test.passi;
   const passo = passi[Math.min(stato.esiti.length, passi.length - 1)]!;
   const stima = stato.stima + (corretta ? passo : -passo);
   return {
-    stima: Math.min(GIOCO.test.eloMassimo, Math.max(ELO_MINIMO, stima)),
+    stima: Math.min(GIOCO.test.eloMassimo, Math.max(inizioDivisione(divisioneMinima), stima)),
     esiti: [...stato.esiti, corretta],
   };
 }

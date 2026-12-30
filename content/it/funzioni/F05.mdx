@@ -1,0 +1,46 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figuraLarga } from '../../../src/exercises/figure';
+import { assi } from '../../../src/exercises/grafici';
+
+## L’idea
+
+Due grandezze sono **direttamente proporzionali** se, quando una raddoppia, raddoppia anche l’altra. Il loro **rapporto** è sempre lo stesso e si chiama **costante di proporzionalità**, $k$.
+
+Se $4$ metri di stoffa costano $10$ euro, un metro ne costa $10 : 4 = 2{,}5$. Il prezzo è sempre $2{,}5$ volte i metri.
+
+<Disegno figura={figuraLarga('Retta che parte dall’origine e passa per i punti (2 ; 5) e (4 ; 10).', assi({ nome: 'metri', massimo: 5, passo: 1 }, { nome: 'euro', massimo: 14, passo: 2 }, { spezzate: [[[0, 0], [5, 12.5]]], punti: [[2, 5], [4, 10]] }))} />
+
+Il grafico è una retta che passa per l’**origine**: con $0$ metri si spendono $0$ euro.
+
+## Esempi svolti
+
+### Trovare un valore
+
+Quanto costano $7$ metri?
+
+$$
+2{,}5 \cdot 7 = 17{,}5
+$$
+
+### La costante da un punto
+
+Una proporzionalità passa per il punto (6 ; 4). La costante è $y$ diviso $x$:
+
+$$
+\frac{4}{6} = \frac{2}{3}
+$$
+
+### Quando si conosce la somma
+
+$y$ è il triplo di $x$ e insieme fanno $48$. Le parti sono $1 + 3 = 4$, quindi $x$ vale $48 : 4 = 12$ e $y$:
+
+$$
+3 \cdot 12 = 36
+$$
+
+## Errori tipici
+
+- **Dividere al contrario.** Per $y$ in funzione di $x$ la costante è $y : x$.
+- **Credere che basti «crescere insieme».** Età e altezza crescono insieme, ma a età doppia non corrisponde altezza doppia.
+- **Sommare invece di moltiplicare.** Se i metri passano da $4$ a $7$, il prezzo non aumenta di $3$ euro.
+- **Dimenticare l’origine.** Una retta che non passa per (0 ; 0) non è una proporzionalità diretta.

@@ -1,0 +1,57 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figuraLarga } from '../../../src/exercises/figure';
+import { assi } from '../../../src/exercises/grafici';
+
+## L’idea
+
+Due offerte spesso si incrociano: una conviene all’inizio, l’altra dopo. Per decidere si cerca il punto in cui costano **lo stesso**.
+
+Palestra A: $10$ euro fissi più $6$ a ingresso. Palestra B: $30$ euro fissi più $2$ a ingresso.
+
+<Disegno figura={figuraLarga('Due rette. A parte da 10 euro, B da 30. Si incontrano nel punto (5 ; 40). Prima A sta sotto, dopo A sta sopra.', assi({ nome: 'ingressi', massimo: 8, passo: 1 }, { nome: 'euro', massimo: 60, passo: 10 }, { spezzate: [[[0, 10], [8, 58]], [[0, 30], [8, 46]]], nomi: ['A', 'B'], punti: [[5, 40]] }))} />
+
+Conviene l’offerta che nel grafico sta **più in basso**: prima di $5$ ingressi A, dopo B.
+
+## Esempi svolti
+
+### Trovare il punto di incontro
+
+All’inizio B costa $30 - 10 = 20$ euro in più. A ogni ingresso A recupera $6 - 2 = 4$ euro.
+
+$$
+20 : 4 = 5
+$$
+
+Lo stesso risultato si ottiene con un’equazione.
+
+{/* verifica: 5 */}
+
+$$
+6x + 10 = 2x + 30
+$$
+
+$$
+4x = 20
+$$
+
+$$
+x = 5
+$$
+
+### Quanto si risparmia
+
+Con $8$ ingressi A costa $10 + 6 \cdot 8 = 58$, B costa $30 + 2 \cdot 8 = 46$.
+
+$$
+58 - 46 = 12
+$$
+
+### Quando il risultato non è intero
+
+Se la differenza iniziale è $22$ e si recuperano $4$ euro a ingresso, $22 : 4 = 5{,}5$. Non esistono mezzi ingressi: A conviene fino a $5$, B da $6$ in poi.
+
+## Errori tipici
+
+- **Guardare solo il prezzo a ingresso.** Con pochi ingressi conta di più la quota fissa.
+- **Arrotondare senza pensare.** Dopo aver trovato $5{,}5$, controlla i due numeri interi vicini.
+- **Scambiare le offerte.** Prova con un numero piccolo per vedere quale conviene all’inizio.

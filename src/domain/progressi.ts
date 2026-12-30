@@ -3,9 +3,14 @@ import type { Esito } from './elo';
 import type { StatoMateria } from './rank';
 import type { StatoTest } from './testIniziale';
 
-/** Materie con contenuti giocabili. Le altre compaiono solo come "In arrivo". */
-export const MATERIE = ['numeri', 'algebra', 'geometria', 'dati'] as const;
+/** Materie giocabili, nell'ordine in cui compaiono. */
+export const MATERIE = ['numeri', 'algebra', 'geometria', 'dati', 'funzioni'] as const;
 export type Materia = (typeof MATERIE)[number];
+
+/** La divisione più bassa di una materia: lì non si può scendere oltre. */
+export function divisioneMinimaDi(materia: Materia): number {
+  return materia === 'funzioni' ? GIOCO.divisioneMinimaPerMateria.funzioni : GIOCO.divisioneMinima;
+}
 
 /** Domanda aperta: resta la stessa anche ricaricando la pagina, così non si può evitare. */
 export type DomandaAperta = { esercizio: string; inizio: number };
@@ -32,7 +37,7 @@ export type Preferenze = { audio: boolean; effetti: 'sistema' | 'completi' | 'ri
 
 /** Tutto ciò che si salva sul dispositivo. Se cambia forma, serve una migrazione in src/storage/formato.ts. */
 export type Progressi = {
-  versione: 4;
+  versione: 5;
   materie: Record<Materia, ProgressiMateria>;
   /** Da 0 a 100 per argomento; assente significa 0. */
   padronanza: Record<string, number>;
@@ -42,8 +47,8 @@ export type Progressi = {
 export function nuoviProgressi(): Progressi {
   const vuota = (): ProgressiMateria => ({ stato: null, test: null, domanda: null, registro: [] });
   return {
-    versione: 4,
-    materie: { numeri: vuota(), algebra: vuota(), geometria: vuota(), dati: vuota() },
+    versione: 5,
+    materie: { numeri: vuota(), algebra: vuota(), geometria: vuota(), dati: vuota(), funzioni: vuota() },
     padronanza: {},
     preferenze: { audio: true, effetti: 'sistema' },
   };

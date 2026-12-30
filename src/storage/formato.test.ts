@@ -76,7 +76,7 @@ describe('dati rifiutati', () => {
   });
 
   test('una versione più recente si distingue da un file rovinato', () => {
-    expect(motivo(() => leggiFormato({ ...completi, versione: 5 }))).toBe('futura');
+    expect(motivo(() => leggiFormato({ ...completi, versione: 6 }))).toBe('futura');
   });
 });
 
@@ -109,9 +109,10 @@ describe('dalla versione 1, con il rank Iron', () => {
 });
 
 test('le materie nuove si aggiungono e il resto non cambia', () => {
-  const { numeri, algebra, geometria } = completi.materie;
+  const { numeri, algebra, geometria, dati } = completi.materie;
   expect(leggiFormato({ ...completi, versione: 2, materie: { numeri, algebra } })).toEqual(completi);
   expect(leggiFormato({ ...completi, versione: 3, materie: { numeri, algebra, geometria } })).toEqual(completi);
+  expect(leggiFormato({ ...completi, versione: 4, materie: { numeri, algebra, geometria, dati } })).toEqual(completi);
 });
 
 test('le migrazioni si applicano in ordine', () => {

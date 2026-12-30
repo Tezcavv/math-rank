@@ -1,0 +1,62 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figuraLarga, piano, puntoCon } from '../../../src/exercises/figure';
+import { curva } from '../../../src/exercises/grafici';
+
+## L’idea
+
+Una formula come $2x - 1$ dà un valore di $y$ per ogni $x$. Ogni coppia è un punto. Tutti i punti insieme formano il **grafico**.
+
+Con $x$ uguale a $-1$, $0$ e $2$ si ottiene:
+
+$$
+2 \cdot (-1) - 1 = -3
+$$
+
+$$
+2 \cdot 0 - 1 = -1
+$$
+
+$$
+2 \cdot 2 - 1 = 3
+$$
+
+<Disegno figura={figuraLarga('Retta che passa per i punti (−1 ; −3), (0 ; −1) e (2 ; 3).', piano(-5, 5), curva((x) => 2 * x - 1, -5, 5), puntoCon('', [-1, -3]), puntoCon('', [0, -1]), puntoCon('', [2, 3]))} />
+
+Se la formula ha solo $x$ per un numero, più o meno un altro numero, il grafico è una **retta**. Con $x^2$ è una curva.
+
+## Esempi svolti
+
+### Dove taglia gli assi
+
+Sull’asse $y$ la $x$ vale $0$: resta $-1$. Sull’asse $x$ è la $y$ a valere $0$.
+
+{/* verifica: 0,5 */}
+
+$$
+2x - 1 = 0
+$$
+
+$$
+x = 0{,}5
+$$
+
+### Leggere la formula dal grafico
+
+La retta del disegno taglia l’asse $y$ in $-1$: è il numero senza $x$. Quando $x$ aumenta di $1$, l’altezza aumenta di $2$: è il numero davanti a $x$. Si ritrova $2x - 1$.
+
+### Da due punti
+
+Una retta passa per (1 ; 5) e (4 ; 14). In $3$ passi sale di $14 - 5 = 9$, cioè di $9 : 3 = 3$ a ogni passo. La formula contiene $3x$. Per $x$ uguale a $1$ serve $5$:
+
+$$
+5 - 3 \cdot 1 = 2
+$$
+
+La formula è $3x + 2$.
+
+## Errori tipici
+
+- **Dimenticare le parentesi con i negativi.** $2 \cdot (-1) - 1$ fa $-3$, non $1$.
+- **Scambiare le coordinate.** La prima è sempre $x$.
+- **Confondere i due assi.** Per tagliare l’asse $x$ deve essere **$y$** uguale a $0$.
+- **Leggere male la pendenza.** Se la retta scende, il numero davanti a $x$ è negativo.

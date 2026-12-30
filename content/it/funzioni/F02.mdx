@@ -1,0 +1,51 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figuraLarga } from '../../../src/exercises/figure';
+import { tabella } from '../../../src/exercises/grafici';
+
+## L’idea
+
+Una **regola** trasforma un numero in un altro. «Moltiplica per $3$, poi aggiungi $2$» trasforma $5$ in $17$.
+
+La stessa regola si può scrivere in tre modi: a parole, con una **tabella** o con una **formula**. Nella formula $x$ è il numero di partenza e $y$ il risultato: $y$ è uguale a $3x + 2$.
+
+<Disegno figura={figuraLarga('Tabella di x e y: 1 dà 5, 2 dà 8, 3 dà 11, 4 dà 14.', tabella([['x', '1', '2', '3', '4'], ['y', '5', '8', '11', '14']]))} />
+
+Quando $x$ aumenta di $1$, $y$ aumenta sempre di $3$: è il numero che moltiplica $x$.
+
+## Esempi svolti
+
+### Applicare e tornare indietro
+
+Con $x$ uguale a $5$:
+
+$$
+3 \cdot 5 + 2 = 17
+$$
+
+Per tornare da $17$ a $5$ si fanno le operazioni contrarie, partendo dall’ultima.
+
+$$
+(17 - 2) : 3 = 5
+$$
+
+### Dalla tabella alla formula
+
+A $1$, $2$, $3$ corrispondono $7$, $11$, $15$. Ogni passo vale $11 - 7 = 4$, quindi la formula contiene $4x$. Per $x$ uguale a $1$ si avrebbe $4$, ma serve $7$: mancano $7 - 4 = 3$. La formula è $4x + 3$. Controllo con $3$:
+
+$$
+4 \cdot 3 + 3 = 15
+$$
+
+### Quando la tabella salta dei numeri
+
+Una regola dello stesso tipo trasforma $2$ in $9$ e $5$ in $24$. In $3$ passi il risultato aumenta di $24 - 9 = 15$, quindi ogni passo vale $15 : 3 = 5$. Per $7$ servono altri due passi:
+
+$$
+24 + 2 \cdot 5 = 34
+$$
+
+## Errori tipici
+
+- **Usare l’aumento come se fosse tutta la formula.** Manca la parte fissa.
+- **Tornare indietro nell’ordine sbagliato.** Prima si annulla l’ultima operazione fatta.
+- **Pensare che al doppio di $x$ corrisponda il doppio di $y$.** Nella tabella sopra $2$ dà $8$, ma $4$ dà $14$, non $16$.

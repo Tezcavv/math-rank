@@ -1,5 +1,6 @@
 import { describe, expect, test } from 'vitest';
 import { attesa, variazioneElo } from './elo';
+import { divisioneMinimaDi } from './progressi';
 import {
   applicaRisposta,
   divisioneDaElo,
@@ -89,6 +90,12 @@ describe('divisioni', () => {
 
   test('Bronze V non scende sotto 500', () => {
     expect(applicaRisposta(stato(505), 505, 'errata')).toMatchObject({ elo: 500, divisione: 5 });
+  });
+
+  test('una materia che inizia da Silver non scende sotto 1000', () => {
+    const minima = divisioneMinimaDi('funzioni');
+    expect(applicaRisposta(stato(1005), 1005, 'errata', minima)).toMatchObject({ elo: 1000, divisione: 10 });
+    expect(divisioneMinimaDi('dati')).toBe(5);
   });
 
   test('Grandmaster non ha un massimo di LP e può retrocedere', () => {
