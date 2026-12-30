@@ -1,0 +1,52 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figuraLarga } from '../../../src/exercises/figure';
+import { assi } from '../../../src/exercises/grafici';
+
+## L’idea
+
+A volte di ogni elemento si misurano **due** cose: le ore di studio e il voto, la temperatura e le bibite vendute. Ogni elemento diventa un punto e si ottiene un **grafico a dispersione**.
+
+<Disegno figura={figuraLarga('Grafico a dispersione. Punti: (1 ; 2), (2 ; 4), (3 ; 3), (5 ; 6), (6 ; 5), (8 ; 9), (9 ; 8). Una retta sale tra i punti.', assi({ nome: 'x', massimo: 10, passo: 2 }, { nome: 'y', massimo: 10, passo: 2 }, { punti: [[1, 2], [2, 4], [3, 3], [5, 6], [6, 5], [8, 9], [9, 8]], spezzate: [[[0, 1.7], [10, 9.3]]] }))} />
+
+- Se i punti salgono, le due grandezze tendono a **crescere insieme**.
+- Se scendono, quando una cresce l’altra tende a **diminuire**.
+- Se sono sparsi, **non si vede un legame**.
+
+Quando i punti stanno vicini a una retta, la retta serve a fare **previsioni**.
+
+## Esempi svolti
+
+### Usare la retta
+
+{/* da non verificare: y = 3x + 20 */}
+
+La retta $y = 3x + 20$ prevede le bibite vendute $y$ dalla temperatura $x$. Con $15$ gradi:
+
+$$
+3 \cdot 15 + 20 = 65
+$$
+
+Se ne sono state vendute $70$, lo scarto dalla previsione è $70 - 65 = 5$.
+
+### Il punto medio
+
+La retta passa per il punto che ha come coordinate le due medie. Le medie sono $6$ e $30$, e a ogni passo $y$ aumenta di $2$. Per $x$ uguale a $9$ ci sono $9 - 6 = 3$ passi.
+
+$$
+30 + 2 \cdot 3 = 36
+$$
+
+### Percentuali di riga
+
+Tra $25$ giovani, $15$ fanno sport. Per confrontarli con gli adulti si usa il totale dei **giovani**, non quello di tutte le persone.
+
+$$
+\frac{15}{25} \cdot 100 = 60
+$$
+
+## Errori tipici
+
+- **Confondere legame e causa.** D’estate aumentano sia i gelati venduti sia le scottature, ma i gelati non scottano: dipendono entrambi dal sole.
+- **Pretendere che i punti stiano sulla retta.** La retta descrive la tendenza, gli scarti sono normali.
+- **Prevedere troppo lontano dai dati.** Fuori dai valori osservati la tendenza può cambiare.
+- **Usare il totale sbagliato** in una tabella a due entrate.

@@ -122,5 +122,15 @@
   {"id":"D20","materia":"dati","rank":"silver","entra":"IV","prerequisiti":["D16"],"classe":"2ª media"},
   {"id":"D21","materia":"dati","rank":"silver","entra":"IV","prerequisiti":["D18","N05"],"classe":"3ª media"},
   {"id":"D22","materia":"dati","rank":"silver","entra":"IV","prerequisiti":["D15","D18","N09"],"classe":"3ª media"},
-  {"id":"D23","materia":"dati","rank":"silver","entra":"I","finale":true,"prerequisiti":["D17","D19","D20","D21","D22"],"classe":"3ª media"}
+  {"id":"D23","materia":"dati","rank":"silver","entra":"I","finale":true,"prerequisiti":["D17","D19","D20","D21","D22"],"classe":"3ª media"},
+  {"id":"D24","materia":"dati","rank":"gold","entra":"V","prerequisiti":["D15","D17"],"classe":"1ª superiore"},
+  {"id":"D25","materia":"dati","rank":"gold","entra":"V","prerequisiti":["D20"],"classe":"1ª superiore"},
+  {"id":"D26","materia":"dati","rank":"gold","entra":"V","prerequisiti":["D21"],"classe":"1ª superiore"},
+  {"id":"D27","materia":"dati","rank":"gold","entra":"V","prerequisiti":["D06","D22"],"classe":"1ª superiore"},
+  {"id":"D28","materia":"dati","rank":"gold","entra":"IV","prerequisiti":["D20","N15"],"classe":"1ª superiore"},
+  {"id":"D29","materia":"dati","rank":"gold","entra":"IV","prerequisiti":["D26"],"classe":"2ª superiore"},
+  {"id":"D30","materia":"dati","rank":"gold","entra":"IV","prerequisiti":["D21","D26"],"classe":"2ª superiore"},
+  {"id":"D31","materia":"dati","rank":"gold","entra":"IV","prerequisiti":["D24"],"classe":"2ª superiore"},
+  {"id":"D32","materia":"dati","rank":"gold","entra":"IV","prerequisiti":["D19","D27"],"classe":"2ª superiore"},
+  {"id":"D33","materia":"dati","rank":"gold","entra":"I","finale":true,"prerequisiti":["D25","D28","D29","D30","D31","D32"],"classe":"2ª superiore"}
 ]

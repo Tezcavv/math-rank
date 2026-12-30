@@ -1,0 +1,23 @@
+{
+  "nomi": "Anna;Luca;Sara;Marco;Elena;Paolo;Giulia;Pietro",
+  "parole": "CASA;LANA;RANA;TANA;PERE;SETE;NEVE;FEDE;MOTO;FOTO;TOPO;SOLO;DITI;VINI;PALLE;GATTI;NONNE;CANNE;ROSSE;TORRE;FIORI;TRENTO;SALAME;CARTA;PASTA;SCALA;STRADA;PIZZE;BARCA;CAMERA;FRUTTA;TAVOLA;PIANTA;CORTEO;SPILLO;PORTO;GAMBA;SCARPA;VERDE;TENDE;MELE;GRANITA;SIRENE;FOGLIO;BOSCO;TRONCO;FORNO",
+  "podio": "In una gara corrono ${{n}}$ atleti, senza pareggi. In quanti modi diversi si può comporre il **podio**, con primo, secondo e terzo posto?",
+  "cariche": "In un’associazione con ${{n}}$ soci si scelgono un presidente, un segretario e un tesoriere, tre persone diverse. In quanti modi si può fare?",
+  "finale": "In una gara corrono ${{n}}$ atleti, senza pareggi. In quanti modi diversi si possono assegnare la medaglia d’**oro** e quella d’**argento**?",
+  "capitano": "In una squadra di ${{n}}$ giocatori si scelgono il capitano e il vicecapitano, due persone diverse. In quanti modi si può fare?",
+  "podio.sol": "Si sceglie un posto alla volta. Per il primo ci sono ${{n}}$ possibilità, poi una in meno a ogni scelta, perché nessuno può occupare due posti.\n\n${{prodotto}} = {{valore}}$",
+  "fattoriali": "Il **fattoriale** di un numero è il prodotto di tutti gli interi da quel numero fino a $1$. Per esempio, $4!$ vale $4 \\cdot 3 \\cdot 2 \\cdot 1$. Quanto vale $\\frac{{{n}}!}{{{m}}!}$?",
+  "fattorialiPer": "Il **fattoriale** di un numero è il prodotto di tutti gli interi da quel numero fino a $1$. Per esempio, $4!$ vale $4 \\cdot 3 \\cdot 2 \\cdot 1$. Quanto vale ${{k}} \\cdot \\frac{{{n}}!}{{{m}}!}$?",
+  "fattoriali.sol": "Non serve calcolare i due fattoriali. ${{n}}!$ contiene tutti i fattori di ${{m}}!$, che si semplificano. Restano solo quelli più grandi di ${{m}}$.\n\n${{prodotto}} = {{valore}}$",
+  "fattorialiPer.sol": "Non serve calcolare i due fattoriali. ${{n}}!$ contiene tutti i fattori di ${{m}}!$, che si semplificano. Restano solo quelli più grandi di ${{m}}$.\n\n${{k}} \\cdot {{prodotto}} = {{valore}}$",
+  "anagrammi": "Quanti anagrammi diversi ha la parola {{parola}}, contando anche quelli senza significato e la parola stessa?",
+  "anagrammi.sol": "Se le ${{n}}$ lettere fossero tutte diverse, gli ordini sarebbero ${{prodotto}} = {{tutti}}$.\n\nLa lettera {{lettera}} però compare ${{volte}}$ volte: scambiando tra loro lettere uguali la parola non cambia. Ogni anagramma è stato contato ${{uguali}}$ volte.\n\n${{tutti}} : {{uguali}} = {{valore}}$",
+  "vicini": "${{n}}$ amici si siedono in fila al cinema. In quanti modi possono farlo, se {{a}} e {{b}} vogliono due posti **vicini**?",
+  "vicini.sol": "Considera {{a}} e {{b}} come un blocco solo. Gli elementi da ordinare diventano ${{meno}}$: ${{blocco}} = {{f}}$ modi.\n\nDentro il blocco i due si possono scambiare, quindi i modi raddoppiano.\n\n$2 \\cdot {{f}} = {{valore}}$",
+  "separati": "${{n}}$ amici si siedono in fila al cinema. In quanti modi possono farlo, se {{a}} e {{b}} **non** vogliono due posti vicini?",
+  "separati.sol": "Conta tutti i modi e togli quelli in cui {{a}} e {{b}} hanno posti vicini. Tutti: ${{tutto}} = {{tutti}}$.\n\nVicini: i due formano un blocco, quindi si ordinano ${{meno}}$ elementi, ${{blocco}} = {{f}}$, e dentro il blocco ci sono $2$ ordini: $2 \\cdot {{f}} = {{vicini}}$.\n\n${{tutti}} - {{vicini}} = {{valore}}$",
+  "libri": "Su uno scaffale metti in fila ${{a}}$ gialli, ${{b}}$ fumetti e ${{c}}$ saggi, tutti diversi. In quanti modi puoi farlo, se i libri dello **stesso genere** devono stare vicini?",
+  "libri.sol": "Prima ordina i tre generi: $3 \\cdot 2 \\cdot 1 = 6$ modi.\n\nPoi ordina i libri dentro ogni genere: ${{a}}!$ vale ${{x}}$, ${{b}}!$ vale ${{y}}$, ${{c}}!$ vale ${{z}}$.\n\n${{ordini}} \\cdot {{x}} \\cdot {{y}} \\cdot {{z}} = {{valore}}$",
+  "libriBordo": "Su uno scaffale metti in fila ${{a}}$ gialli, ${{b}}$ fumetti e ${{c}}$ saggi, tutti diversi. In quanti modi puoi farlo, se i libri dello **stesso genere** devono stare vicini e i fumetti **al centro**, tra gli altri due gruppi?",
+  "libriBordo.sol": "I fumetti stanno al centro: restano solo $2$ ordini per i generi, gialli a sinistra o a destra.\n\nPoi ordina i libri dentro ogni genere: ${{a}}!$ vale ${{x}}$, ${{b}}!$ vale ${{y}}$, ${{c}}!$ vale ${{z}}$.\n\n${{ordini}} \\cdot {{x}} \\cdot {{y}} \\cdot {{z}} = {{valore}}$"
+}

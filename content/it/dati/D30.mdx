@@ -1,0 +1,50 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figuraLarga } from '../../../src/exercises/figure';
+import { albero } from '../../../src/exercises/grafici';
+
+## L’idea
+
+Se la pallina presa **non** torna nel sacchetto, la seconda estrazione è diversa dalla prima: c’è una pallina in meno, e il suo colore conta.
+
+Un sacchetto ha $4$ rosse e $3$ blu.
+
+<Disegno figura={figuraLarga('Diagramma ad albero senza reinserimento. Prima: rossa 4/7, blu 3/7. Dopo una rossa: rossa 3/6, blu 3/6. Dopo una blu: rossa 4/6, blu 2/6.', albero([{ nome: 'rossa', testo: '4/7', rami: [{ nome: 'rossa', testo: '3/6' }, { nome: 'blu', testo: '3/6' }] }, { nome: 'blu', testo: '3/7', rami: [{ nome: 'rossa', testo: '4/6' }, { nome: 'blu', testo: '2/6' }] }]))} />
+
+Le regole dell’albero restano le stesse: lungo un percorso si moltiplica, tra percorsi diversi si somma. Cambiano solo i numeri sui rami.
+
+Prendere due palline **insieme** è come prenderle una dopo l’altra senza rimetterle dentro.
+
+## Esempi svolti
+
+### Due rosse
+
+$$
+\frac{4}{7} \cdot \frac{3}{6} = \frac{2}{7}
+$$
+
+Con il reinserimento sarebbe $\frac{4}{7} \cdot \frac{4}{7} = \frac{16}{49}$, un po’ di più.
+
+### Una rossa e una blu
+
+$$
+\frac{4}{7} \cdot \frac{3}{6} + \frac{3}{7} \cdot \frac{4}{6} = \frac{4}{7}
+$$
+
+### Almeno una rossa su tre
+
+Il contrario è «tre blu».
+
+$$
+\frac{3}{7} \cdot \frac{2}{6} \cdot \frac{1}{5} = \frac{1}{35}
+$$
+
+$$
+1 - \frac{1}{35} = \frac{34}{35}
+$$
+
+## Errori tipici
+
+- **Lasciare uguale il numero sotto.** Dopo la prima estrazione il totale scende di uno.
+- **Togliere la pallina dal colore sbagliato.** Se la prima è rossa, diminuiscono le rosse. Le blu restano quante erano.
+- **Contare un solo ordine** per «una rossa e una blu».
+- **Non leggere se la pallina torna dentro.** È la prima cosa da cercare nel testo.

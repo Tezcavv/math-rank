@@ -85,6 +85,8 @@ export function assi(x: Asse, y: Asse, disegno: { spezzate?: Punto[][]; punti?: 
     ]),
     ...scalaVerticale(y.massimo, y.passo),
     scritta(x.nome, [LARGHEZZA, 0], [-0.2, -2.1]),
+    // Una scritta vuota più in basso: tiene lo spazio per il nome dell'asse.
+    scritta('', [LARGHEZZA, -0.1]),
     scritta(y.nome, [0, 1], [0.4, 1.3]),
     ...spezzate.map((linea): Elemento => ({ tipo: 'linea', punti: linea.map(dentro) })),
     ...spezzate.flatMap((linea, i) => (nomi[i] ? [scritta(nomi[i], dentro(linea.at(-1)!), [0.7, 0.3])] : [])),

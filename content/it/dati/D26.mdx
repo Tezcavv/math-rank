@@ -1,0 +1,48 @@
+## L’idea
+
+Per contare le possibilità non serve elencarle. Se una scelta si fa in **più passi**, si moltiplicano le possibilità di ogni passo. È il **principio del prodotto**.
+
+Con $4$ magliette e $3$ pantaloni si hanno $4 \cdot 3 = 12$ abbinamenti.
+
+Prima di moltiplicare, chiediti: **si può ripetere** la stessa scelta? Una rotella di un lucchetto può mostrare lo stesso simbolo di un’altra. Una persona, invece, non può occupare due posti.
+
+## Esempi svolti
+
+### Con ripetizione
+
+Un codice di $3$ cifre, da $0$ a $9$, che si possono ripetere:
+
+$$
+10 \cdot 10 \cdot 10 = 1000
+$$
+
+### Cifre diverse, senza zero all’inizio
+
+Con le cifre $0$, $1$, $2$, $3$, $4$, quanti numeri di tre cifre diverse? Si comincia dal posto con più vincoli. La prima cifra non può essere $0$: $4$ scelte. La seconda può essere $0$ ma non la prima: ancora $4$. Per la terza ne restano $3$.
+
+$$
+4 \cdot 4 \cdot 3 = 48
+$$
+
+### Almeno una
+
+Un codice ha $2$ caratteri scelti tra $6$ simboli, di cui $2$ sono lettere. Quanti contengono almeno una lettera? Tutti i codici sono $6^2 = 36$. Quelli senza lettere sono $4^2 = 16$.
+
+$$
+36 - 16 = 20
+$$
+
+### Colori vicini diversi
+
+Una bandiera ha $3$ strisce e $5$ colori, e due strisce vicine devono essere diverse. La prima ha $5$ scelte, le altre $4$ ciascuna.
+
+$$
+5 \cdot 4 \cdot 4 = 80
+$$
+
+## Errori tipici
+
+- **Sommare invece di moltiplicare.** Si moltiplica quando le scelte si fanno una **e poi** l’altra. Si somma quando i casi sono **alternativi**.
+- **Partire dal posto sbagliato.** Comincia sempre dalla scelta con più vincoli.
+- **Dimenticare che le possibilità diminuiscono** quando non si può ripetere.
+- **Contare a mano «almeno una».** Quasi sempre conviene togliere dal totale i casi con «nessuna».

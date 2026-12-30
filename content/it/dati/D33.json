@@ -1,0 +1,15 @@
+{
+  "nomi": "Anna;Luca;Sara;Marco;Elena;Paolo;Giulia;Pietro",
+  "vicini": "${{n}}$ persone, tra cui {{a}} e {{b}}, si siedono **a caso** in una fila di ${{n}}$ posti. Qual è la probabilità che {{a}} e {{b}} abbiano posti **vicini**? Riduci ai minimi termini.",
+  "separati": "${{n}}$ persone, tra cui {{a}} e {{b}}, si siedono **a caso** in una fila di ${{n}}$ posti. Qual è la probabilità che {{a}} e {{b}} **non** abbiano posti vicini? Riduci ai minimi termini.",
+  "vicini.sol": "Bastano i posti di {{a}} e {{b}}, gli altri non contano. {{a}} ha ${{n}}$ scelte e {{b}} ne ha ${{meno}}$: ${{n}} \\cdot {{meno}} = {{coppie}}$ casi.\n\nIn una fila di ${{n}}$ posti le coppie di posti vicini sono ${{meno}}$, e in ognuna i due si possono scambiare: $2 \\cdot {{meno}} = {{belle}}$ casi favorevoli.",
+  "separati.sol": "La probabilità di avere posti vicini è ${{prima}}$.\n\nQui serve il contrario.\n\n${{conto}}$",
+  "dove": "Un sito;Una banca;Un’app;Un cancello elettrico",
+  "codice": "{{dove}} genera a caso un codice di ${{k}}$ caratteri, scegliendo ogni volta tra gli stessi ${{n}}$ simboli. Qual è la probabilità che i caratteri siano **tutti diversi**? Riduci ai minimi termini.",
+  "codice.sol": "I codici possibili sono ${{n}}^{{{k}}} = {{tutti}}$, perché i simboli si possono ripetere.\n\nPer averli tutti diversi le scelte diminuiscono di una ogni volta: ${{prodotto}} = {{buoni}}$.\n\n${{passaggi}}$",
+  "manca": "Cinque dati hanno media ${{media}}$. Quattro di loro sono ${{dati}}$. Qual è la **varianza** dei cinque dati?",
+  "manca.sol": "La somma dei cinque è $5 \\cdot {{media}} = {{tutto}}$. I quattro che conosci fanno ${{somma}}$, quindi il quinto è ${{tutto}} - {{somma}} = {{x}}$.\n\nGli scarti dalla media sono ${{scarti}}$. La somma dei quadrati è ${{quadrati}} = {{q}}$.\n\n${{q}} : 5 = {{valore}}$",
+  "giocoUno": "In un sacchetto ci sono ${{r}}$ palline rosse e ${{b}}$ blu. Paghi $1$ euro e ne prendi due insieme. Vinci se sono **tutte e due rosse**. Quanto deve essere il premio, in euro, perché il gioco sia **equo**?",
+  "gioco": "In un sacchetto ci sono ${{r}}$ palline rosse e ${{b}}$ blu. Paghi ${{costo}}$ euro e ne prendi due insieme. Vinci se sono **tutte e due rosse**. Quanto deve essere il premio, in euro, perché il gioco sia **equo**?",
+  "gioco.sol": "Prendere due palline insieme è come prenderle una dopo l’altra senza rimetterle dentro: ${{passaggi}}$.\n\nIl gioco è equo se in media ricevi quello che paghi: il premio, moltiplicato per la probabilità di vincere, deve fare ${{costo}}$.\n\n${{costo}} : {{p}} = {{valore}}$"
+}

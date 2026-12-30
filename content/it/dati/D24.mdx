@@ -1,0 +1,53 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figuraLarga } from '../../../src/exercises/figure';
+import { istogramma } from '../../../src/exercises/grafici';
+
+## L’idea
+
+Quando i dati sono tanti, si raggruppano in **classi**: età da $20$ a $30$, da $30$ a $40$ e così via. L’estremo a sinistra è compreso, quello a destra no: chi ha $30$ anni sta nella seconda classe.
+
+Il disegno si chiama **istogramma**. A differenza di un grafico a barre, i rettangoli si toccano, perché le classi sono una di seguito all’altra.
+
+<Disegno figura={figuraLarga('Istogramma delle età. Da 20 a 30 anni: 4 persone, da 30 a 40: 8, da 40 a 50: 6, da 50 a 60: 2.', istogramma([20, 30, 40, 50, 60], [4, 8, 6, 2], 2))} />
+
+Raggruppando si perde un po’ di precisione: non si sa più l’età esatta di ognuno.
+
+## Esempi svolti
+
+### Una frazione del totale
+
+Le persone sono $4 + 8 + 6 + 2 = 20$. Hanno almeno $40$ anni in $6 + 2 = 8$.
+
+$$
+\frac{8}{20} = \frac{2}{5}
+$$
+
+### Stimare la media
+
+Per ogni classe si usa il valore al centro: $25$, $35$, $45$ e $55$.
+
+$$
+25 \cdot 4 + 35 \cdot 8 + 45 \cdot 6 + 55 \cdot 2 = 760
+$$
+
+$$
+760 : 20 = 38
+$$
+
+### Classi di larghezza diversa
+
+Se le classi non sono larghe uguali, conta l’**area**. Una classe larga $10$ e alta $6$ contiene $10 \cdot 6 = 60$ dati. Una classe larga $20$ con gli stessi dati deve essere alta la metà: $60 : 20 = 3$.
+
+### Stimare la mediana
+
+I dati sono $20$, la metà è $10$. Nella prima classe ce ne sono $4$, quindi ne servono $10 - 4 = 6$ dalla seconda, che ne ha $8$ ed è larga $10$.
+
+$$
+30 + 6 : 8 \cdot 10 = 37{,}5
+$$
+
+## Errori tipici
+
+- **Usare l’estremo invece del centro** per la media: il risultato sarebbe sempre troppo basso o troppo alto.
+- **Guardare solo l’altezza** quando le classi hanno larghezze diverse.
+- **Contare due volte gli estremi.** Ogni dato sta in una sola classe.

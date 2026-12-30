@@ -1,0 +1,55 @@
+import { Disegno } from '../../../src/ui/Disegno';
+import { figuraLarga } from '../../../src/exercises/figure';
+import { scatole } from '../../../src/exercises/grafici';
+
+## L’idea
+
+La mediana divide i dati ordinati in due metà. I **quartili** li dividono in quattro parti con lo stesso numero di dati.
+
+- Il **primo quartile** è la mediana della prima metà.
+- Il **secondo** è la mediana.
+- Il **terzo quartile** è la mediana della seconda metà.
+
+Il **diagramma a scatola** mostra cinque numeri: minimo, primo quartile, mediana, terzo quartile e massimo.
+
+<Disegno figura={figuraLarga('Diagramma a scatola. Minimo 10, primo quartile 20, mediana 25, terzo quartile 40, massimo 60.', scatole([{ nome: '', valori: [10, 20, 25, 40, 60] }], 0, 60, 10))} />
+
+La lunghezza della scatola è la **differenza interquartile**: contiene la metà centrale dei dati.
+
+$$
+40 - 20 = 20
+$$
+
+## Esempi svolti
+
+### Dai dati ai quartili
+
+Otto dati in ordine: $2$, $5$, $6$, $9$, $11$, $12$, $16$, $20$. Nella prima metà al centro ci sono $5$ e $6$, nella seconda $12$ e $16$.
+
+$$
+(5 + 6) : 2 = 5{,}5
+$$
+
+$$
+(12 + 16) : 2 = 14
+$$
+
+La differenza interquartile è $14 - 5{,}5 = 8{,}5$.
+
+### Quanti dati ci sono
+
+Se il disegno sopra riassume $200$ dati, ogni parte ne contiene circa $200 : 4 = 50$. Tra $20$ e $60$ ci sono tre parti: $3 \cdot 50 = 150$ dati.
+
+### Dati anomali
+
+Di solito si chiama anomalo un dato che dista dalla scatola più di $1{,}5$ volte la sua lunghezza. Nel disegno il limite in alto è:
+
+$$
+40 + 1{,}5 \cdot 20 = 70
+$$
+
+## Errori tipici
+
+- **Credere che una parte più lunga contenga più dati.** Le quattro parti ne hanno lo stesso numero: se una è lunga, i suoi dati sono più sparsi.
+- **Leggere la mediana come media.** La linea dentro la scatola è la mediana.
+- **Calcolare i quartili senza ordinare i dati.**

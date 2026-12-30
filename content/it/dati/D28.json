@@ -1,0 +1,12 @@
+{
+  "varianza": "Calcola la **varianza** dei dati ${{dati}}$, cioè la media dei quadrati degli scarti dalla media.",
+  "varianza.sol": "Media: ${{somma}} = {{s}}$ e ${{s}} : 5 = {{media}}$.\n\nGli scarti dalla media sono ${{scarti}}$. La somma dei loro quadrati è ${{quadrati}} = {{q}}$.\n\n${{q}} : 5 = {{valore}}$",
+  "scarto": "Calcola lo **scarto quadratico medio** dei dati ${{dati}}$, cioè la radice quadrata della varianza.",
+  "scarto.sol": "Media: ${{somma}} = {{s}}$ e ${{s}} : 5 = {{media}}$.\n\nGli scarti dalla media sono ${{scarti}}$. La somma dei loro quadrati è ${{quadrati}} = {{q}}$, quindi la varianza è ${{q}} : 5 = {{v}}$.\n\n$\\sqrt{{{v}}} = {{valore}}$",
+  "radice": "Calcola lo **scarto quadratico medio** dei dati ${{dati}}$. Lascia la radice nel risultato, semplificata il più possibile.",
+  "radice.sol": "Media: ${{somma}} = {{s}}$ e ${{s}} : 5 = {{media}}$.\n\nGli scarti dalla media sono ${{scarti}}$. La somma dei loro quadrati è ${{quadrati}} = {{q}}$, quindi la varianza è ${{q}} : 5 = {{v}}$.\n\nLo scarto quadratico medio è la sua radice.\n\n${{passaggi}}$",
+  "inPiu": "Un gruppo di ${{n}}$ dati ha media ${{media}}$ e varianza ${{v}}$. Si aggiunge un dato uguale a ${{media}}$. Qual è la nuova **varianza**?",
+  "inPiu.sol": "Il nuovo dato è uguale alla media, quindi la media non cambia e il suo scarto è $0$.\n\nLa somma dei quadrati degli scarti resta ${{n}} \\cdot {{v}} = {{p}}$, ma ora i dati sono ${{dopo}}$.\n\n${{p}} : {{dopo}} = {{valore}}$",
+  "trasforma": "Un gruppo di dati ha media ${{media}}$ e scarto quadratico medio ${{s}}$. Ogni dato viene moltiplicato per ${{k}}$ e poi aumentato di ${{b}}$. Qual è la **varianza** dei nuovi dati?",
+  "trasforma.sol": "Aumentare tutti i dati di ${{b}}$ li sposta insieme: le distanze dalla media non cambiano.\n\nMoltiplicarli per ${{k}}$ moltiplica per ${{k}}$ anche le distanze. Il nuovo scarto quadratico medio è ${{k}} \\cdot {{s}} = {{ks}}$.\n\nLa varianza è il suo quadrato.\n\n${{ks}}^2 = {{valore}}$"
+}
