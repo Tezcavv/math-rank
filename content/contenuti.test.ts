@@ -3,8 +3,15 @@ import katex from 'katex';
 import { describe, expect, test } from 'vitest';
 import testi from '../src/i18n/it.json';
 import { assegnazioni, controllaUguaglianze, formule } from '../src/exercises/controllo';
+import { GENERATORI } from '../src/exercises';
 import { ingressoDi } from '../src/features/argomenti';
 import argomenti from './topics.json';
+
+test('ogni file di generatori è nell’indice: altrimenti lancia node strumenti/indice.ts', () => {
+  const file = readdirSync(new URL('../src/exercises/generatori/', import.meta.url));
+  const conFile = file.flatMap((nome) => /^([A-Z]\d\d)\.ts$/.exec(nome)?.[1] ?? []);
+  expect([...new Set(GENERATORI.map(({ argomento }) => argomento))].sort()).toEqual(conFile.sort());
+});
 
 describe('mappa degli argomenti', () => {
   const perId = new Map(argomenti.map((argomento) => [argomento.id, argomento]));
